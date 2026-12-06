@@ -144,9 +144,9 @@ input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line
 <style>
 #mapwrap{position:relative;overflow:hidden}
 #map{position:absolute;inset:0;background:light-dark(#e9e7e1,#22262b)}
-#div{position:absolute;top:0;bottom:0;width:0;z-index:800;display:none}
+#div{pointer-events:none;position:absolute;top:0;bottom:0;width:0;z-index:800;display:none}
 #div::before{content:"";position:absolute;top:0;bottom:0;left:-1.5px;width:3px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
-#hdl{position:absolute;top:70%;left:-24px;width:48px;height:48px;margin-top:-24px;border-radius:50%;border:3px solid #fff;background:var(--ink);color:var(--bg);cursor:ew-resize;touch-action:none;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+#hdl{pointer-events:auto;position:absolute;top:70%;left:-24px;width:48px;height:48px;margin-top:-24px;border-radius:50%;border:3px solid #fff;background:var(--ink);color:var(--bg);cursor:ew-resize;touch-action:none;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.4)}
 .tag{position:absolute;top:70px;z-index:801;color:#fff;font-weight:700;font-size:14px;padding:4px 10px;border-radius:8px;display:none;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.35)}
 #tagA{background:var(--a);right:calc(100% + 10px)}
 #tagB{background:var(--b);left:10px}
