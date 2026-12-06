@@ -47,7 +47,7 @@ input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line
   <div class="hd">
     <div>
       <h1>Pelhřimovsko v čase</h1>
-      <p class="sub">PSČ 393 01 · mapy a letecké snímky od 40. let 19. století po dnešek</p>
+      <button id="compareOpen">Tehdy a teď</button><p class="sub">PSČ 393 01 · mapy a letecké snímky od 40. let 19. století po dnešek</p>
       <a class="go3d" href="prochazka.html">Projít se městem ve 3D →</a>
     </div>
     <button id="tog" aria-expanded="true">Skrýt</button>
@@ -186,7 +186,26 @@ input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line
 </main>
 </div>
 
-<script src="fotky.js"></script>
+<dialog id="compareDialog" aria-label="Tehdy a teď">
+<header><strong>Tehdy a teď</strong> <button id="compareClose">Zavřít</button></header>
+<nav><button id="previousPlace">Předchozí</button><select id="placeChoice" aria-label="Vybrat místo"><option value="">Vlastní místo</option></select><button id="nextPlace">Další místo</button></nav>
+<p id="placeNote"></p>
+<div class="pair"><section><label>Tehdy <select id="pastSelect"></select></label><div id="pastMap"></div><small id="pastState"></small></section>
+<section><label>Dnes <select id="presentSelect"></select></label><div id="presentMap"></div><small id="presentState"></small></section></div>
+<button id="compareSwipe">Posuvník · 50. léta a dnes</button></dialog>
+<style>
+#compareOpen,#compareDialog button,#compareDialog select{min-height:36px;cursor:pointer}
+#compareDialog{padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:min(1200px,95vw);height:min(820px,94dvh);box-sizing:border-box}
+#compareDialog[open]{display:flex;flex-direction:column;gap:6px}
+#compareDialog header,#compareDialog nav{display:flex;align-items:center;justify-content:space-between;gap:4px}
+#compareDialog .pair{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.pair section{min-width:0;min-height:0;display:flex;flex-direction:column;position:relative}
+.pair label{display:flex;align-items:center;gap:6px;font-weight:bold}.pair select,#placeChoice{min-width:0;flex:1}
+.pair .leaflet-container{flex:1;min-height:0}.pair small{position:absolute;bottom:16px;left:4px;z-index:500;background:white;color:#333}
+#placeNote{margin:0;font-size:14px}#placeNote:empty{display:none}
+@media(max-width:700px){#compareDialog .pair{grid-template-columns:1fr;grid-template-rows:1fr 1fr}#compareDialog{width:100vw;height:96dvh;padding:6px}}
+</style>
+<script src="srovnani.js"></script><script src="fotky.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/proj4@2.11.0/dist/proj4.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/proj4leaflet@1.0.2/src/proj4leaflet.js"></script>
@@ -249,8 +268,8 @@ const busyUpd=()=>{let on=false;map.eachLayer(l=>{if(l._loading)on=true;});busy.
 let okT=0,errT=0;const warn=document.getElementById('warn');
 const track=l=>{l.on('loading load remove',()=>setTimeout(busyUpd,0));l.on('tileload',()=>{okT++;warn.style.display='none';});l.on('tileerror',()=>{errT++;if(!okT&&errT>=4)warn.style.display='block';});return l;};
 const cache={};
-function mk(d,pane){
-  const key=d.id+'|'+pane; if(cache[key]) return cache[key];
+function mk(d,pane,scope="main"){
+  const key=scope+'|'+d.id+'|'+pane; if(cache[key]) return cache[key];
   const o={pane,maxZoom:16};let l;
   if(d.k==='cen') l=L.tileLayer(d.u,{...o,tileSize:512,zoomOffset:-1,minZoom:1,maxNativeZoom:13,attribution:ATT_E});
   else if(d.k==='tile') l=L.tileLayer(d.u,{...o,maxNativeZoom:d.mx,attribution:ATT_C});
@@ -381,13 +400,14 @@ function updLinks(){
   $('lnkMapy').href=`https://mapy.com/cs/19stoleti?x=${c.lng.toFixed(5)}&y=${c.lat.toFixed(5)}&z=${z}`;
 }
 
-function compareSwipe(p) {
+function compareSwipe(p,z) {
   map.closePopup();
-  map.setView([p.lat,p.lon],p.presnost==='obec'?11:13);
+  map.setView([p.lat,p.lon],z ?? (p.presnost==='obec'?11:13));
   Object.assign(st,{A:'o50',B:'now',m:'swipe',f:0.5});
   render();
 }
-photoLayer(map,compareSwipe);
+const openCompare=comparison({crs,layers:()=>ORDER,makeLayer:mk,swipe:compareSwipe,center:()=>map.getCenter(),zoom:()=>map.getZoom()});
+photoLayer(map,openCompare);
 buildTL();render();updLinks();loadYears();
 }
 </script>
