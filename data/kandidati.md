@@ -1,0 +1,106 @@
+# Kandidáti fotografií
+
+Snímky, které se otevřely, ale nejsou bodem na mapě. Buď nejde určit ani obec, nebo by bod předstíral přesné místo, nebo to není fotografie místa v obvodu PSČ 393 01.
+
+Šechtl a Voseček, otevřené karty mimo mapu: **91**.
+
+- [deska0835](https://sechtl-vosecek.ucw.cz/cml/desky/deska0835.html) — Pelhřimovsko. Název je Pelhřimovsko a karta žádá, ať se teprve určí, kde snímek vznikl. Na obec to nestačí.
+- [deska3949](https://sechtl-vosecek.ucw.cz/cml/desky/deska3949.html) — Pelhřimov. Rok nebo obálka říkají Pelhřimov, konkrétní místo ne. Automatický popis stroje se nepoužil.
+- [deska3950](https://sechtl-vosecek.ucw.cz/cml/desky/deska3950.html) — Pelhřimov. Rok nebo obálka říkají Pelhřimov, konkrétní místo ne. Automatický popis stroje se nepoužil.
+- [deska3951](https://sechtl-vosecek.ucw.cz/cml/desky/deska3951.html) — Pelhřimov. Rok nebo obálka říkají Pelhřimov, konkrétní místo ne. Automatický popis stroje se nepoužil.
+- [deska6486](https://sechtl-vosecek.ucw.cz/cml/desky/deska6486.html) — mapa Pelhřimova. Mapa, ne fotografie místa.
+- [deska9365](https://sechtl-vosecek.ucw.cz/cml/desky/deska9365.html) — Juhnova veduta. Juhnova veduta je v katalogu jednou, s volným skenem na Commons. Tahle karta je další reprodukce téhož výjevu.
+- [deska9366](https://sechtl-vosecek.ucw.cz/cml/desky/deska9366.html) — Juhnova veduta. Juhnova veduta je v katalogu jednou, s volným skenem na Commons. Tahle karta je další reprodukce téhož výjevu.
+- [deska9413](https://sechtl-vosecek.ucw.cz/cml/desky/deska9413.html) — Pelhřimov. Rok nebo obálka říkají Pelhřimov, konkrétní místo ne. Automatický popis stroje se nepoužil.
+- [diacek000283](https://sechtl-vosecek.ucw.cz/cml/diacky/diacek000283.html) — Pelhřimov. Archiv žádá určení místa. Název obec dál neupřesňuje, automatický popis se jako důkaz nebere.
+- [edeska0049](https://sechtl-vosecek.ucw.cz/cml/edesky/edeska0049.html) — Snad Pelhřimov?. Archiv si místem není jistý („Snad Pelhřimov?“), klíčové slovo Tábor.
+- [film35mm5636](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5636.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5637](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5637.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5638](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5638.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5640](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5640.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5641](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5641.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5642](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5642.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5643](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5643.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5644](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5644.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5645](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5645.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5646](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5646.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5647](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5647.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5648](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5648.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5649](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5649.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5650](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5650.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5651](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5651.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5652](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5652.html) — Želiv. Jiná obec než obvod PSČ 393 01 (film Kámen a Pelhřimov).
+- [film35mm5653](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5653.html) — Želiv. Jiná obec než obvod PSČ 393 01 (film Kámen a Pelhřimov).
+- [film35mm5654](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5654.html) — Želiv. Jiná obec než obvod PSČ 393 01 (film Kámen a Pelhřimov).
+- [film35mm5655](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5655.html) — Želiv. Jiná obec než obvod PSČ 393 01 (film Kámen a Pelhřimov).
+- [film35mm5656](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5656.html) — Želiv. Jiná obec než obvod PSČ 393 01 (film Kámen a Pelhřimov).
+- [film35mm5657](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5657.html) — Želiv. Jiná obec než obvod PSČ 393 01 (film Kámen a Pelhřimov).
+- [film35mm5658](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5658.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5659](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5659.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5660](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5660.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5661](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5661.html) — Želiv. Jiná obec než obvod PSČ 393 01 (film Kámen a Pelhřimov).
+- [film35mm5662](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5662.html) — Želiv. Jiná obec než obvod PSČ 393 01 (film Kámen a Pelhřimov).
+- [film35mm5664](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5664.html) — Kámen. Jiná obec než obvod PSČ 393 01 (film Kámen a Pelhřimov).
+- [film35mm5665](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5665.html) — Kámen. Jiná obec než obvod PSČ 393 01 (film Kámen a Pelhřimov).
+- [film35mm5666](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5666.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm5667](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5667.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm6021](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm6021.html) — Pelhřimov. Archiv žádá určení místa. Název obec dál neupřesňuje, automatický popis se jako důkaz nebere.
+- [film35mm8268](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm8268.html) — Pelhřimov,obchodník a holubi. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm8269](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm8269.html) — Pelhřimov,obchodník a holubi. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm8270](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm8270.html) — Pelhřimov,obchodník a holubi. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm8273](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm8273.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm8280](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm8280.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm8287](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm8287.html) — v Pelhřimově. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm8288](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm8288.html) — v Pelhřimově. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm8289](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm8289.html) — v Pelhřimově. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm8290](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm8290.html) — v Pelhřimově. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [film35mm8291](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm8291.html) — v Pelhřimově. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [foto3454](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto3454.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto3455](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto3455.html) — Pelhřimov, umělecký tisk. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto3556](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto3556.html) — Pelhřimov, dopis Anince. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto3557](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto3557.html) — hasiči, dopis Anince. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto4945](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto4945.html) — Fotografie rodiny Václava Soumara7, Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5328](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5328.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5329](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5329.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5330](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5330.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5331](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5331.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5332](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5332.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5333](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5333.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5334](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5334.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5336](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5336.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5339](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5339.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5340](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5340.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5341](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5341.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5342](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5342.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5343](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5343.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [foto5346](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto5346.html) — Pelhřimov. Titulek neurčuje místo ve městě (náměstí v názvu nemají, nebo jde o dopis, hasiče či umělecký tisk). Podkategorie sama nestačí, když karta pohled nepopisuje.
+- [nfilm4114](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm4114.html) — Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [nfilm5013](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm5013.html) — Pelhřimov. Archiv žádá určení místa. Název obec dál neupřesňuje, automatický popis se jako důkaz nebere.
+- [nfilm5014](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm5014.html) — koně. Archiv žádá určení místa. Název obec dál neupřesňuje, automatický popis se jako důkaz nebere.
+- [nfilm5015](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm5015.html) — koně. Archiv žádá určení místa. Název obec dál neupřesňuje, automatický popis se jako důkaz nebere.
+- [nfilm5016](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm5016.html) — Pelhřimov. Archiv žádá určení místa. Název obec dál neupřesňuje, automatický popis se jako důkaz nebere.
+- [nfilm5017](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm5017.html) — Pelhřimov. Archiv žádá určení místa. Název obec dál neupřesňuje, automatický popis se jako důkaz nebere.
+- [nfilm5018](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm5018.html) — pohřeb. Archiv žádá určení místa. Název obec dál neupřesňuje, automatický popis se jako důkaz nebere.
+- [nfilm5019](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm5019.html) — Pelhřimov. Archiv žádá určení místa. Název obec dál neupřesňuje, automatický popis se jako důkaz nebere.
+- [nfilm5020](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm5020.html) — sloup vysokého napětí. Archiv žádá určení místa. Název obec dál neupřesňuje, automatický popis se jako důkaz nebere.
+- [nfilm5021](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm5021.html) — koně. Archiv žádá určení místa. Název obec dál neupřesňuje, automatický popis se jako důkaz nebere.
+- [nfilm7542](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm7542.html) — Pelhřimov. Karta sama říká, že to není fotografie.
+- [nfilm7543](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm7543.html) — Pelhřimov. Karta sama říká, že to není fotografie.
+- [nfilm7544](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm7544.html) — Pelhřimov. Karta sama říká, že to není fotografie.
+- [nfilm7605](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm7605.html) — 36 - Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [nfilm7606](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm7606.html) — 36 - Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [nfilm7607](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm7607.html) — 36 - Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [nfilm7608](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm7608.html) — 36 - Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [nfilm7609](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm7609.html) — 36 - Pelhřimov. Jen název Pelhřimov, Kámen nebo Želiv, bez popisu ulice či domu. Film je směs obcí. Na mapu by to byly neurčité body.
+- [nfilm7618](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm7618.html) — 37 -Rynárec. Obálka mluví o vesničce za Pelhřimovem nebo o Rynárci. Rynárec není v seznamu obcí 393 01 a karta vesnici nepotvrzuje.
+- [nfilm7620](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm7620.html) — 37 - Pelhřimov. Obálka mluví o vesničce za Pelhřimovem nebo o Rynárci. Rynárec není v seznamu obcí 393 01 a karta vesnici nepotvrzuje.
+- [nfilm7621](https://sechtl-vosecek.ucw.cz/cml/nikon/nfilm7621.html) — 37 - Pelhřimov. Obálka mluví o vesničce za Pelhřimovem nebo o Rynárci. Rynárec není v seznamu obcí 393 01 a karta vesnici nepotvrzuje.
+
+## Mimo Šechtla
+
+- [File:Pelhřimov Synagogue 1.jpg](https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov_Synagogue_1.jpg) — šablona říká synagoga v Pelhřimově, asi 1900, Public domain, autor neznámý. Zdroj souboru je článek o Jihlavě (Iglau): http://www.jüdische-gemeinden.de/index.php/gemeinden/h-j/980-iglau-maehren . Kvůli tomu rozporu to není bod Pelhřimova.
+- Kalendář O&K 1911, „Profeč-Bobořištĕ bei Pilgram“: [soubor na Commons](https://commons.wikimedia.org/wiki/File:O%26K_H%C3%A4ngebahnen_im_Stall,_S._87_-_H%C3%A4ngebahn_zum_Futtertransport_auf_Reichsfrh._v._Sternbachscher_Herrschaftsdirektion_Profe%C4%8D-Bobo%C5%99i%C5%A1t%C4%95_bei_Pilgram,_B%C3%B6hmen_(Landwirtschaftlicher_Kalender_1912,_Jg._43,_Linz_1911).tif). Stránka vesnici z obvodu 393 01 nejmenuje. Public domain, na mapu ne.
+- Ukázka PDF, tištěná strana 22: „Vydavatel neuveden, DA, 1900s“. Námět věta neuvádí.
+- Ukázka PDF, tištěná strana 87, oddíl Střed města: „Vydal H. Hrbek, Pelhřimov, KA, 1910r“. Věta o dívčích školách patří až k následující kartě bez vydavatele, ta v katalogu je.
+- Snímek z roku 2008 na místě synagogy (vjezd k OD Perla) a výřez mapy na zanikleobce.cz nejsou fotografie zaniklé stavby.
+

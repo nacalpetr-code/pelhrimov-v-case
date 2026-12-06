@@ -1,62 +1,94 @@
 # Katalog fotografií: zdroje a mezery
 
-Stav po datové fázi na větvi `foto-katalog` (základ `main` po sloučení PR #1). Mapa, 3D ani vzhled se neměnily. `data/fotky.json` zůstává na **88** záznamech.
+Stav po datové fázi na větvi `foto-katalog`. Mapa, 3D ani vzhled se neměnily. `node scripts/validate.js` hlásí **268** ověřených záznamů.
+
+Síť na `https://commons.wikimedia.org` a `https://sechtl-vosecek.ucw.cz` v tomhle běhu šla (Commons nejdřív HTTP 301 na hlavní stránku, GET 200; Šechtl HTTP 200).
 
 ## Výsledek tohoto průchodu
 
 | | počet |
 | --- | ---: |
-| Nové unikátní položky | 0 |
-| Z nich s volně zobrazitelným obrazem (PD, CC0, CC BY, CC BY-SA) | 0 |
-| Z nich s použitelnou polohou (obec, ulice nebo objekt) | 0 |
+| Nové unikátní položky | 180 |
+| Z nich s volně zobrazitelným obrazem (PD, CC0, CC BY, CC BY-SA) | 6 |
+| Z nich s použitelnou polohou (obec, ulice nebo dům) | 180 |
+| z toho ulice nebo dům | 108 |
+| z toho jen obec | 72 |
 
-Do katalogu nepřibyl žádný záznam, protože se nepodařilo otevřít konkrétní kartu fotografie. Souřadnice, datum ani směr se nedoplňovaly odhadem. `node scripts/validate.js` dál hlásí 88 ověřených záznamů.
+Původních 88 záznamů zůstalo. Volný obraz v celém katalogu je teď 10 souborů: 4 původní na Commons a 6 nových. Náhled je jen u doložené volné licence. Ostatní položky mají obě adresy obrázku prázdné.
 
-## Co už v katalogu je
+Použitelná poloha znamená, že bod leží v obvodu validátoru a přesnost je `obec`, `ulice` nebo `presna`. `presna` se nepoužila: stanoviště fotografa karty skoro nikde nezaměřují. Směr je jen tam, kde popis říká „od východu“ nebo „od západu“, a je to světová strana, ne měřený azimut.
 
-84 karet archivu Šechtl a Voseček (jen metadata a odkaz, licence „Volná licence nedoložena“) a 4 soubory na Wikimedia Commons s vyplněným náhledem:
+Snímky, které se otevřely a na mapu nepatří, jsou v [data/kandidati.md](kandidati.md) (91 karet Šechtla a několik dalších stop).
 
-- CC BY-SA 4.0: natáčení Návštěvníků, dva snímky, umístění jen na obec, interval 1980–1983
-- CC BY-SA 4.0: evangelický kostel ve Strměchách, 7. 8. 1938, umístění na obec
-- CC BY-SA 3.0: „Pelhřimov na staré fotografii“ (TIC PE), umístění jen na obec, rok neuveden
+## Odkud nových 180 položek je
 
-Přesnost: 11× ulice, 77× obec, 0× objekt. Rok jako jedno číslo má 13 položek, uzavřený interval 34, bez data 41. Mimo Pelhřimov je jen Strměchy. V názvech se objevují kostely, ulice, škola, náměstí, Dolní a Horní brána, Jihlavská brána (nárožní dům pod ní), Solní a Rynárecká brána (zbytky hradeb) a budovy firem Matějka a Kott u nádraží. Samotná nádražní budova v katalogu není.
+| zdroj | položek | volný obraz |
+| --- | ---: | ---: |
+| Digitální archiv Šechtl a Voseček | 149 | 0 |
+| pelhrimovsko.cz, seriál 50 let městské památkové rezervace | 11 | 0 |
+| Wikimedia Commons | 5 | 5 |
+| Europeana, záznamy Národního památkového ústavu | 4 | 0 |
+| Veřejná ukázka PDF knihy Procházka Pelhřimovem | 4 | 0 |
+| eSbírky | 3 | 1 |
+| Zaniklé obce | 2 | 0 |
+| Pelhřimovské noviny | 2 | 0 |
 
-## Co se zkoušelo otevřít
+Stejný výjev z více zdrojů je jeden záznam. Juhnova veduta je na Commons (Public domain, autor Vojtěch Benedikt Juhn, rok vzniku stránka neuvádí) a odkazy na deska9365 a deska9366 jsou v poznámce. Dva záběry na jedné stránce mají v adrese kotvu, protože validátor nepřipustí stejnou `zdroj_url` dvakrát.
 
-Cíl byl Perl (synagoga a masné krámy), nádraží, ulice, brány a obce s PSČ 393 01, pod českým i německým názvem Pilgram.
+## Perl, synagoga, masné krámy, nádraží, brány
 
-Z tohoto běhu i z druhého prostředí (stejný allowlist, 56 povolených domén, vesměs GitHub a infrastruktura Cursoru) končí HTTPS na archivech chybou TLS `SSL_ERROR_SYSCALL` dřív, než přijde stránka. Ověřeno na `commons.wikimedia.org`, `sechtl-vosecek.ucw.cz` a `www.pelhrimovsko.cz`. Stejně jsou mimo dosah Europeana, AKON (ÖNB), eSbírky, NPÚ (Památkový katalog a fotoarchiv), Kramerius, porta fontium, digi.ceskearchivy.cz, pelhrimovsko.cz, penoviny.cz a prochazka-pelhrimovem.cz.
+**Synagoga a Perla.** Místo synagogy je GPS z karty [zanikleobce.cz](https://www.zanikleobce.cz/misto/4767-pelhrimov-synagoga/) (49,43167 N, 15,22528 E, podklad Seznam.cz). Karta místa píše zánik 1967 a na místě obchodní dům Perla. V katalogu je:
 
-Facebookové skupiny [Pelhřimov](https://www.facebook.com/share/g/19nwvTA5Qm/) a [Pelhřimovský okres](https://www.facebook.com/share/g/1Citg5pFrK/) se neotevřely. Doména `facebook.com` v allowlistu není, takže nešlo ani zjistit, jestli je obsah vidět bez přihlášení. Přihlášení ani cookies se nepoužívaly, nikdo se nekontaktoval.
+- volný snímek demolice, Commons, CC BY-SA 4.0, popis „fotografie V. Martínka“; rok snímku stránka nemá (datum souboru je 13. 10. 2024)
+- exteriérový a interiérový snímek z knihy H. Golda, na stránce „před 1934“, bez volné licence
+- záznam Europeany „Pelhřimov, synagoga“ (NPÚ, In Copyright); rok snímku v API není a karta MIS vrací HTTP 403
+- ilustrace u přepisu kroniky 1966 na penoviny.cz (`h-synagoga.jpg`); stránka datuje výnos 5. ledna 1960, č. j. 51501/65, článek je v seriálu k roku 1966
+- dvě ilustrace velkoprodejny Perla u kroniky 1974; 30. dubna 1974 je otevření v textu, ne datum snímku
 
-Na GitHubu, který dostupný je, se hledaly zrcadla karet a datové sady (Šechtl, pohlednice, Wiki Loves Monuments, kehillot, katalog Hainz 1904, web průmyslového muzea). Žádná neobsahuje novou otevřenou kartu historické fotografie Pelhřimova nebo obce 393 01 s doloženou licencí a místem. Rešerše 322 archivních karet, která zůstala necommitnutá na Petrově Macu, v repozitáři není.
+Soubor Commons „Pelhřimov Synagogue 1.jpg“ (Public domain, asi 1900) na mapě není. Šablona říká Pelhřimov, ale zdroj souboru je článek o Jihlavě. Je v seznamu kandidátů.
 
-## Mezery v pokrytí
+**Masné krámy.** Samostatná katalogová karta se neotevřela. Seriál města v 1. dílu píše, že na dvou leteckých pohlednicích E. Vasiliaka z poloviny šedesátých let ještě stojí synagoga, masné krámy a přilehlé domy, které ustoupily Perle. To jsou dvě položky seriálu, ne samostatný snímek krámů.
 
-V `data/fotky.json` chybí samostatná položka pro:
+**Nádraží.** Karta [foto1338](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto1338.html) se jmenuje „nádraží“, rok ani budovu neuvádí. Bod je nádraží podle karty zaniklého objektu (49,41966 N, 15,22248 E). Karta místa píše budovu z roku 1888, zánik v osmdesátých letech a novou budovu 1988, ale bez dobové fotografie. Na Commons je jen snímek nádraží z roku 2020, ten v katalogu není. Obchodní dům Herrmannů a Fleischlů v Nádražní ulici je deska5777, rok 1914.
 
-- Perl, synagogu a masné krámy
-- nádražní budovu (u nádraží jsou jen tovární budovy Matějka a Kott)
-- obce PSČ 393 01 kromě Strměch: Bácovice, Bělá, Čelistná, Černov, Čížkov, Dehtáře, Dobrá Voda, Dubovice, Horní Ves, Jankov, Krasíkovice, Mezná, Moraveč, Nová Buková, Olešná, Ondřejov, Pavlov, Proseč pod Křemešníkem, Putimov, Střítež, Střítež pod Křemešníkem, Svépravice, Ústrašín, Velký Rybník, Vokov, Zachotín, Zajíčkov, Žirov a místní části Pelhřimova (Radětín, Benátky, Bitětice, Hodějovice, Houserovka, Lipice, Myslotín, Skrýšov, Starý Pelhřimov, Vlásenice a další)
-- volný obraz u bran, ulic a náměstí (všechny šechtlovské karty mají `obrazek_url` i `nahled_url` null)
+**Brány a ulice.** Ze Šechtla přibyly podkategorie Jihlavská brána, Rynárecká brána, náměstí, celkový pohled a kinofilm procházky k ateliéru. Popisy R. Čecha a dalších jmenují Palackého, Na Příkopech, Karlovo a Svatovítské náměstí, Poděbradovu 23, Tylovu, Solní (ateliér, dnes kavárna) a průhledy branami. Kde pole Rok dává uzavřený interval, je v `rok_od` a `rok_do`. „Kolem roku 1910“ v popisu zůstává v textu a nepřepisuje se na jediný rok. Neuzavřená mez typu „1903-“ se jako rok nepřenáší.
 
-Brány a ulice, které už v názvech jsou, mají skoro vždy přesnost jen „obec“. Stanoviště fotografa u nich doloženo není.
+Seriál města přidává pohlednice Rynárecké brány (jedna s opadanou omítkou, druhá krátce po opravě 1966, bez ciferníku) a Jihlavské brány před rekonstrukcí dokončenou v říjnu 1971. Europeana má dva záznamy „historický pohled“ na Dolní bránu od západu a od východu, práva In Copyright, rok snímku v API není. 11. 4. 2018 je datum náhledu.
 
-## Stopy z PR #1, které tato fáze znovu neotevřela
+## Co má volný obraz
 
-Předchozí průchod je uvedl a do katalogu je nedal. Bez nového otevření karty zůstávají stopou, ne bodem na mapě:
+- demolice synagogy, CC BY-SA 4.0
+- dva různé soubory „Pelhřimov (1944)“, CC BY-SA 4.0; popis je jen „Fotografie z roku 1944“, EXIF telefonu je 7. 11. 2024, bránu ani ulici stránka nejmenuje, bod je obec
+- Juhnova veduta, Public domain
+- Vojtěch Razima na náměstí 22. 11. 1989, CC BY-SA 4.0; stránka vlastní jméno náměstí neuvádí, bod je Masarykovo náměstí s touto výhradou v poznámce
+- abiturienti c. k. vyššího gymnázia 1906, ateliér Wildt, eSbírky, CC BY 4.0; je to skupinový portrét, ne budova, bod je obec
 
-- [edeska0049](https://sechtl-vosecek.ucw.cz/cml/edesky/edeska0049.html) — popis „Snad Pelhřimov?“, lokalizace neurčitá
-- [deska0835](https://sechtl-vosecek.ucw.cz/cml/desky/deska0835.html) — „Pelhřimovsko“, pod obec to nestačí
-- [deska6486](https://sechtl-vosecek.ucw.cz/cml/desky/deska6486.html) — mapa, ne fotografie místa
-- [deska9365](https://sechtl-vosecek.ucw.cz/cml/desky/deska9365.html) — veduta
-- [foto3455](https://sechtl-vosecek.ucw.cz/cml/fotografie/foto3455.html) — umělecký tisk
-- Wikimedia Commons: snímek demolice synagogy a dva skeny označené „Pelhřimov (1944)“. PR #1 neuvádí jméno souboru a licence u nich nebyla uzavřená. Bez otevřené stránky souboru se nedají zapsat.
-- Europeana v PR #1 nepřinesla ověřenou položku; API klíč se tenkrát nepoužil a teď na API není spojení.
+Šechtlovské karty mají v patičce práva Marie Michaely Šechtlové. To není PD, CC0, CC BY ani CC BY-SA, náhledy se nestahovaly.
 
-Sběratelské nabídky se jako katalogové položky nepřidávaly.
+## Obce s PSČ 393 01
 
-## Až půjde síť na archivy
+Nový bod vsi, kromě už zařazených Strměch, v otevřených archivech není. Hledání pohlednic obcí (Bácovice, Černov, Putimov, Skrýšov a ostatní ze seznamu v mapě) na Commons vrátilo současné snímky z let 2006–2020, ne skeny pohlednic. eSbírky a Porta fontium pelhřimovskou pohlednici vsi neukázaly. Záznamy „Pelhřimov“ v Porta fontium, které se otevřely, jsou Horní Pelhřimov u Chebu.
 
-Nová položka patří do `data/fotky.json` jen s otevřenou kartou. `obrazek_url` a `nahled_url` smí vyplnit jen licence přesně `PD`, `CC0`, `CC BY` nebo `CC BY-SA` ve verzi 1.0, 2.0, 2.5, 3.0 nebo 4.0. Jinak obě URL null. Stejná fotografie z více zdrojů je jeden záznam, další odkazy patří do `poznamka`. Razítko pohlednice není datum snímku. U PDF se zapisuje strana. Když nejde určit ani obec, záznam nepatří na mapu a má přijít do samostatného seznamu kandidátů. Po doplnění znovu `node scripts/validate.js`.
+Křemešník má u Šechtla vlastní kategorii (14 snímků) a v OSM je kalvárie u Nového Rychnova s PSČ 394 05. Do obvodu 393 01 se nebral. Kaple sv. Anny v Radětíně (393 01) v katalogu je, ale jako stanoviště celkového pohledu na město na diapozitivu, ne jako pohlednice vsi.
+
+Letecké pohlednice a pohledy z věže zůstávají na obci nebo na věži a bráně, ne jako body jednotlivých vsí.
+
+## Co se otevřelo a co stálo v cestě
+
+Otevřeno a použito: kategorie Pelhřimov a její podkategorie u Šechtla (karty, ne jen seznam), Commons API, Europeana API s veřejným ukázkovým klíčem `api2demo` (bez něj HTTP 401), eSbírky, zanikleobce.cz, osm dílů seriálu na pelhrimovsko.cz, ukázkové PDF prochazka-pelhrimovem.cz (7 stran, tištěná čísla 22, 87 a 119 se ověřila v textu), dva články Pelhřimovských novin, web Muzea Vysočiny Pelhřimov, Kramerius Vysočiny a NKP, Porta fontium (až po doplnění mezilehlého certifikátu z AIA; ověřování TLS se nevypínalo).
+
+Nepoužito jako bod, s důvodem:
+
+- HTML Europeany HTTP 403 (Cloudflare). SPARQL HTTP 502. Katalog se četl z API.
+- Památkový katalog NPÚ vrací prázdnou stránku pro JavaScript, ne karty. IISPP katalog přesměruje na přihlášení. Veřejné karty MIS, na které Europeana odkazuje, jsou HTTP 403. Z 501 obrazů NPÚ v Europeaně se vzaly jen ty, jejichž název sám říká historický pohled nebo archivní fotografii. Běžné dnešní snímky domů se neimportovaly.
+- Kniha Procházka Pelhřimovem na pohlednicích v Krameriu Vysočiny má licenci `onsite`, IIIF stránky HTTP 403. Nestahovala se. Veřejná je jen ukázka PDF.
+- Dobiášův 5. díl v NKP je `private`. Fotoarchiv muzea na webu není; hledání v Tritiu skončilo na kontrole robota a neobcházelo se.
+- Porta fontium na `www.porta-fontium.eu` má certifikát na jiné jméno. Na `portafontium.eu` hledání Pilgram ve fotografiích nic k městu nedalo.
+- Obě facebookové skupiny končí přihlášením. Odkaz `19nwvTA5Qm` jde na skupinu `44109203464` a ta na login. Odkaz `1Citg5pFrK` stejně na skupinu `pelhrimovsko` a login. Stránka se jmenuje „Log into Facebook“. Příspěvky se nekopírovaly, cookies ani přihlášení se nepoužily.
+- Kalendář O&K 1911 „bei Pilgram“ vesnici z obvodu neurčuje. Je mezi kandidáty, licence je Public domain.
+
+Díl 3 seriálu v uloženém HTML končí uprostřed slova. Položka stromů na náměstí to v poznámce říká a bere obě pohlednice jako jeden záznam, protože je článek nedatuje zvlášť.
+
+## Datace, která se nesměšovala
+
+Řádek vydavatele na pohlednici (Šprongl „F, 1922“, „KA, 1909r“, Orbis „VF, 1972“) není v poli `rok`. Kódy r a s se nepřekládaly. „před 1934“ a „polovina šedesátých let“ zůstaly v poznámce. Poštovní razítko se na otevřených kartách jako samostatné datum nenašlo. U PDF je tištěná strana knihy, ne jen pořadí stránky v souboru.
