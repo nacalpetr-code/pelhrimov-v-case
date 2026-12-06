@@ -75,7 +75,7 @@ const BB=[-697400,-1125100,-692800,-1121000]; // x0,y0,x1,y1 v S-JTSK
 const lx=X=>X-CX, lz=Y=>-(Y-CY);             // lokální souřadnice: x na východ, z na jih
 const R0E=1024.128, R0C=2048.2600965201932;
 const SRC={
-  e1842:{grid:'cen',svc:'II_vojenske_mapovani',lyr:'II_vojenske_mapovani',base:9,det:10,label:'1842–1852 · II. vojenské mapování'},
+  e1842:{grid:'cen',svc:'II_vojenske_mapovani',lyr:'II_vojenske_mapovani',base:9,det:10,blur:1.4,label:'1842–1852 · II. vojenské mapování'},
   e1953:{grid:'cen',svc:'ortofotomapa_historicka',lyr:'orto',base:9,det:11,label:'50. léta · letecký snímek'},
   now:{grid:'cuzk',base:10,det:11,label:'dnes · ortofoto ČÚZK'}
 };
@@ -132,9 +132,9 @@ function fpIdx(R,b){
 function classify1842(R,B){
   const d=R.data(),W=R.W,H=R.H,m=new Uint8Array(W*H),t=new Uint8Array(W*H),o=new Uint8Array(W*H);
   for(let k=0,i=0;k<W*H;k++,i+=4){const r=d[i],g=d[i+1],b=d[i+2];m[k]=(r-g>25&&r-b>8&&b-g>-6&&r>110)?1:0;}
-  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const k=y*W+x;t[k]=m[k]|(x>0?m[k-1]:0)|(x<W-1?m[k+1]:0);}
-  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const k=y*W+x;o[k]=t[k]|(y>0?t[k-W]:0)|(y<H-1?t[k+W]:0);}
-  for(const b of B){const px=fpIdx(R,b);let c=0;for(const k of px)c+=o[k];b.e42=b.area>=12&&px.length>0&&c/px.length>=0.3;}
+  const dil=(src,dst)=>{for(let y=0;y<H;y++)for(let x=0;x<W;x++){const k=y*W+x;t[k]=src[k]|(x>0?src[k-1]:0)|(x<W-1?src[k+1]:0);}for(let y=0;y<H;y++)for(let x=0;x<W;x++){const k=y*W+x;dst[k]=t[k]|(y>0?t[k-W]:0)|(y<H-1?t[k+W]:0);}};
+  dil(m,o);dil(o,m);const o2=m;
+  for(const b of B){const px=fpIdx(R,b);let c=0;for(const k of px)c+=o2[k];b.e42=b.area>=12&&px.length>0&&c/px.length>=0.3;}
   R.drop();
 }
 function classify1953(R,B){
@@ -161,8 +161,8 @@ renderer.outputColorSpace=THREE.SRGBColorSpace;
 const scene=new THREE.Scene();
 const SKY=new THREE.Color('#c9d6df');scene.background=SKY;scene.fog=new THREE.Fog(SKY,250,2200);
 const camera=new THREE.PerspectiveCamera(70,1,0.3,7000);camera.rotation.order='YXZ';
-scene.add(new THREE.HemisphereLight('#eef4ff','#8a8170',1.15));
-const sun=new THREE.DirectionalLight('#fff4e0',1.6);sun.position.set(-300,500,200);scene.add(sun);
+scene.add(new THREE.HemisphereLight('#f2f6ff','#9a917f',1.45));
+const sun=new THREE.DirectionalLight('#fff4e0',1.7);sun.position.set(-300,500,200);scene.add(sun);
 const maxAniso=renderer.capabilities.getMaxAnisotropy();
 
 function groundMesh(R,y){
@@ -190,7 +190,9 @@ function updateDetail(force){
     const geo=new THREE.PlaneGeometry(size,size);geo.rotateX(-Math.PI/2);
     const mat=new THREE.MeshLambertMaterial({transparent:true,opacity:0,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2});
     const m=new THREE.Mesh(geo,mat);m.position.set(lx(x0)+size/2,0.02,lz(y1)+size/2);m.renderOrder=1;det.set(key,m);scene.add(m);
-    detBusy++;texLoader.load(tileUrl(s,z,ty,tx),t=>{detBusy--;t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=maxAniso;if(!det.has(key)||detEra!==era){t.dispose();return;}mat.map=t;mat.opacity=1;mat.transparent=false;mat.needsUpdate=true;},undefined,()=>{detBusy--;});
+    const put=t=>{t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=maxAniso;if(!det.has(key)||detEra!==era){t.dispose();return;}mat.map=t;mat.opacity=1;mat.transparent=false;mat.needsUpdate=true;};
+    if(s.blur)loadImg(tileUrl(s,z,ty,tx)).then(im=>{if(!im)return;const c=document.createElement('canvas');c.width=im.width;c.height=im.height;const g=c.getContext('2d');g.filter=`blur(${s.blur}px)`;g.drawImage(im,0,0);put(new THREE.CanvasTexture(c));});
+    else texLoader.load(tileUrl(s,z,ty,tx),put);
   }
   for(const [key,m] of det)if(!want.has(key)){scene.remove(m);m.geometry.dispose();m.material.map&&m.material.map.dispose();m.material.dispose();det.delete(key);}
 }
@@ -204,7 +206,8 @@ const PAL={
 function hull(pts){const p=pts.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]);const cr=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]);const lo=[],up=[];for(const q of p){while(lo.length>=2&&cr(lo[lo.length-2],lo[lo.length-1],q)<=0)lo.pop();lo.push(q);}for(let i=p.length-1;i>=0;i--){const q=p[i];while(up.length>=2&&cr(up[up.length-2],up[up.length-1],q)<=0)up.pop();up.push(q);}up.pop();lo.pop();return lo.concat(up);}
 function obb(pts){const h=hull(pts);let best=null;for(let i=0;i<h.length;i++){const a=h[i],b=h[(i+1)%h.length];let ux=b[0]-a[0],uy=b[1]-a[1];const l=Math.hypot(ux,uy);if(l<1e-6)continue;ux/=l;uy/=l;const vx=-uy,vy=ux;let mnu=1e9,mxu=-1e9,mnv=1e9,mxv=-1e9;for(const p of h){const du=p[0]*ux+p[1]*uy,dv=p[0]*vx+p[1]*vy;mnu=Math.min(mnu,du);mxu=Math.max(mxu,du);mnv=Math.min(mnv,dv);mxv=Math.max(mxv,dv);}const ar=(mxu-mnu)*(mxv-mnv);if(!best||ar<best.ar)best={ar,ux,uy,vx,vy,mnu,mxu,mnv,mxv};}
   if(!best)return null;if(best.mxu-best.mnu<best.mxv-best.mnv){const o=best;best={ar:o.ar,ux:o.vx,uy:o.vy,vx:-o.ux,vy:-o.uy,mnu:o.mnv,mxu:o.mxv,mnv:-o.mxu,mxv:-o.mnu};}return best;}
-function landmarkOf(b){for(const [k,[x,y]] of Object.entries(LANDMARK))if(pip(x,y,b.ring))return k;return null;}
+function assignLandmarks(){for(const [k,[x,y]] of Object.entries(LANDMARK)){let best=B.find(b=>pip(x,y,b.ring));if(!best){let bd=35;for(const b of B){const d=Math.hypot(b.cx-x,b.cy-y);if(d<bd&&b.area>60){bd=d;best=b;}}}if(best)best.lm=k;}}
+function soften(R,px){const t=document.createElement('canvas');t.width=R.W;t.height=R.H;const g=t.getContext('2d');g.filter=`blur(${px}px)`;g.drawImage(R.c,0,0);R.c=t;return R;}
 
 function buildEra(e){
   const P=[],C=[];const col=new THREE.Color();
@@ -224,7 +227,7 @@ function buildEra(e){
     const ring=b.ring.map(([x,y])=>[lx(x),lz(y)]),cx=lx(b.cx),cz=lz(b.cy);
     let fl=b.fl>=2?Math.min(b.fl,old?3:14):(b.area<30?1:b.area<75?1:2);
     let h=fl*3+0.4,wall=pal.wall[Math.floor(r*pal.wall.length)],roof=pal.roof[Math.floor(r2*pal.roof.length)];
-    const lm=landmarkOf(b);let pitch=old?42:35,roofType=null;
+    const lm=b.lm||null;let pitch=old?42:35,roofType=null;
     if(lm==='bart'){h=15;pitch=52;wall='#ece4d0';roof='#6f3a2c';}
     else if(lm==='vit'||lm==='kriz'){h=10;pitch=52;wall='#ece4d0';roof='#6f3a2c';}
     else if(lm==='dolni'||lm==='horni'){h=20;roofType='hip';wall='#e6dcc4';roof='#5a3a2e';}
@@ -351,15 +354,16 @@ requestAnimationFrame(loop);
   try{
     goTo(-695077,-1123012,-695182,-1122934);
     setLoad(0.03,'Načítám půdorysy budov z RÚIAN (ČÚZK)…');
-    B=await ruian();
-    setLoad(0.1,`${B.length} budov. Načítám mapu z let 1842–1852…`);
-    const R42=await raster(SRC.e1842,9,BB,p=>setLoad(0.1+p*0.25));
-    classify1842(R42,B);base.e1842=groundMesh(R42,0);
-    const R53b=await raster(SRC.e1953,9,BB,p=>setLoad(0.35+p*0.2,'Načítám letecký snímek z 50. let…'));
+    B=await ruian();assignLandmarks();
+    setLoad(0.08,`${B.length} budov. Načítám mapu z let 1842–1852…`);
+    const R42=await raster(SRC.e1842,9,BB,p=>setLoad(0.08+p*0.12));
+    base.e1842=groundMesh(soften(R42,0.8),0);
+    const R53b=await raster(SRC.e1953,9,BB,p=>setLoad(0.2+p*0.12,'Načítám letecký snímek z 50. let…'));
     base.e1953=groundMesh(R53b,0);
     const mx=(BB[0]+BB[2])/2,my=(BB[1]+BB[3])/2,Q=[[BB[0],BB[1],mx,my],[mx,BB[1],BB[2],my],[BB[0],my,mx,BB[3]],[mx,my,BB[2],BB[3]]];
-    for(let i=0;i<4;i++){setLoad(0.55+i*0.1,'Porovnávám domy se snímkem z 50. let…');const q=Q[i];const R=await raster(SRC.e1953,10,[q[0]-20,q[1]-20,q[2]+20,q[3]+20]);
-      const sub=B.filter(b=>b.cx>=q[0]&&b.cx<q[2]&&b.cy>=q[1]&&b.cy<q[3]);classify1953(R,sub);}
+    for(let i=0;i<4;i++){const q=Q[i],qb=[q[0]-20,q[1]-20,q[2]+20,q[3]+20];const sub=B.filter(b=>b.cx>=q[0]&&b.cx<q[2]&&b.cy>=q[1]&&b.cy<q[3]);
+      setLoad(0.32+i*0.17,`Hledám domy na mapě z roku 1842 (${i+1}/4)…`);classify1842(await raster(SRC.e1842,10,qb),sub);
+      setLoad(0.40+i*0.17,`Porovnávám domy se snímkem z 50. let (${i+1}/4)…`);classify1953(await raster(SRC.e1953,10,qb),sub);}
     setLoad(1,'Stavím domy…');
     ready=true;let e='e1953';try{e=localStorage.getItem('pelh3d-era')||e;}catch(err){}if(!SRC[e])e='e1953';
     await setEra(e);
