@@ -146,7 +146,7 @@ input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line
 #map{position:absolute;inset:0;background:light-dark(#e9e7e1,#22262b)}
 #div{position:absolute;top:0;bottom:0;width:0;z-index:800;display:none}
 #div::before{content:"";position:absolute;top:0;bottom:0;left:-1.5px;width:3px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
-#hdl{position:absolute;top:50%;left:-24px;width:48px;height:48px;margin-top:-24px;border-radius:50%;border:3px solid #fff;background:var(--ink);color:var(--bg);cursor:ew-resize;touch-action:none;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+#hdl{position:absolute;top:70%;left:-24px;width:48px;height:48px;margin-top:-24px;border-radius:50%;border:3px solid #fff;background:var(--ink);color:var(--bg);cursor:ew-resize;touch-action:none;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.4)}
 .tag{position:absolute;top:70px;z-index:801;color:#fff;font-weight:700;font-size:14px;padding:4px 10px;border-radius:8px;display:none;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.35)}
 #tagA{background:var(--a);right:calc(100% + 10px)}
 #tagB{background:var(--b);left:10px}
@@ -271,7 +271,7 @@ const cache={};
 function mk(d,pane,scope="main"){
   const key=scope+'|'+d.id+'|'+pane; if(cache[key]) return cache[key];
   const o={pane,maxZoom:16};let l;
-  if(d.k==='cen') l=L.tileLayer(d.u,{...o,tileSize:512,zoomOffset:-1,minZoom:1,maxNativeZoom:13,attribution:ATT_E});
+  if(d.k==='cen') l=L.tileLayer(d.u,{...o,tileSize:512,zoomOffset:-1,minZoom:1,maxNativeZoom:13,attribution:d.id==='o50'?'<a href="https://geoportal.gov.cz/php/micka/record/basic/60b09c14-9538-4a0f-a66c-6118c0a80164">CENIA, GEODIS 2010 · VGHMÚř / MO ČR 2009 · CC BY 4.0</a>':ATT_E});
   else if(d.k==='tile') l=L.tileLayer(d.u,{...o,maxNativeZoom:d.mx,attribution:ATT_C});
   else l=L.tileLayer.wms(ARCH,{...o,layers:d.l,styles:'',format:'image/jpeg',version:'1.3.0',tileSize:512,attribution:ATT_C});
   return cache[key]=track(l);
@@ -279,7 +279,7 @@ function mk(d,pane,scope="main"){
 const OV={
   bud:()=>L.tileLayer.wms(CZ+'/arcgis/services/RUIAN/MapServer/WMSServer',{pane:'ov',layers:'StavebniObjekt',styles:'',format:'image/png',transparent:true,version:'1.3.0',tileSize:512,maxZoom:16,attribution:ATT_C}),
   par:()=>L.tileLayer.wms(CZ+'/arcgis/services/RUIAN/MapServer/WMSServer',{pane:'ov',layers:'Parcela',styles:'',format:'image/png',transparent:true,version:'1.3.0',tileSize:512,maxZoom:16,attribution:ATT_C}),
-  r50:()=>L.tileLayer.wms('https://gis.cenia.cz/geoserver/ortofotomapa_historicka_roky/wms',{pane:'ov',layers:'ortofotomapa_historicka_roky',styles:'',format:'image/png',transparent:true,version:'1.1.1',tileSize:512,maxZoom:16,attribution:ATT_E})
+  r50:()=>L.tileLayer.wms('https://gis.cenia.cz/geoserver/ortofotomapa_historicka_roky/wms',{pane:'ov',layers:'ortofotomapa_historicka_roky',styles:'',format:'image/png',transparent:true,version:'1.1.1',tileSize:512,maxZoom:16,attribution:d.id==='o50'?'<a href="https://geoportal.gov.cz/php/micka/record/basic/60b09c14-9538-4a0f-a66c-6118c0a80164">CENIA, GEODIS 2010 · VGHMÚř / MO ČR 2009 · CC BY 4.0</a>':ATT_E})
 };
 const ovL={};
 

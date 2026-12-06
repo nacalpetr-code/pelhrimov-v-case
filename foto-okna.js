@@ -29,10 +29,15 @@ export async function photoWindows({THREE, scene, bounds, localX, localZ, visit}
       }
       plate(3.1,2.1,0x794b36,0);
       const panel=plate(2.94,1.94,0xe7ddca,0.01);
+      const label=document.createElement('canvas');label.width=768;label.height=512;
+      const ink=label.getContext('2d');ink.fillStyle='#ede2cf';ink.fillRect(0,0,768,512);
+      ink.fillStyle='#372e26';ink.textAlign='center';ink.font='36px system-ui';ink.fillText(Fotky.date(p),384,195);
+      ink.font='26px system-ui';ink.fillText('Katalogový záznam',384,265);ink.fillText(p.id,384,310);
+      panel.material.map=new THREE.CanvasTexture(label);panel.material.color.set(0xffffff);
       const current=frame;
       if(Fotky.free(p)&&p.nahled_url)new THREE.TextureLoader().load(p.nahled_url,texture=>{
         if(frame!==current){texture.dispose();return;}
-        texture.colorSpace=THREE.SRGBColorSpace;panel.material.map=texture;panel.material.color.set(0xffffff);
+        texture.colorSpace=THREE.SRGBColorSpace;panel.material.map.dispose();panel.material.map=texture;panel.material.color.set(0xffffff);
         const ratio=texture.image.width/texture.image.height;panel.scale.set(Math.min(1,ratio*1.94/2.94),Math.min(1,2.94/(1.94*ratio)),1);panel.material.needsUpdate=true;
       },undefined,()=>{});
       details.hidden=false;const card=Fotky.card(p);

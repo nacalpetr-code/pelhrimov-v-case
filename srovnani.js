@@ -24,7 +24,7 @@ function comparison({crs, layers, makeLayer, swipe, center, zoom}) {
     if(active[i])maps[i].removeLayer(active[i]);
     const layer=makeLayer(layers().find(l=>l.id===id),'tilePane','compare-'+i);
     active[i]=layer;const msg=$(names[i]+'State');msg.textContent='';
-    layer.off('tileerror',layer.compareError).off('tileload',layer.compareLoad);
+    if(layer.compareError)layer.off('tileerror',layer.compareError).off('tileload',layer.compareLoad);
     layer.compareError=()=>{msg.textContent='Část podkladu je nedostupná';};
     layer.compareLoad=()=>{msg.textContent='';};
     layer.on('tileerror',layer.compareError).on('tileload',layer.compareLoad).addTo(maps[i]);

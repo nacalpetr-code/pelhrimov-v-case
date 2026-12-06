@@ -11,6 +11,11 @@ const Fotky = (() => {
       image.src=p.nahled_url; el.append(image);
     }
     el.append(text('p',date(p)+' · '+(p.autor || 'Autor neznámý')+' · '+(p.licence || 'Licence neznámá')),text('p',p.poznamka));
+    if (free(p) && p.licence.startsWith('CC BY')) {
+      const license=text('a',p.licence);
+      license.href='https://creativecommons.org/licenses/'+(p.licence.includes('-SA')?'by-sa':'by')+'/'+p.licence.split(' ').at(-1)+'/';
+      license.target='_blank';license.rel='noopener';el.append(license,document.createTextNode(' · '));
+    }
     const link=text('a',p.zdroj_nazev+' ↗'); link.href=p.zdroj_url;link.target='_blank';link.rel='noopener';el.append(link);
     return el;
   }
