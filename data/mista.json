@@ -1,0 +1,21 @@
+{
+  "region": "Pelhřimovsko",
+  "mista": [
+    {
+      "id": "od-vysocina",
+      "nazev": "Obchodní dům Vysočina",
+      "lat": 49.432389,
+      "lon": 15.222606,
+      "popis": "Archivní průhled Solní ulicí z roku 1936 zachycuje domy, které podle popisu archivu ustoupily obchodnímu domu.",
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm1957.html"
+    },
+    {
+      "id": "kaufland",
+      "nazev": "Kaufland · Pražská 2276",
+      "lat": 49.4392911,
+      "lon": 15.2114831,
+      "popis": "Na ortofotu z roku 2004 je u Pražské nezastavěná plocha. V roce 2007 už vidíme střechu prodejny a řady aut na parkovišti. Městská kronika datuje stavbu od června do listopadu 2006 a otevření do prosince.",
+      "zdroj": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-20-lety-rok-2006/"
+    }
+  ]
+}

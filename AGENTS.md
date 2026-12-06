@@ -35,3 +35,6 @@ Statické HTML bez build kroku. Knihovny z CDN (jsDelivr). Mapové podklady se n
 - Ve 3D je rovný terén (výškový model DMR5G je na `ags.cuzk.gov.cz/arcgis2/rest/services/dmr5g/ImageServer`, CORS funguje) a nejsou kolize se zdmi.
 - Nominatim a Overpass jsou veřejné služby s omezeným počtem dotazů. Overpass byl při stavbě přetížený, proto se budovy berou z RÚIAN.
 - Císařské otisky stabilního katastru a I. vojenské mapování nejsou pro Vysočinu dostupné jako volná dlaždicová služba, v mapě jsou jen odkazy.
+
+## Místa a fotografie
+Prohlídka čte data/mista.json. Nové místo potřebuje stabilní id, název, lat/lon ve WGS84, stručný doložený popis a URL zdroje. Fotografie jsou v data/fotky.json, kontrola se spouští příkazem node scripts/validate.js. Souřadnice mohou označovat objekt, ulici či obec. Neznámé stanoviště nesmí být prezentováno jako přesné. Při rozšíření na jiné město ověřte poštovní obvod, rozsah validátoru, pokrytí a práva mapových služeb, souřadnicový systém a zvlášť hranice modelu 3D.
