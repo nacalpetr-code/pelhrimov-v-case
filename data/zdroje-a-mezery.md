@@ -1,6 +1,30 @@
 # Katalog fotografií: zdroje a mezery
 
-Stav po datové fázi na větvi `foto-katalog`. Mapa, 3D ani vzhled se neměnily. `node scripts/validate.js` hlásí **268** ověřených záznamů.
+Stav po průchodu kandidátů na větvi `foto-kandidati`. Mapa, 3D ani vzhled se neměnily. Z 91 karet Šechtla bez jisté obce se 44 přesunulo do katalogu (19 dům, 8 ulice nebo náměstí, 17 jen obec). film35mm5660 je tentýž záběr jako film35mm5658 a podruhé se nepočítá. V kandidátech zůstává 47 karet Šechtla a dřívější stopy mimo něj. Náhledy z archivu Šechtl a Voseček se nepřidaly: podmínky je na web bez svolení nepustí. Návrh žádosti je níže, nikomu se neposílal.
+
+Předchozí datová fáze (`foto-katalog`) skončila na **268** ověřených záznamech. Po tomto průchodu je záznamů 312.
+
+## Podmínky archivu Šechtl a Voseček
+
+Karta snímku, například [film35mm5636](https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5636.html#license), říká: „Napište nám, pokud máte nějaké další informace o fotografii, nebo máte-li zájem o reprodukci či jiné využití fotografie. Práva vlastní Marie Michaela Šechtlová. Správce fotobanky Jan Hubička.“
+
+Anglická verze téže karty ([en/…/film35mm5636](https://sechtl-vosecek.ucw.cz/en/cml/35mm/film35mm5636.html)): „All rights reserved, the copyright owner is © Marie Michaela Šechtlová.“
+
+V značení schema.org má snímek `copyrightNotice` „© Marie Michaela Šechtlová“, odkaz `license` vede na kotvu `#license` téže karty a `acquireLicensePage` vede na [tisk.html](https://sechtl-vosecek.ucw.cz/tisk.html). Ta stránka nabízí placené tisky. Příprava fotografie a autorský honorář je 200 Kč do velikosti A4, 500 Kč u kinofilmu a skleněných negativů do 30×40 cm a 1 000 Kč u větších formátů. Objednávka jde na muzeum@sechtl-vosecek.ucw.cz.
+
+Volnou licenci (Public Domain, CC0, CC BY, CC BY-SA) karty nemají. Text [digitalizace6.html](https://sechtl-vosecek.ucw.cz/digitalizace6.html) je na stránce označený „Tento text je již zastaralý“. Věta, že archiv kopírování náhledů toleruje a část fotografií v malém rozlišení uvolnil na Wikimedia Commons, se proto nebere jako svolení ke všem snímkům v katalogu.
+
+Kontakty z karet a patičky: marie@sechtl-vosecek.ucw.cz (držitelka práv), muzeum@sechtl-vosecek.ucw.cz (reprodukce a jiné využití), honza@sechtl-vosecek.ucw.cz (Jan Hubička, správce fotobanky).
+
+### Návrh žádosti, neodesláno
+
+Komu: Marie Michaela Šechtlová, marie@sechtl-vosecek.ucw.cz. Na vědomí muzeum@sechtl-vosecek.ucw.cz a honza@sechtl-vosecek.ucw.cz.
+
+O co žádat: o svolení ukazovat na nekomerčním webu Pelhřimovsko v čase (GitHub Pages, https://nacalpetr-code.github.io/pelhrimov-v-case/) náhledy v tom rozlišení, které archiv sám dává na kartě. U každého snímku by byl autor, odkaz na kartu a označení © Marie Michaela Šechtlová. Nejde o prodej tisků ani o převod licence. Seznam by tvořily identifikátory karet, které katalog cituje (pole `zdroj_url`). Žádost se neodeslala.
+
+## Předchozí průchod
+
+Stav po datové fázi na větvi `foto-katalog`. Mapa, 3D ani vzhled se neměnily. `node scripts/validate.js` tehdy hlásil **268** ověřených záznamů.
 
 Síť na `https://commons.wikimedia.org` a `https://sechtl-vosecek.ucw.cz` v tomhle běhu šla (Commons nejdřív HTTP 301 na hlavní stránku, GET 200; Šechtl HTTP 200).
 
@@ -18,7 +42,7 @@ Původních 88 záznamů zůstalo. Volný obraz v celém katalogu je teď 10 sou
 
 Použitelná poloha znamená, že bod leží v obvodu validátoru a přesnost je `obec`, `ulice` nebo `presna`. `presna` se nepoužila: stanoviště fotografa karty skoro nikde nezaměřují. Směr je jen tam, kde popis říká „od východu“ nebo „od západu“, a je to světová strana, ne měřený azimut.
 
-Snímky, které se otevřely a na mapu nepatří, jsou v [data/kandidati.md](kandidati.md) (91 karet Šechtla a několik dalších stop).
+Snímky, které se tehdy otevřely a na mapu nepatřily, byly v [data/kandidati.md](kandidati.md) (91 karet Šechtla a několik dalších stop). Po průchodu kandidátů jich v tom souboru zůstává 47 a stopy mimo Šechtla.
 
 ## Odkud nových 180 položek je
 
