@@ -381,7 +381,13 @@ function updLinks(){
   $('lnkMapy').href=`https://mapy.com/cs/19stoleti?x=${c.lng.toFixed(5)}&y=${c.lat.toFixed(5)}&z=${z}`;
 }
 
-photoLayer(map,p=>map.setView([p.lat,p.lon],13));
+function compareSwipe(p) {
+  map.closePopup();
+  map.setView([p.lat,p.lon],p.presnost==='obec'?11:13);
+  Object.assign(st,{A:'o50',B:'now',m:'swipe',f:0.5});
+  render();
+}
+photoLayer(map,compareSwipe);
 buildTL();render();updLinks();loadYears();
 }
 </script>
