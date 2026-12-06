@@ -43,7 +43,7 @@ button,select{font:inherit;color:inherit}
 @media (max-width:700px){#ttl b{font-size:16px}#ttl a{display:none}#mini{width:130px;height:130px}#help{display:none}#alt{right:150px}#note{top:auto;bottom:150px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-</head>
+<style>#windows{position:fixed;left:8px;bottom:110px;z-index:5;padding:8px;max-width:min(320px,88vw)}#windows select{max-width:100%;display:block}#windowDetails{max-height:25vh;overflow:auto}#windowDetails img{display:none}#windowDetails h3,#windowDetails p{margin:5px 0}@media(max-width:700px){#windows{bottom:155px}}</style></head>
 <body>
 <canvas id="c" tabindex="0" aria-label="3D procházka Pelhřimovem"></canvas>
 <div id="top">
@@ -59,6 +59,7 @@ button,select{font:inherit;color:inherit}
   </div>
   <select id="poi" class="card" aria-label="Skočit na místo"><option value="">Skočit na místo…</option></select>
 </div>
+<div id="windows" class="card"><label>Okna do minulosti <select id="photoWindow"><option value="">Vybrat snímek…</option></select></label><div id="windowDetails" hidden></div></div>
 <div id="note" class="card">Zjednodušená rekonstrukce: půdorysy jsou dnešní (RÚIAN), které domy tehdy stály, je odhadnuto ze staré mapy a snímku, výšky a střechy jsou přibližné.</div>
 <div id="help" class="card"><p><b>Ovládání:</b> táhni myší = rozhlížení · W A S D / šipky = chůze · Shift = rychleji · v režimu Let kolečko = výška</p><small>Na mobilu: kroužek vlevo = chůze, tažení prstem = rozhlížení. Na minimapu klikni pro přesun.</small></div>
 <canvas id="mini" class="card" width="380" height="380" aria-label="Minimapa – klikni pro přesun"></canvas>
@@ -66,9 +67,12 @@ button,select{font:inherit;color:inherit}
 <div id="alt"><button id="up" class="card" aria-label="Výš">▲</button><button id="dn" class="card" aria-label="Níž">▼</button></div>
 <div id="load" class="card" role="status"><b>Stavím Pelhřimov…</b><div id="bar"><i></i></div><p id="lmsg">Načítám půdorysy budov z RÚIAN</p></div>
 
+<script src="fotky.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/proj4@2.11.0/dist/proj4.js"></script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
 <script type="module">
 import * as THREE from 'three';
+import {photoWindows} from './foto-okna.js';
 const $=id=>document.getElementById(id);
 const CX=-695077, CY=-1123012;               // Masarykovo náměstí (S-JTSK)
 const BB=[-697400,-1125100,-692800,-1121000]; // x0,y0,x1,y1 v S-JTSK
@@ -314,6 +318,9 @@ const sel=$('poi');POIS.forEach((p,i)=>{const o=document.createElement('option')
 function goTo(X,Y,LX,LY){pos.x=lx(X);pos.z=lz(Y);if(LX!=null){const dx=lx(LX)-pos.x,dz=lz(LY)-pos.z;yaw=Math.atan2(-dx,-dz);}updateDetail();}
 sel.onchange=()=>{const p=POIS[sel.value];if(p){goTo(p[1],p[2],p[3],p[4]);}sel.value='';canvas.focus();};
 
+photoWindows({THREE,scene,bounds:BB,localX:lx,localZ:lz,visit:(x,y,tx,ty)=>{
+  keys.clear();joy.x=joy.y=0;setFly(false);pitch=0;goTo(x,y,tx,ty);
+}});
 /* ---------- minimapa ---------- */
 const mini=$('mini'),mg=mini.getContext('2d');let miniT=0;const MR=450;
 function drawMini(force){
