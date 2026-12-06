@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Procházka Pelhřimovem</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Spectral:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: hra-procházka, klidná, mapa pod nohama
+   IDEA: vejít do starého leteckého snímku nebo do mapy z roku 1842
+   PICTURE: celá obrazovka 3D, domy podle skutečných půdorysů
+   COLOUR+TYPE: červeň starých map pro aktivní dobu, bílé karty; Spectral + Source Sans 3
+   LAYOUT: nahoře doba a skok na místo, vpravo dole minimapa, vlevo dole ovládání */
+:root{--a:#c0392b;--ink:#16191d;--mut:#5d636a}
+html,body{margin:0;height:100%;overflow:hidden;background:#c9d6df;font:15px/1.45 "Source Sans 3",system-ui,sans-serif;color:var(--ink)}
+*{box-sizing:border-box}
+button,select{font:inherit;color:inherit}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
+.card{background:rgba(255,255,255,.95);border-radius:14px;box-shadow:0 2px 12px rgba(0,0,0,.28)}
+#top{position:fixed;left:max(10px,env(safe-area-inset-left));right:10px;top:max(10px,env(safe-area-inset-top));display:flex;gap:8px;flex-wrap:wrap;align-items:stretch;pointer-events:none;z-index:5}
+#top>*{pointer-events:auto}
+#ttl{padding:7px 12px}
+#ttl b{display:block;font:700 19px/1.1 Spectral,Georgia,serif}
+#ttl a{font-size:13px;color:var(--mut)}
+.seg{display:flex;padding:4px;gap:4px}
+.seg button{min-height:42px;min-width:44px;border:0;border-radius:10px;background:none;padding:0 12px;font-weight:700;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--a);color:#fff}
+#poi{min-height:50px;border:0;padding:0 10px;border-radius:14px;max-width:230px;font-size:16px}
+#mini{position:fixed;right:10px;bottom:max(10px,env(safe-area-inset-bottom));width:190px;height:190px;border-radius:14px;z-index:5;cursor:crosshair;background:#eee}
+#help{position:fixed;left:10px;bottom:max(10px,env(safe-area-inset-bottom));padding:8px 12px;font-size:14px;z-index:5;max-width:min(430px,calc(100% - 220px))}
+#help p{margin:0}
+#help small{color:var(--mut)}
+#joy{position:fixed;left:24px;bottom:110px;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.35);border:2px solid rgba(255,255,255,.8);z-index:6;display:none;touch-action:none}
+#knob{position:absolute;left:41px;top:41px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.9);box-shadow:0 1px 4px rgba(0,0,0,.4)}
+#alt{position:fixed;right:210px;bottom:max(10px,env(safe-area-inset-bottom));display:none;flex-direction:column;gap:6px;z-index:6}
+#alt button{width:48px;height:48px;border:0;border-radius:12px;font-size:20px;font-weight:700;cursor:pointer}
+#load{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);padding:18px 22px;width:min(360px,calc(100% - 32px));z-index:9;text-align:center}
+#load b{font:700 20px/1.2 Spectral,Georgia,serif}
+#bar{height:8px;border-radius:4px;background:#e6e2da;margin-top:12px;overflow:hidden}
+#bar i{display:block;height:100%;width:0;background:var(--a);transition:width .2s}
+#lmsg{margin:8px 0 0;color:var(--mut);font-size:14px}
+#note{position:fixed;left:50%;transform:translateX(-50%);top:max(76px,calc(env(safe-area-inset-top) + 76px));padding:6px 12px;font-size:13px;color:var(--mut);z-index:4;text-align:center;max-width:calc(100% - 20px)}
+@media (max-width:700px){#ttl b{font-size:16px}#ttl a{display:none}#mini{width:130px;height:130px}#help{display:none}#alt{right:150px}#note{top:auto;bottom:150px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="3D procházka Pelhřimovem"></canvas>
+<div id="top">
+  <div id="ttl" class="card"><b>Procházka Pelhřimovem</b><a href="./">← zpět na mapu</a></div>
+  <div class="card seg" role="group" aria-label="Doba">
+    <button data-era="e1842" aria-pressed="false">1842</button>
+    <button data-era="e1953" aria-pressed="true">50. léta</button>
+    <button data-era="now" aria-pressed="false">Dnes</button>
+  </div>
+  <div class="card seg" role="group" aria-label="Režim">
+    <button id="mWalk" aria-pressed="true">Chůze</button>
+    <button id="mFly" aria-pressed="false">Let</button>
+  </div>
+  <select id="poi" class="card" aria-label="Skočit na místo"><option value="">Skočit na místo…</option></select>
+</div>
+<div id="note" class="card">Zjednodušená rekonstrukce: půdorysy jsou dnešní (RÚIAN), které domy tehdy stály, je odhadnuto ze staré mapy a snímku, výšky a střechy jsou přibližné.</div>
+<div id="help" class="card"><p><b>Ovládání:</b> táhni myší = rozhlížení · W A S D / šipky = chůze · Shift = rychleji · v režimu Let kolečko = výška</p><small>Na mobilu: kroužek vlevo = chůze, tažení prstem = rozhlížení. Na minimapu klikni pro přesun.</small></div>
+<canvas id="mini" class="card" width="380" height="380" aria-label="Minimapa – klikni pro přesun"></canvas>
+<div id="joy"><div id="knob"></div></div>
+<div id="alt"><button id="up" class="card" aria-label="Výš">▲</button><button id="dn" class="card" aria-label="Níž">▼</button></div>
+<div id="load" class="card" role="status"><b>Stavím Pelhřimov…</b><div id="bar"><i></i></div><p id="lmsg">Načítám půdorysy budov z RÚIAN</p></div>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const $=id=>document.getElementById(id);
+const CX=-695077, CY=-1123012;               // Masarykovo náměstí (S-JTSK)
+const BB=[-697400,-1125100,-692800,-1121000]; // x0,y0,x1,y1 v S-JTSK
+const lx=X=>X-CX, lz=Y=>-(Y-CY);             // lokální souřadnice: x na východ, z na jih
+const R0E=1024.128, R0C=2048.2600965201932;
+const SRC={
+  e1842:{grid:'cen',svc:'II_vojenske_mapovani',lyr:'II_vojenske_mapovani',base:9,det:10,label:'1842–1852 · II. vojenské mapování'},
+  e1953:{grid:'cen',svc:'ortofotomapa_historicka',lyr:'orto',base:9,det:11,label:'50. léta · letecký snímek'},
+  now:{grid:'cuzk',base:10,det:11,label:'dnes · ortofoto ČÚZK'}
+};
+const POIS=[
+  ['Masarykovo náměstí',-695077,-1123012,-695182,-1122934],
+  ['Kostel sv. Bartoloměje',-695150,-1122975,-695182,-1122934],
+  ['Kostel sv. Víta',-695040,-1122800,-695055,-1122758],
+  ['Dolní (Jihlavská) brána',-694900,-1122880,-694932,-1122860],
+  ['Horní (Rynárecká) brána',-695084,-1123130,-695084,-1123092],
+  ['Zámek (muzeum)',-695160,-1123010,-695202,-1122980],
+  ['Kostel sv. Kříže',-695390,-1123090,-695419,-1123058],
+  ['U nádraží',-695300,-1123780,-695318,-1123824]
+];
+const LANDMARK={bart:[-695182,-1122934],vit:[-695055,-1122758],dolni:[-694932,-1122860],horni:[-695084,-1123092],zamek:[-695202,-1122980],kriz:[-695419,-1123058]};
+
+/* ---------- načítání ---------- */
+const setLoad=(p,m)=>{$('bar').firstChild.style.width=Math.round(p*100)+'%';if(m)$('lmsg').textContent=m;};
+const loadImg=u=>new Promise(res=>{const i=new Image();i.crossOrigin='anonymous';i.onload=()=>res(i);i.onerror=()=>res(null);i.src=u;});
+const gridInfo=(s,z)=>s.grid==='cen'?{res:R0E/2**z,ts:512}:{res:R0C/2**z,ts:256};
+const tileUrl=(s,z,y,x)=>s.grid==='cen'?`https://gis.cenia.cz/mapcache/${s.svc}/wmts/1.0.0/${s.lyr}/default/jtsk:epsg:5514/${z}/${y}/${x}.jpgpng`:`https://ags.cuzk.gov.cz/arcgis1/rest/services/ORTOFOTO/MapServer/tile/${z}/${y}/${x}`;
+async function raster(s,z,bb,prog){
+  const {res,ts}=gridInfo(s,z);
+  const tx0=Math.floor((bb[0]+925000)/res/ts),tx1=Math.floor((bb[2]+925000-1e-6)/res/ts),ty0=Math.floor((-920000-bb[3])/res/ts),ty1=Math.floor((-920000-bb[1]-1e-6)/res/ts);
+  const W=(tx1-tx0+1)*ts,H=(ty1-ty0+1)*ts,c=document.createElement('canvas');c.width=W;c.height=H;
+  const g=c.getContext('2d',{willReadFrequently:true});g.fillStyle='#d8d2c2';g.fillRect(0,0,W,H);
+  const jobs=[];for(let ty=ty0;ty<=ty1;ty++)for(let tx=tx0;tx<=tx1;tx++)jobs.push([tx,ty]);
+  let k=0,done=0;
+  await Promise.all(Array.from({length:8},async()=>{while(k<jobs.length){const [tx,ty]=jobs[k++];const im=await loadImg(tileUrl(s,z,ty,tx));if(im)g.drawImage(im,(tx-tx0)*ts,(ty-ty0)*ts);done++;prog&&prog(done/jobs.length);}}));
+  return {c,g,W,H,res,ox:-925000+tx0*ts*res,oy:-920000-ty0*ts*res,
+    px(x,y){return [Math.floor((x-this.ox)/this.res),Math.floor((this.oy-y)/this.res)];},
+    data(){return this._d||(this._d=g.getImageData(0,0,W,H).data);},drop(){this._d=null;}};
+}
+async function ruian(){
+  const u=`https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/3/query?geometry=${BB.join(',')}&geometryType=esriGeometryEnvelope&inSR=5514&spatialRel=esriSpatialRelIntersects&outFields=kod,pocetpodlazi,zastavenaplocha&returnGeometry=true&outSR=5514&geometryPrecision=1&maxAllowableOffset=0.25&f=json`;
+  const r=await fetch(u);if(!r.ok)throw new Error('RÚIAN '+r.status);const js=await r.json();
+  if(!js.features)throw new Error('RÚIAN bez dat');
+  return js.features.map(f=>{
+    let ring=(f.geometry&&f.geometry.rings&&f.geometry.rings[0]||[]).slice();
+    if(ring.length>3&&ring[0][0]===ring[ring.length-1][0]&&ring[0][1]===ring[ring.length-1][1])ring.pop();
+    let a=0,cx=0,cy=0;for(let i=0;i<ring.length;i++){const [x1,y1]=ring[i],[x2,y2]=ring[(i+1)%ring.length];const cr=x1*y2-x2*y1;a+=cr;cx+=(x1+x2)*cr;cy+=(y1+y2)*cr;}
+    a/=2;if(Math.abs(a)>1e-6){cx/=6*a;cy/=6*a;}else{cx=ring.reduce((s,p)=>s+p[0],0)/ring.length;cy=ring.reduce((s,p)=>s+p[1],0)/ring.length;}
+    return {id:f.attributes.kod,ring,area:Math.abs(a),cx,cy,fl:f.attributes.pocetpodlazi||0};
+  }).filter(b=>b.ring.length>=3&&b.area>4);
+}
+
+/* ---------- odhad, které domy stály ---------- */
+const pip=(x,y,r)=>{let c=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const [xi,yi]=r[i],[xj,yj]=r[j];if(((yi>y)!=(yj>y))&&(x<(xj-xi)*(y-yi)/(yj-yi)+xi))c=!c;}return c;};
+function fpIdx(R,b){
+  let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;for(const [x,y] of b.ring){x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+  const out=[],s=R.res;for(let y=y0+s/2;y<y1;y+=s)for(let x=x0+s/2;x<x1;x+=s)if(pip(x,y,b.ring)){const [i,j]=R.px(x,y);if(i>=0&&j>=0&&i<R.W&&j<R.H)out.push(j*R.W+i);}
+  if(!out.length){const [i,j]=R.px(b.cx,b.cy);if(i>=0&&j>=0&&i<R.W&&j<R.H)out.push(j*R.W+i);}
+  return out;
+}
+function classify1842(R,B){
+  const d=R.data(),W=R.W,H=R.H,m=new Uint8Array(W*H),t=new Uint8Array(W*H),o=new Uint8Array(W*H);
+  for(let k=0,i=0;k<W*H;k++,i+=4){const r=d[i],g=d[i+1],b=d[i+2];m[k]=(r-g>25&&r-b>8&&b-g>-6&&r>110)?1:0;}
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const k=y*W+x;t[k]=m[k]|(x>0?m[k-1]:0)|(x<W-1?m[k+1]:0);}
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const k=y*W+x;o[k]=t[k]|(y>0?t[k-W]:0)|(y<H-1?t[k+W]:0);}
+  for(const b of B){const px=fpIdx(R,b);let c=0;for(const k of px)c+=o[k];b.e42=b.area>=12&&px.length>0&&c/px.length>=0.3;}
+  R.drop();
+}
+function classify1953(R,B){
+  const d=R.data();
+  const val=(x,y)=>{const [i,j]=R.px(x,y);return (i>=0&&j>=0&&i<R.W&&j<R.H)?d[(j*R.W+i)*4]:-1;};
+  for(const b of B){
+    const [ci,cj]=R.px(b.cx,b.cy);if(ci<0||cj<0||ci>=R.W||cj>=R.H)continue;
+    const inside=fpIdx(R,b);let si=0,si2=0;for(const k of inside){const v=d[k*4];si+=v;si2+=v*v;}
+    const mi=si/inside.length,sdi=Math.sqrt(Math.max(0,si2/inside.length-mi*mi));
+    let so=0,so2=0,no=0;const n=b.ring.length;
+    for(let i=0;i<n;i++){const a=b.ring[i],c=b.ring[(i+1)%n];for(const t of [0,.5]){const px=a[0]+(c[0]-a[0])*t,py=a[1]+(c[1]-a[1])*t;let dx=px-b.cx,dy=py-b.cy;const l=Math.hypot(dx,dy)||1;dx/=l;dy/=l;for(const off of [3,5]){const v=val(px+dx*off,py+dy*off);if(v>=0){so+=v;so2+=v*v;no++;}}}}
+    if(!no){b.e53=b.e42;continue;}
+    const mo=so/no,sdo=Math.sqrt(Math.max(0,so2/no-mo*mo));
+    b.e53=b.e42||(b.area>=12&&(Math.abs(mi-mo)/(sdo+8)>=0.55||sdi>=18));
+  }
+  R.drop();
+}
+
+/* ---------- three.js scéna ---------- */
+const canvas=$('c');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.outputColorSpace=THREE.SRGBColorSpace;
+const scene=new THREE.Scene();
+const SKY=new THREE.Color('#c9d6df');scene.background=SKY;scene.fog=new THREE.Fog(SKY,250,2200);
+const camera=new THREE.PerspectiveCamera(70,1,0.3,7000);camera.rotation.order='YXZ';
+scene.add(new THREE.HemisphereLight('#eef4ff','#8a8170',1.15));
+const sun=new THREE.DirectionalLight('#fff4e0',1.6);sun.position.set(-300,500,200);scene.add(sun);
+const maxAniso=renderer.capabilities.getMaxAnisotropy();
+
+function groundMesh(R,y){
+  const tex=new THREE.CanvasTexture(R.c);tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=maxAniso;
+  const w=R.W*R.res,h=R.H*R.res,geo=new THREE.PlaneGeometry(w,h);geo.rotateX(-Math.PI/2);
+  const m=new THREE.Mesh(geo,new THREE.MeshLambertMaterial({map:tex}));
+  m.position.set(lx(R.ox)+w/2,y,lz(R.oy)+h/2);return m;
+}
+const base={};      // era -> mesh
+const blds={};      // era -> mesh
+let B=[],era='e1953',ready=false;
+
+/* detailní dlaždice kolem hráče */
+const det=new Map();const texLoader=new THREE.TextureLoader();texLoader.setCrossOrigin('anonymous');
+let detEra=null,detBusy=0;
+function updateDetail(force){
+  const s=SRC[era],z=s.det,{res,ts}=gridInfo(s,z),size=res*ts;
+  if(detEra!==era||force){for(const [,m] of det){scene.remove(m);m.geometry.dispose();m.material.map&&m.material.map.dispose();m.material.dispose();}det.clear();detEra=era;}
+  const X=pos.x+CX,Y=-pos.z+CY,rad=pos.y>60?Math.min(900,350+pos.y*2):380;
+  const tx0=Math.floor((X-rad+925000)/size),tx1=Math.floor((X+rad+925000)/size),ty0=Math.floor((-920000-(Y+rad))/size),ty1=Math.floor((-920000-(Y-rad))/size);
+  const want=new Set();
+  for(let ty=ty0;ty<=ty1;ty++)for(let tx=tx0;tx<=tx1;tx++){
+    const x0=-925000+tx*size,y1=-920000-ty*size;if(x0+size<BB[0]-200||x0>BB[2]+200||y1<BB[1]-200||y1-size>BB[3]+200)continue;
+    const key=`${z}/${ty}/${tx}`;want.add(key);if(det.has(key))continue;
+    const geo=new THREE.PlaneGeometry(size,size);geo.rotateX(-Math.PI/2);
+    const mat=new THREE.MeshLambertMaterial({transparent:true,opacity:0,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2});
+    const m=new THREE.Mesh(geo,mat);m.position.set(lx(x0)+size/2,0.02,lz(y1)+size/2);m.renderOrder=1;det.set(key,m);scene.add(m);
+    detBusy++;texLoader.load(tileUrl(s,z,ty,tx),t=>{detBusy--;t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=maxAniso;if(!det.has(key)||detEra!==era){t.dispose();return;}mat.map=t;mat.opacity=1;mat.transparent=false;mat.needsUpdate=true;},undefined,()=>{detBusy--;});
+  }
+  for(const [key,m] of det)if(!want.has(key)){scene.remove(m);m.geometry.dispose();m.material.map&&m.material.map.dispose();m.material.dispose();det.delete(key);}
+}
+
+/* ---------- budovy ---------- */
+const hash=n=>{n=(n^61)^(n>>>16);n=n+(n<<3);n=n^(n>>>4);n=Math.imul(n,0x27d4eb2d);n=n^(n>>>15);return (n>>>0)/4294967296;};
+const PAL={
+  old:{wall:['#efe6d2','#e8d9b5','#f2ece0','#e3cfa6','#dcd3c0','#f0e2c2'],roof:['#8e3b2a','#7d3424','#9a4630','#6f3a2c','#5e5650']},
+  now:{wall:['#f1eee8','#e8e2d6','#e4dccb','#d9d6cf','#efe3c8','#cfd4d6','#e9d8c4'],roof:['#8e3b2a','#7d3424','#4a4a4a','#5b5550','#9a4630'],flat:'#8d8f91'}
+};
+function hull(pts){const p=pts.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]);const cr=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]);const lo=[],up=[];for(const q of p){while(lo.length>=2&&cr(lo[lo.length-2],lo[lo.length-1],q)<=0)lo.pop();lo.push(q);}for(let i=p.length-1;i>=0;i--){const q=p[i];while(up.length>=2&&cr(up[up.length-2],up[up.length-1],q)<=0)up.pop();up.push(q);}up.pop();lo.pop();return lo.concat(up);}
+function obb(pts){const h=hull(pts);let best=null;for(let i=0;i<h.length;i++){const a=h[i],b=h[(i+1)%h.length];let ux=b[0]-a[0],uy=b[1]-a[1];const l=Math.hypot(ux,uy);if(l<1e-6)continue;ux/=l;uy/=l;const vx=-uy,vy=ux;let mnu=1e9,mxu=-1e9,mnv=1e9,mxv=-1e9;for(const p of h){const du=p[0]*ux+p[1]*uy,dv=p[0]*vx+p[1]*vy;mnu=Math.min(mnu,du);mxu=Math.max(mxu,du);mnv=Math.min(mnv,dv);mxv=Math.max(mxv,dv);}const ar=(mxu-mnu)*(mxv-mnv);if(!best||ar<best.ar)best={ar,ux,uy,vx,vy,mnu,mxu,mnv,mxv};}
+  if(!best)return null;if(best.mxu-best.mnu<best.mxv-best.mnv){const o=best;best={ar:o.ar,ux:o.vx,uy:o.vy,vx:-o.ux,vy:-o.uy,mnu:o.mnv,mxu:o.mxv,mnv:-o.mxu,mxv:-o.mnu};}return best;}
+function landmarkOf(b){for(const [k,[x,y]] of Object.entries(LANDMARK))if(pip(x,y,b.ring))return k;return null;}
+
+function buildEra(e){
+  const P=[],C=[];const col=new THREE.Color();
+  const tri=(a,b,c,hex)=>{const ux=b[0]-a[0],uy=b[1]-a[1],uz=b[2]-a[2],vx=c[0]-a[0],vy=c[1]-a[1],vz=c[2]-a[2];const ny=uz*vx-ux*vz;P.push(...a,...b,...c);col.set(hex);for(let i=0;i<3;i++)C.push(col.r,col.g,col.b);return ny;};
+  const face=(a,b,c,hex,wantUp)=>{const ux=b[0]-a[0],uy=b[1]-a[1],uz=b[2]-a[2],vx=c[0]-a[0],vy=c[1]-a[1],vz=c[2]-a[2];const ny=uz*vx-ux*vz;if((ny>=0)===wantUp)tri(a,b,c,hex);else tri(a,c,b,hex);};
+  const wallQuad=(a,b,h0,h1,hex,cx,cz)=>{ // a,b = [x,z]
+    const mx=(a[0]+b[0])/2-cx,mz=(a[1]+b[1])/2-cz;const dx=b[0]-a[0],dz=b[1]-a[1];let nx=dz,nz=-dx;if(nx*mx+nz*mz<0){nx=-nx;nz=-nz;}
+    const p0=[a[0],h0,a[1]],p1=[b[0],h0,b[1]],p2=[b[0],h1,b[1]],p3=[a[0],h1,a[1]];
+    const ux=p1[0]-p0[0],uy=p1[1]-p0[1],uz=p1[2]-p0[2],vx=p2[0]-p0[0],vy=p2[1]-p0[1],vz=p2[2]-p0[2];
+    const fnx=uy*vz-uz*vy,fnz=ux*vy-uy*vx;
+    if(fnx*nx+fnz*nz>=0){tri(p0,p1,p2,hex);tri(p0,p2,p3,hex);}else{tri(p0,p2,p1,hex);tri(p0,p3,p2,hex);}
+  };
+  const old=e!=='now',pal=old?PAL.old:PAL.now;
+  for(const b of B){
+    if(e==='e1842'&&!b.e42)continue;if(e==='e1953'&&!b.e53)continue;
+    const r=hash(b.id),r2=hash(b.id*7+3);
+    const ring=b.ring.map(([x,y])=>[lx(x),lz(y)]),cx=lx(b.cx),cz=lz(b.cy);
+    let fl=b.fl>=2?Math.min(b.fl,old?3:14):(b.area<30?1:b.area<75?1:2);
+    let h=fl*3+0.4,wall=pal.wall[Math.floor(r*pal.wall.length)],roof=pal.roof[Math.floor(r2*pal.roof.length)];
+    const lm=landmarkOf(b);let pitch=old?42:35,roofType=null;
+    if(lm==='bart'){h=15;pitch=52;wall='#ece4d0';roof='#6f3a2c';}
+    else if(lm==='vit'||lm==='kriz'){h=10;pitch=52;wall='#ece4d0';roof='#6f3a2c';}
+    else if(lm==='dolni'||lm==='horni'){h=20;roofType='hip';wall='#e6dcc4';roof='#5a3a2e';}
+    else if(lm==='zamek'){h=Math.max(h,10);}
+    if(b.area<30)roof=old?'#6e5a48':'#6b6b6b';
+    // stěny
+    for(let i=0;i<ring.length;i++)wallQuad(ring[i],ring[(i+1)%ring.length],0,h,wall,cx,cz);
+    // střecha
+    const ob=obb(ring);const rect=ob?b.area/ob.ar:0;
+    if(!roofType){
+      if(!old&&(fl>=3||b.area>700))roofType='flat';
+      else if(rect>0.8&&b.area<1500)roofType='gable';
+      else if(b.area<900)roofType='hip';else roofType='flat';
+    }
+    if(roofType==='gable'&&ob){
+      const {ux,uy,vx,vy,mnu,mxu,mnv,mxv}=ob,o=0.35;
+      const P2=(u,v)=>[u*ux+v*vx,v*vy+u*uy];
+      const c00=P2(mnu-o,mnv-o),c10=P2(mxu+o,mnv-o),c11=P2(mxu+o,mxv+o),c01=P2(mnu-o,mxv+o);
+      const vm=(mnv+mxv)/2,rh=Math.min(12,((mxv-mnv)/2)*Math.tan(pitch*Math.PI/180));
+      const r0=P2(mnu-o,vm),r1=P2(mxu+o,vm),he=h-0.2;
+      const A=[c00[0],he,c00[1]],Bq=[c10[0],he,c10[1]],Cq=[c11[0],he,c11[1]],D=[c01[0],he,c01[1]],R0=[r0[0],h+rh,r0[1]],R1=[r1[0],h+rh,r1[1]];
+      face(A,Bq,R1,roof,true);face(A,R1,R0,roof,true);face(Cq,D,R0,roof,true);face(Cq,R0,R1,roof,true);
+      const g0=P2(mnu,mnv),g1=P2(mnu,mxv),g2=P2(mxu,mnv),g3=P2(mxu,mxv),gr0=P2(mnu,vm),gr1=P2(mxu,vm);
+      tri([g0[0],h,g0[1]],[g1[0],h,g1[1]],[gr0[0],h+rh,gr0[1]],wall);tri([g0[0],h,g0[1]],[gr0[0],h+rh,gr0[1]],[g1[0],h,g1[1]],wall);
+      tri([g2[0],h,g2[1]],[g3[0],h,g3[1]],[gr1[0],h+rh,gr1[1]],wall);tri([g2[0],h,g2[1]],[gr1[0],h+rh,gr1[1]],[g3[0],h,g3[1]],wall);
+      if(lm==='bart'||lm==='vit'||lm==='kriz'){ // věž na západním konci
+        const westU=(ux<0)?mxu:mnu,tw=lm==='bart'?8:6,th=lm==='bart'?42:26;
+        const tc=P2(westU+(westU===mnu?tw/2:-tw/2),vm),hw=tw/2;
+        const q=[[tc[0]-hw,tc[1]-hw],[tc[0]+hw,tc[1]-hw],[tc[0]+hw,tc[1]+hw],[tc[0]-hw,tc[1]+hw]];
+        for(let i=0;i<4;i++)wallQuad(q[i],q[(i+1)%4],0,th,'#e9e1cc',tc[0],tc[1]);
+        const ap=[tc[0],th+(lm==='bart'?14:9),tc[1]];for(let i=0;i<4;i++)face([q[i][0],th,q[i][1]],[q[(i+1)%4][0],th,q[(i+1)%4][1]],ap,'#3f4a45',true);
+      }
+    }else if(roofType==='hip'){
+      const rh=lm==='dolni'||lm==='horni'?7:Math.min(7,0.35*Math.sqrt(b.area));
+      const ap=[cx,h+rh,cz];for(let i=0;i<ring.length;i++){const a=ring[i],c=ring[(i+1)%ring.length];face([a[0],h,a[1]],[c[0],h,c[1]],ap,roof,true);}
+    }else{
+      const v2=ring.map(([x,z])=>new THREE.Vector2(x,z));let idx;try{idx=THREE.ShapeUtils.triangulateShape(v2,[]);}catch(err){idx=[];}
+      for(const [i,j,k] of idx)face([ring[i][0],h,ring[i][1]],[ring[j][0],h,ring[j][1]],[ring[k][0],h,ring[k][1]],old?roof:pal.flat,true);
+    }
+  }
+  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(P,3));geo.setAttribute('color',new THREE.Float32BufferAttribute(C,3));geo.computeVertexNormals();
+  return new THREE.Mesh(geo,new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide}));
+}
+
+/* ---------- přepínání doby ---------- */
+async function setEra(e){
+  era=e;document.querySelectorAll('[data-era]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.era===e)));
+  try{localStorage.setItem('pelh3d-era',e);}catch(err){}
+  if(!base[e]){
+    $('load').style.display='block';setLoad(0,'Načítám podklad: '+SRC[e].label);
+    const R=await raster(SRC[e],SRC[e].base,BB,p=>setLoad(p));base[e]=groundMesh(R,0);
+  }
+  if(!blds[e])blds[e]=buildEra(e);
+  for(const k in base)base[k].visible=k===e;
+  for(const k in blds){if(blds[k].parent!==scene)scene.add(blds[k]);blds[k].visible=k===e;}
+  if(!base[e].parent)scene.add(base[e]);
+  $('load').style.display='none';updateDetail(true);drawMini(true);
+}
+
+/* ---------- ovládání ---------- */
+const pos=new THREE.Vector3(0,1.7,0);let yaw=0,pitch=-0.05,fly=false,alt=60;
+const keys=new Set();
+addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;keys.add(e.code);if(e.code.startsWith('Arrow')||e.code==='Space')e.preventDefault();});
+addEventListener('keyup',e=>keys.delete(e.code));
+addEventListener('blur',()=>keys.clear());
+let drag=null;const joy={id:null,x:0,y:0};
+canvas.addEventListener('pointerdown',e=>{canvas.focus();drag={id:e.pointerId,x:e.clientX,y:e.clientY};canvas.setPointerCapture(e.pointerId);});
+canvas.addEventListener('pointermove',e=>{if(!drag||drag.id!==e.pointerId)return;const k=e.pointerType==='touch'?0.006:0.004;yaw-=(e.clientX-drag.x)*k;pitch=Math.max(-1.45,Math.min(1.45,pitch-(e.clientY-drag.y)*k));drag.x=e.clientX;drag.y=e.clientY;});
+const endDrag=e=>{if(drag&&drag.id===e.pointerId)drag=null;};
+canvas.addEventListener('pointerup',endDrag);canvas.addEventListener('pointercancel',endDrag);
+canvas.addEventListener('wheel',e=>{if(!fly)return;e.preventDefault();alt=Math.max(4,Math.min(600,alt*(e.deltaY>0?1.12:0.89)));},{passive:false});
+const jEl=$('joy'),knob=$('knob');
+if(matchMedia('(pointer: coarse)').matches){jEl.style.display='block';}
+jEl.addEventListener('pointerdown',e=>{joy.id=e.pointerId;jEl.setPointerCapture(e.pointerId);joyMove(e);});
+jEl.addEventListener('pointermove',e=>{if(joy.id===e.pointerId)joyMove(e);});
+const joyEnd=e=>{if(joy.id!==e.pointerId)return;joy.id=null;joy.x=joy.y=0;knob.style.transform='';};
+jEl.addEventListener('pointerup',joyEnd);jEl.addEventListener('pointercancel',joyEnd);
+function joyMove(e){const r=jEl.getBoundingClientRect();let dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);const l=Math.hypot(dx,dy),m=r.width/2-22;if(l>m){dx*=m/l;dy*=m/l;}joy.x=dx/m;joy.y=dy/m;knob.style.transform=`translate(${dx}px,${dy}px)`;}
+function setFly(f){fly=f;$('mWalk').setAttribute('aria-pressed',String(!f));$('mFly').setAttribute('aria-pressed',String(f));$('alt').style.display=f?'flex':'none';if(f){alt=Math.max(alt,60);pitch=-0.5;}else pitch=-0.05;scene.fog.far=f?5200:2200;updateDetail();}
+$('mWalk').onclick=()=>setFly(false);$('mFly').onclick=()=>setFly(true);
+let altHold=0;for(const [id,d] of [['up',1],['dn',-1]]){const b=$(id);b.addEventListener('pointerdown',()=>altHold=d);b.addEventListener('pointerup',()=>altHold=0);b.addEventListener('pointerleave',()=>altHold=0);}
+document.querySelectorAll('[data-era]').forEach(b=>b.onclick=()=>{if(ready)setEra(b.dataset.era);});
+const sel=$('poi');POIS.forEach((p,i)=>{const o=document.createElement('option');o.value=i;o.textContent=p[0];sel.appendChild(o);});
+function goTo(X,Y,LX,LY){pos.x=lx(X);pos.z=lz(Y);if(LX!=null){const dx=lx(LX)-pos.x,dz=lz(LY)-pos.z;yaw=Math.atan2(-dx,-dz);}updateDetail();}
+sel.onchange=()=>{const p=POIS[sel.value];if(p){goTo(p[1],p[2],p[3],p[4]);}sel.value='';canvas.focus();};
+
+/* ---------- minimapa ---------- */
+const mini=$('mini'),mg=mini.getContext('2d');let miniT=0;const MR=450;
+function drawMini(force){
+  const now=performance.now();if(!force&&now-miniT<150)return;miniT=now;
+  const W=mini.width,s=W/(2*MR);mg.fillStyle='#ece8df';mg.fillRect(0,0,W,W);
+  mg.fillStyle=era==='now'?'#7d7f82':'#a5523d';
+  for(const b of B){if(era==='e1842'&&!b.e42)continue;if(era==='e1953'&&!b.e53)continue;const dx=lx(b.cx)-pos.x,dz=lz(b.cy)-pos.z;if(Math.abs(dx)>MR+60||Math.abs(dz)>MR+60)continue;
+    mg.beginPath();b.ring.forEach(([x,y],i)=>{const X=(lx(x)-pos.x)*s+W/2,Z=(lz(y)-pos.z)*s+W/2;i?mg.lineTo(X,Z):mg.moveTo(X,Z);});mg.fill();}
+  mg.save();mg.translate(W/2,W/2);mg.rotate(-yaw);mg.fillStyle='#c0392b';mg.beginPath();mg.moveTo(0,-16);mg.lineTo(10,10);mg.lineTo(0,4);mg.lineTo(-10,10);mg.closePath();mg.fill();mg.restore();
+  mg.fillStyle='#16191d';mg.font='600 20px "Source Sans 3",sans-serif';mg.fillText('S',W/2-6,22);
+}
+mini.addEventListener('click',e=>{const r=mini.getBoundingClientRect();const s=(2*MR)/r.width;pos.x+=(e.clientX-r.left-r.width/2)*s;pos.z+=(e.clientY-r.top-r.height/2)*s;updateDetail();drawMini(true);});
+
+/* ---------- smyčka ---------- */
+function resize(){const w=innerWidth,h=innerHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();}
+addEventListener('resize',resize);resize();
+let last=performance.now(),detT=0;
+function loop(t){
+  const dt=Math.min(0.1,(t-last)/1000);last=t;
+  let f=0,s=0;if(keys.has('KeyW')||keys.has('ArrowUp'))f+=1;if(keys.has('KeyS')||keys.has('ArrowDown'))f-=1;if(keys.has('KeyD'))s+=1;if(keys.has('KeyA'))s-=1;
+  if(keys.has('ArrowLeft'))yaw+=1.6*dt;if(keys.has('ArrowRight'))yaw-=1.6*dt;
+  f-=joy.y;s+=joy.x;
+  const sp=(fly?Math.max(25,alt*0.6):4.5)*(keys.has('ShiftLeft')||keys.has('ShiftRight')?3:1);
+  const fx=-Math.sin(yaw),fz=-Math.cos(yaw),rx=Math.cos(yaw),rz=-Math.sin(yaw);
+  pos.x+=(fx*f+rx*s)*sp*dt;pos.z+=(fz*f+rz*s)*sp*dt;
+  pos.x=Math.max(lx(BB[0]),Math.min(lx(BB[2]),pos.x));pos.z=Math.max(lz(BB[3]),Math.min(lz(BB[1]),pos.z));
+  if(fly){if(keys.has('KeyE')||keys.has('PageUp')||altHold>0)alt=Math.min(600,alt*(1+dt));if(keys.has('KeyQ')||keys.has('PageDown')||altHold<0)alt=Math.max(4,alt*(1-dt));}
+  const ty=fly?alt:1.7;pos.y+=(ty-pos.y)*Math.min(1,dt*4);
+  camera.position.copy(pos);camera.rotation.y=yaw;camera.rotation.x=pitch;
+  if(ready&&t-detT>400){detT=t;updateDetail();}
+  if(ready)drawMini();
+  renderer.render(scene,camera);requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+
+/* ---------- start ---------- */
+(async()=>{
+  try{
+    goTo(-695077,-1123012,-695182,-1122934);
+    setLoad(0.03,'Načítám půdorysy budov z RÚIAN (ČÚZK)…');
+    B=await ruian();
+    setLoad(0.1,`${B.length} budov. Načítám mapu z let 1842–1852…`);
+    const R42=await raster(SRC.e1842,9,BB,p=>setLoad(0.1+p*0.25));
+    classify1842(R42,B);base.e1842=groundMesh(R42,0);
+    const R53b=await raster(SRC.e1953,9,BB,p=>setLoad(0.35+p*0.2,'Načítám letecký snímek z 50. let…'));
+    base.e1953=groundMesh(R53b,0);
+    const mx=(BB[0]+BB[2])/2,my=(BB[1]+BB[3])/2,Q=[[BB[0],BB[1],mx,my],[mx,BB[1],BB[2],my],[BB[0],my,mx,BB[3]],[mx,my,BB[2],BB[3]]];
+    for(let i=0;i<4;i++){setLoad(0.55+i*0.1,'Porovnávám domy se snímkem z 50. let…');const q=Q[i];const R=await raster(SRC.e1953,10,[q[0]-20,q[1]-20,q[2]+20,q[3]+20]);
+      const sub=B.filter(b=>b.cx>=q[0]&&b.cx<q[2]&&b.cy>=q[1]&&b.cy<q[3]);classify1953(R,sub);}
+    setLoad(1,'Stavím domy…');
+    ready=true;let e='e1953';try{e=localStorage.getItem('pelh3d-era')||e;}catch(err){}if(!SRC[e])e='e1953';
+    await setEra(e);
+    setTimeout(()=>{$('note').style.display='none';},14000);
+  }catch(err){$('lmsg').textContent='Nepodařilo se načíst data ('+err.message+'). Zkus stránku obnovit.';}
+})();
+</script>
+</body>
+</html>
