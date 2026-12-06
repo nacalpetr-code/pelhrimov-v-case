@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pelhřimovsko v čase</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Spectral:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<style>
+/* VOICE: klidný kartografický nástroj, mapa je hlavní obraz
+   IDEA: mapový stůl archiváře – listy z různých let položené přes sebe
+   PICTURE: celoplošná mapa, posuvník mezi minulostí (A, červená) a srovnáním (B, modrá)
+   COLOUR+TYPE: bílá/grafit, červeň budov ze starých map, modř vod; Spectral pro letopočty, Source Sans 3 pro text
+   LAYOUT: panel vlevo (na mobilu dole), mapa přes zbytek obrazovky */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15181c);--ink:light-dark(#16191d,#ecebe6);--mut:light-dark(#5d636a,#9ea5ad);--line:light-dark(#e4e2dd,#2b3036);--soft:light-dark(#f3f2ee,#1d2126);--a:#c0392b;--b:#2f6f9f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow:hidden}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--b);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#app{display:grid;grid-template-columns:380px minmax(0,1fr);height:100%}
+#panel{overflow-y:auto;border-right:1px solid var(--line);display:flex;flex-direction:column}
+.hd{padding:20px 20px 12px;display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+h1{font:700 32px/1.05 Spectral,Georgia,serif;margin:0;text-wrap:balance}
+.sub{margin:6px 0 0;color:var(--mut);font-size:15px}
+#tog{display:none;border:1px solid var(--line);background:var(--soft);border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer;white-space:nowrap}
+.sec{padding:12px 20px;border-top:1px solid var(--line)}
+.sec h2{font-size:13px;font-weight:700;color:var(--mut);margin:0 0 8px}
+.row{display:flex;gap:8px}
+input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line);background:var(--soft);border-radius:10px;padding:0 12px;font-size:16px}
+.btn{min-height:44px;border:0;border-radius:10px;padding:0 14px;background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer}
+#sres{display:grid;gap:4px;margin-top:6px}
+#sres button{text-align:left;border:0;background:var(--soft);border-radius:8px;padding:8px 10px;cursor:pointer;font-size:15px}
+#sres p{margin:4px 0;color:var(--mut);font-size:14px}
+</style>
+<div id="app">
+<aside id="panel">
+  <div class="hd">
+    <div>
+      <h1>Pelhřimovsko v čase</h1>
+      <p class="sub">PSČ 393 01 · mapy a letecké snímky od 40. let 19. století po dnešek</p>
+    </div>
+    <button id="tog" aria-expanded="true">Skrýt</button>
+  </div>
+  <div class="sec" id="secFind">
+    <form id="sf" class="row" role="search">
+      <input id="q" type="search" placeholder="Obec, ulice, místo…" aria-label="Hledat místo">
+      <button class="btn" type="submit">Hledat</button>
+    </form>
+    <div id="sres" aria-live="polite"></div>
+    <div style="margin-top:8px"><select id="obce" aria-label="Obce s PSČ 393 01"><option value="">Skočit na obec s PSČ 393 01…</option></select></div>
+  </div>
+
+<style>
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--soft);border-radius:12px;padding:4px;gap:4px}
+.seg button{min-height:40px;border:0;border-radius:9px;background:none;cursor:pointer;font-weight:600;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+#opw{display:none;margin-top:10px;font-size:15px}
+#opw input{width:100%;accent-color:var(--a)}
+.hint{color:var(--mut);font-size:14px;margin:8px 0 0}
+.key{display:inline-flex;gap:6px;align-items:center;font-size:14px;color:var(--mut)}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block}
+</style>
+  <div class="sec">
+    <h2>Zobrazení</h2>
+    <div class="seg" role="group" aria-label="Režim zobrazení">
+      <button data-m="one" aria-pressed="true">Jedna vrstva</button>
+      <button data-m="swipe" aria-pressed="false">Posuvník</button>
+      <button data-m="fade" aria-pressed="false">Prolnutí</button>
+    </div>
+    <label id="opw">Viditelnost vrstvy A: <b id="opv">60 %</b><input id="op" type="range" min="0" max="100" value="60"></label>
+    <p class="hint"><span class="key"><span class="dot" style="background:var(--a)"></span>A – kliknutím na řádek</span> · <span class="key"><span class="dot" style="background:var(--b)"></span>B – tlačítkem „B“ (srovnání)</span></p>
+  </div>
+
+<style>
+#tl{list-style:none;margin:0;padding:0;position:relative}
+#tl::before{content:"";position:absolute;left:63px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.it{display:flex;align-items:stretch;gap:6px;position:relative}
+.it .main{flex:1;display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;align-items:center;text-align:left;border:0;background:none;border-radius:10px;padding:7px 6px;cursor:pointer}
+.it .main:hover{background:var(--soft)}
+.yr{font:700 18px/1.1 Spectral,Georgia,serif;text-align:right;padding-right:16px;position:relative;white-space:nowrap}
+.yr::after{content:"";position:absolute;right:-1px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--bg);border:2px solid var(--mut)}
+.tx b{display:block;font-weight:600;font-size:16px;line-height:1.25}
+.tx small{display:block;color:var(--mut);font-size:13px;line-height:1.35}
+.it.isA .main{background:color-mix(in srgb,var(--a) 12%,transparent)}
+.it.isA .yr::after{background:var(--a);border-color:var(--a)}
+.it .cmp{flex:none;width:44px;height:44px;align-self:center;border:1px solid var(--line);background:none;border-radius:10px;cursor:pointer;font-weight:700;color:var(--mut)}
+.it.isB .cmp{background:var(--b);border-color:var(--b);color:#fff}
+.grp{font-size:13px;font-weight:700;color:var(--mut);padding:10px 0 2px 76px}
+</style>
+  <div class="sec">
+    <h2>Časová osa (← → listuje)</h2>
+    <ul id="tl"></ul>
+    <p class="hint" id="archNote">Roky leteckých snímků ČÚZK se načítají podle místa ve středu mapy.</p>
+  </div>
+
+<style>
+.chk{display:flex;gap:10px;align-items:center;min-height:40px;cursor:pointer;font-size:15px}
+.chk input{width:20px;height:20px;accent-color:var(--a)}
+.links{display:grid;gap:8px}
+.links a{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:10px;padding:9px 12px}
+.links a:hover{background:var(--soft)}
+.links b{display:block;font-weight:600}
+.links small{display:block;color:var(--mut);font-size:13px;line-height:1.35}
+.foot{font-size:13px;color:var(--mut);padding:14px 20px 24px;border-top:1px solid var(--line)}
+.foot p{margin:0 0 6px}
+</style>
+  <div class="sec">
+    <h2>Přes mapu</h2>
+    <label class="chk"><input type="checkbox" data-ov="bud"> Dnešní budovy (červený obrys, od detailu ~1 : 15 000)</label>
+    <label class="chk"><input type="checkbox" data-ov="par"> Dnešní hranice parcel</label>
+    <label class="chk"><input type="checkbox" data-ov="r50"> Rok snímku z 50. let</label>
+  </div>
+  <div class="sec">
+    <h2>Ještě dál do historie (otevře se mimo mapu)</h2>
+    <div class="links">
+      <a href="https://ags.cuzk.gov.cz/archiv/" target="_blank" rel="noopener"><b>ČÚZK Archiv</b><small>Císařské otisky stabilního katastru (1. pol. 19. stol.), toposekce III. vojenského mapování, jednotlivé letecké snímky z let 1946–1949, 1963 a dalších</small></a>
+      <a id="lnkMapy" href="https://mapy.com/" target="_blank" rel="noopener"><b>Mapy.com – mapa 19. století</b><small>Stejné II. vojenské mapování v jiném prohlížeči, otevře se na tomto místě</small></a>
+      <a href="https://maps.arcanum.com/cs/" target="_blank" rel="noopener"><b>Arcanum Maps (dříve Mapire)</b><small>I. vojenské (josefské) mapování 1764–1768, nejstarší podrobná mapa; plný přístup je placený</small></a>
+      <a href="https://www.oldmapsonline.org/" target="_blank" rel="noopener"><b>Old Maps Online</b><small>Vyhledávač naskenovaných starých map podle místa</small></a>
+      <a href="https://www.fotopamet.cz/" target="_blank" rel="noopener"><b>Fotopaměť</b><small>Staré fotografie míst umístěné na mapě</small></a>
+      <a href="https://www.zanikleobce.cz/" target="_blank" rel="noopener"><b>Zaniklé obce a objekty</b><small>Místa a stavby, které už nestojí</small></a>
+    </div>
+  </div>
+  <div class="foot">
+    <p>Podklady se načítají živě ze služeb ČÚZK (Ortofoto ČR, archivní ortofoto, ZTM, RÚIAN – CC BY 4.0) a CENIA (II. a III. vojenské mapování; Historická ortofotomapa © CENIA 2010 a © GEODIS BRNO 2010, snímky VGHMÚř Dobruška © MO ČR 2009).</p>
+    <p>Prázdné místo u některého roku znamená, že se tam ten rok nesnímkovalo nebo služba právě neodpovídá.</p>
+  </div>
+</aside>
+
+<style>
+#mapwrap{position:relative;overflow:hidden}
+#map{position:absolute;inset:0;background:light-dark(#e9e7e1,#22262b)}
+#div{position:absolute;top:0;bottom:0;width:0;z-index:800;display:none}
+#div::before{content:"";position:absolute;top:0;bottom:0;left:-1.5px;width:3px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+#hdl{position:absolute;top:50%;left:-24px;width:48px;height:48px;margin-top:-24px;border-radius:50%;border:3px solid #fff;background:var(--ink);color:var(--bg);cursor:ew-resize;touch-action:none;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.tag{position:absolute;top:70px;z-index:801;color:#fff;font-weight:700;font-size:14px;padding:4px 10px;border-radius:8px;display:none;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+#tagA{background:var(--a);right:calc(100% + 10px)}
+#tagB{background:var(--b);left:10px}
+#stamp{position:absolute;top:12px;left:50%;transform:translateX(-50%);z-index:810;display:flex;align-items:center;gap:6px;background:var(--bg);border-radius:14px;padding:5px;box-shadow:0 2px 10px rgba(0,0,0,.3);max-width:calc(100% - 24px)}
+#stamp button{width:44px;height:44px;border:0;border-radius:10px;background:var(--soft);cursor:pointer;font-size:18px;flex:none}
+#stamp button:disabled{opacity:.35;cursor:default}
+#lab{padding:0 6px;text-align:center;line-height:1.15}
+#labY{display:block;font:700 22px/1.1 Spectral,Georgia,serif;color:var(--a)}
+#labN{display:block;font-size:13px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#busy{position:absolute;left:50%;transform:translateX(-50%);bottom:30px;z-index:810;background:var(--bg);border-radius:8px;padding:4px 10px;font-size:13px;box-shadow:0 1px 5px rgba(0,0,0,.3);display:none}
+#warn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:820;max-width:min(440px,calc(100% - 32px));background:var(--bg);border-left:5px solid var(--a);border-radius:12px;padding:14px 16px;box-shadow:0 4px 18px rgba(0,0,0,.35);display:none;font-size:15px}
+.leaflet-container{font:13px/1.4 "Source Sans 3",system-ui,sans-serif}
+@media (max-width:820px){
+  #app{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+  #mapwrap{grid-row:1}
+  #panel{grid-row:2;max-height:50vh;border-right:0;border-top:1px solid var(--line);box-shadow:0 -4px 14px rgba(0,0,0,.15)}
+  #panel.closed{max-height:none;overflow:hidden}
+  #panel.closed>.sec,#panel.closed>.foot{display:none}
+  .hd{padding:12px 16px 10px}
+  h1{font-size:24px}
+  .sub{font-size:13px;margin-top:2px}
+  #tog{display:block}
+  .sec{padding:10px 16px}
+  #stamp{left:10px;transform:none;max-width:calc(100% - 66px)}
+}
+</style>
+<main id="mapwrap">
+  <div id="map" aria-label="Mapa"></div>
+  <div id="div"><span class="tag" id="tagA"></span><span class="tag" id="tagB"></span><button id="hdl" aria-label="Posuvník – táhni do stran">⇔</button></div>
+  <div id="stamp">
+    <button id="prev" aria-label="Starší vrstva">◀</button>
+    <div id="lab"><span id="labY"></span><span id="labN"></span></div>
+    <button id="next" aria-label="Novější vrstva">▶</button>
+  </div>
+  <div id="busy">Načítám mapu…</div>
+  <div id="warn" role="alert"><b>Mapové podklady se nenačítají.</b> Nejspíš máš soubor otevřený v náhledu (třeba v aplikaci Claude), který obrázky z ČÚZK a CENIA blokuje. Stáhni soubor a otevři ho v Chrome, Edge nebo Safari.</div>
+</main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/proj4@2.11.0/dist/proj4.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/proj4leaflet@1.0.2/src/proj4leaflet.js"></script>
+<script>
+{
+const DEF='+proj=krovak +lat_0=49.5 +lon_0=24.8333333333333 +alpha=30.2881397527778 +k=0.9999 +x_0=0 +y_0=0 +ellps=bessel +towgs84=570.8,85.7,462.8,4.998,1.587,5.261,3.56 +units=m +no_defs';
+proj4.defs('EPSG:5514',DEF);
+const R0=2048.2600965201932, RES=Array.from({length:17},(_,i)=>R0/2**i);
+const W=R0*256;
+const crs=new L.Proj.CRS('EPSG:5514',DEF,{origin:[-925000,-920000],resolutions:RES,bounds:L.bounds([-925000,-920000-W],[-925000+W,-920000])});
+const CZ='https://ags.cuzk.gov.cz';
+const ARCH='https://geoportal.cuzk.gov.cz/WMS_ORTOFOTO_ARCHIV/service.svc/get';
+const ATT_C='© <a href="https://cuzk.gov.cz">ČÚZK</a> CC BY 4.0';
+const ATT_E='© <a href="https://www.cenia.cz">CENIA</a>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const OBCE=[["Pelhřimov",49.430721,15.223083],["Bácovice",49.455771,15.158118],["Bělá",49.312617,15.260715],["Čelistná",49.360262,15.206421],["Černov",49.344066,15.314148],["Čížkov",49.440552,15.118556],["Dehtáře",49.486202,15.275386],["Dobrá Voda",49.358246,15.270103],["Dubovice",49.424582,15.216681],["Horní Ves",49.293507,15.307554],["Jankov",49.415196,15.38632],["Krasíkovice",49.461735,15.228765],["Mezná",49.34713,15.211484],["Moraveč",49.409182,15.076977],["Nová Buková",49.346075,15.297103],["Olešná",49.445848,15.263754],["Ondřejov",49.393042,15.178062],["Pavlov",49.398772,15.244081],["Proseč pod Křemešníkem",49.415347,15.295046],["Putimov",49.41393,15.268871],["Střítež",49.364014,15.126619],["Střítež pod Křemešníkem",49.434133,15.320258],["Svépravice",49.495694,15.232792],["Ústrašín",49.382588,15.16866],["Velký Rybník",49.490331,15.308075],["Vokov",49.395631,15.219887],["Zachotín",49.462434,15.347987],["Zajíčkov",49.378057,15.258087],["Žirov",49.464349,15.323704]];
+
+const cen=(svc,lyr)=>`https://gis.cenia.cz/mapcache/${svc}/wmts/1.0.0/${lyr}/default/jtsk:epsg:5514/{z}/{y}/{x}.jpgpng`;
+const HEAD=[
+ {id:'vm2',y:'1842',yl:'1842–1852',n:'II. vojenské mapování',s:'Františkovo mapování, ručně kolorované listy 1 : 28 800 · CENIA, VGHMÚř',k:'cen',u:cen('II_vojenske_mapovani','II_vojenske_mapovani')},
+ {id:'vm3',y:'1876',yl:'1876–1879',n:'III. vojenské mapování',s:'Speciální mapa 1 : 75 000, méně podrobná · CENIA',k:'cen',u:cen('III_vojenske_mapovani','III_vojenske_mapovani')},
+ {id:'o50',y:'~1953',yl:'50. léta',n:'První celostátní letecké snímky',s:'Historická ortofotomapa, většinou snímky z roku 1953 · CENIA',k:'cen',u:cen('ortofotomapa_historicka','orto')}
+];
+const TAIL=[
+ {id:'now',y:'dnes',yl:'dnes',n:'Ortofoto ČR – nejnovější',s:'Aktuální letecký snímek · ČÚZK',k:'tile',u:CZ+'/arcgis1/rest/services/ORTOFOTO/MapServer/tile/{z}/{y}/{x}',mx:14},
+ {id:'ztm',y:'dnes',yl:'dnes',n:'Topografická mapa',s:'Základní topografická mapa ZTM · ČÚZK',k:'tile',u:CZ+'/arcgis1/rest/services/ZTM/MapServer/tile/{z}/{y}/{x}',mx:13}
+];
+const FALLBACK='2001: bez přesného data snímkování (0.500m/px)|2004: 09. 06. 2004 (0.500m/px)|2007: 21. 04. 2007 (0.500m/px)|2010: 06. 06. 2010 (0.250m/px)|2013: 21. 07. 2013 (0.250m/px)|2015: 03. 07. 2015 (0.250m/px)|2017: 18. 05. 2017 (0.200m/px)|2019: 01. 09. 2019 (0.200m/px)|2020: 07. 05. 2020 (0.200m/px)|2022: 15. 05. 2022 (0.125m/px)|2024: 27. 04. 2024 (0.125m/px)';
+
+function parseArch(str){
+  return String(str||'').split('|').map(e=>{
+    const m=e.trim().match(/^(\d{4}):\s*(.*?)\s*\(([\d.]+)\s*m\/px\)/);
+    if(!m) return null;
+    const d=m[2].match(/(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/);
+    const date=d?`${+d[1]}. ${+d[2]}. ${d[3]}`:'datum neuvedeno';
+    const px=String(+m[3]).replace('.',',');
+    const bw=+m[1]<2003?'černobílý · ':'';
+    return {id:'a'+m[1],y:m[1],yl:m[1],n:'Letecký snímek ČÚZK',s:`${bw}${date} · ${px} m/px`,k:'wms',l:m[1]};
+  }).filter(Boolean).sort((a,b)=>a.y-b.y);
+}
+
+let ARCHL=parseArch(FALLBACK), ORDER=[], BYID={};
+function rebuild(){ORDER=[...HEAD,...ARCHL,...TAIL];BYID={};ORDER.forEach(d=>BYID[d.id]=d);}
+rebuild();
+
+let st={A:'o50',B:'now',m:'one',op:60,f:.5,c:[49.4307,15.2231],z:9,ov:{}};
+try{const s=JSON.parse(localStorage.getItem('pelh-cas-v1')||'null');if(s&&typeof s==='object')st={...st,...s};}catch(e){}
+const save=()=>{try{localStorage.setItem('pelh-cas-v1',JSON.stringify(st));}catch(e){}};
+
+const map=L.map('map',{crs,center:st.c,zoom:st.z,minZoom:4,maxZoom:15,zoomControl:false});
+L.control.zoom({position:'topright'}).addTo(map);
+L.control.scale({imperial:false}).addTo(map);
+map.createPane('pB').style.zIndex=210;
+const paneA=map.createPane('pA');paneA.style.zIndex=220;
+map.createPane('ov').style.zIndex=400;
+
+const busy=document.getElementById('busy');
+const busyUpd=()=>{let on=false;map.eachLayer(l=>{if(l._loading)on=true;});busy.style.display=on?'block':'none';};
+let okT=0,errT=0;const warn=document.getElementById('warn');
+const track=l=>{l.on('loading load remove',()=>setTimeout(busyUpd,0));l.on('tileload',()=>{okT++;warn.style.display='none';});l.on('tileerror',()=>{errT++;if(!okT&&errT>=4)warn.style.display='block';});return l;};
+const cache={};
+function mk(d,pane){
+  const key=d.id+'|'+pane; if(cache[key]) return cache[key];
+  const o={pane,maxZoom:16};let l;
+  if(d.k==='cen') l=L.tileLayer(d.u,{...o,tileSize:512,zoomOffset:-1,minZoom:1,maxNativeZoom:13,attribution:ATT_E});
+  else if(d.k==='tile') l=L.tileLayer(d.u,{...o,maxNativeZoom:d.mx,attribution:ATT_C});
+  else l=L.tileLayer.wms(ARCH,{...o,layers:d.l,styles:'',format:'image/jpeg',version:'1.3.0',tileSize:512,attribution:ATT_C});
+  return cache[key]=track(l);
+}
+const OV={
+  bud:()=>L.tileLayer.wms(CZ+'/arcgis/services/RUIAN/MapServer/WMSServer',{pane:'ov',layers:'StavebniObjekt',styles:'',format:'image/png',transparent:true,version:'1.3.0',tileSize:512,maxZoom:16,attribution:ATT_C}),
+  par:()=>L.tileLayer.wms(CZ+'/arcgis/services/RUIAN/MapServer/WMSServer',{pane:'ov',layers:'Parcela',styles:'',format:'image/png',transparent:true,version:'1.3.0',tileSize:512,maxZoom:16,attribution:ATT_C}),
+  r50:()=>L.tileLayer.wms('https://gis.cenia.cz/geoserver/ortofotomapa_historicka_roky/wms',{pane:'ov',layers:'ortofotomapa_historicka_roky',styles:'',format:'image/png',transparent:true,version:'1.1.1',tileSize:512,maxZoom:16,attribution:ATT_E})
+};
+const ovL={};
+
+let curA=null,curB=null;
+const $=id=>document.getElementById(id);
+const dv=$('div');
+
+function clip(){
+  if(st.m!=='swipe'){paneA.style.clip='';dv.style.display='none';return;}
+  const s=map.getSize(),x=Math.round(s.x*st.f);
+  const nw=map.containerPointToLayerPoint([0,0]),se=map.containerPointToLayerPoint(s),cx=map.containerPointToLayerPoint([x,0]).x;
+  paneA.style.clip=`rect(${nw.y}px, ${cx}px, ${se.y}px, ${nw.x}px)`;
+  dv.style.display='block';dv.style.left=x+'px';
+}
+map.on('move zoom resize zoomend viewreset',clip);
+
+function render(){
+  if(!BYID[st.A]) st.A='o50';
+  if(!BYID[st.B]) st.B='now';
+  const a=mk(BYID[st.A],'pA');
+  if(curA!==a){if(curA) map.removeLayer(curA);curA=a;a.addTo(map);}
+  const needB=st.m!=='one'&&st.B!==st.A;
+  const b=needB?mk(BYID[st.B],'pB'):null;
+  if(curB!==b){if(curB) map.removeLayer(curB);curB=b;if(b) b.addTo(map);}
+  a.setOpacity(st.m==='fade'?st.op/100:1);
+  clip();
+  const dA=BYID[st.A],dB=BYID[st.B],i=ORDER.indexOf(dA);
+  $('labY').textContent=dA.yl;$('labN').textContent=dA.n;
+  $('prev').disabled=i<=0;$('next').disabled=i>=ORDER.length-1;
+  $('tagA').textContent='A · '+dA.yl;$('tagB').textContent='B · '+dB.yl;
+  $('tagA').style.display=$('tagB').style.display=st.m==='swipe'?'block':'none';
+  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===st.m)));
+  $('opw').style.display=st.m==='fade'?'block':'none';
+  $('op').value=st.op;$('opv').textContent=st.op+' %';
+  document.querySelectorAll('.it').forEach(el=>{el.classList.toggle('isA',el.dataset.id===st.A);el.classList.toggle('isB',st.m!=='one'&&el.dataset.id===st.B);});
+  save();
+}
+
+function buildTL(){
+  let html='',lastG='';
+  for(const d of ORDER){
+    const g=d.k==='wms'?'Letecké snímky ČÚZK':d.id==='now'||d.id==='ztm'?'Současnost':'Staré mapy a první snímky';
+    if(g!==lastG){html+=`<li class="grp">${esc(g)}</li>`;lastG=g;}
+    html+=`<li class="it" data-id="${esc(d.id)}"><button class="main" data-a="${esc(d.id)}"><span class="yr">${esc(d.yl.length>6?d.y:d.yl)}</span><span class="tx"><b>${esc(d.n)}${d.yl.length>6?' · '+esc(d.yl):''}</b><small>${esc(d.s)}</small></span></button><button class="cmp" data-b="${esc(d.id)}" aria-label="Porovnat s: ${esc(d.n)} ${esc(d.yl)}" title="Nastavit jako srovnání B">B</button></li>`;
+  }
+  $('tl').innerHTML=html;
+}
+$('tl').addEventListener('click',e=>{
+  const a=e.target.closest('[data-a]'),b=e.target.closest('[data-b]');
+  if(a){st.A=a.dataset.a;render();}
+  else if(b){st.B=b.dataset.b;if(st.m==='one')st.m='swipe';render();}
+});
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{st.m=b.dataset.m;render();}));
+$('op').addEventListener('input',e=>{st.op=+e.target.value;render();});
+const step=k=>{const i=ORDER.indexOf(BYID[st.A])+k;if(i>=0&&i<ORDER.length){st.A=ORDER[i].id;render();}};
+$('prev').addEventListener('click',()=>step(-1));$('next').addEventListener('click',()=>step(1));
+document.addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName||''))return;if(e.target.closest&&e.target.closest('#map'))return;if(e.key==='ArrowLeft'&&!e.altKey){e.preventDefault();step(-1);}if(e.key==='ArrowRight'&&!e.altKey){e.preventDefault();step(1);}});
+
+const hdl=$('hdl');
+hdl.addEventListener('pointerdown',e=>{hdl.setPointerCapture(e.pointerId);e.preventDefault();});
+hdl.addEventListener('pointermove',e=>{if(!hdl.hasPointerCapture(e.pointerId))return;const r=$('map').getBoundingClientRect();st.f=Math.min(.98,Math.max(.02,(e.clientX-r.left)/r.width));clip();});
+hdl.addEventListener('pointerup',()=>save());
+hdl.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.stopPropagation();e.preventDefault();st.f=Math.min(.98,Math.max(.02,st.f+(e.key==='ArrowLeft'?-.05:.05)));clip();save();}});
+
+document.querySelectorAll('[data-ov]').forEach(cb=>{
+  const k=cb.dataset.ov;cb.checked=!!st.ov[k];
+  const apply=()=>{st.ov[k]=cb.checked;if(cb.checked){ovL[k]=ovL[k]||track(OV[k]());ovL[k].addTo(map);}else if(ovL[k])map.removeLayer(ovL[k]);save();};
+  cb.addEventListener('change',apply);if(cb.checked)apply();
+});
+
+const sel=$('obce');
+OBCE.forEach((o,i)=>{const op=document.createElement('option');op.value=i;op.textContent=o[0];sel.appendChild(op);});
+sel.addEventListener('change',()=>{const o=OBCE[sel.value];if(o)map.setView([o[1],o[2]],10);sel.value='';});
+
+const sres=$('sres');
+$('sf').addEventListener('submit',async e=>{
+  e.preventDefault();const q=$('q').value.trim();if(!q)return;
+  sres.innerHTML='<p>Hledám…</p>';
+  try{
+    const u='https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=cz&limit=6&accept-language=cs&viewbox=14.95,49.6,15.55,49.2&q='+encodeURIComponent(q);
+    const r=await fetch(u,{headers:{'Accept':'application/json'}});
+    const js=await r.json();
+    if(!Array.isArray(js)||!js.length){sres.innerHTML='<p>Nic nenalezeno. Zkus jinak napsat nebo vyber obec níž.</p>';return;}
+    sres.innerHTML='';
+    js.forEach(it=>{const b=document.createElement('button');b.type='button';b.textContent=it.display_name;b.addEventListener('click',()=>{map.setView([+it.lat,+it.lon],11);sres.innerHTML='';});sres.appendChild(b);});
+  }catch(err){sres.innerHTML='<p>Vyhledávání teď nejde (bez internetu nebo zablokováno). Použij seznam obcí.</p>';}
+});
+
+const tog=$('tog'),panel=$('panel');
+tog.addEventListener('click',()=>{const c=panel.classList.toggle('closed');tog.textContent=c?'Vrstvy':'Skrýt';tog.setAttribute('aria-expanded',String(!c));setTimeout(()=>map.invalidateSize(),50);});
+
+let lastSheet='',metaOK=true,tmr=null;
+async function meta(lyr,x,y){
+  const u=`${CZ}/arcgis/rest/services/Metadata/MapServer/${lyr}/query?geometry=${x},${y}&geometryType=esriGeometryPoint&inSR=5514&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=json`;
+  const r=await fetch(u);const js=await r.json();return js&&js.features&&js.features[0]?js.features[0].attributes:null;
+}
+async function loadYears(){
+  if(!metaOK) return;
+  const p=crs.project(map.getCenter());
+  try{
+    const at=await meta(13,p.x.toFixed(0),p.y.toFixed(0));
+    if(!at) return;
+    const sheet=String(at.SM5||at.sm5||'');
+    if(sheet&&sheet===lastSheet) return;
+    lastSheet=sheet;
+    const list=parseArch(at.datum_aktualizace);
+    if(list.length){ARCHL=list;rebuild();buildTL();render();$('archNote').textContent=`Roky snímků pro list ${sheet} (střed mapy). Posuneš-li mapu jinam, seznam se upraví.`;}
+    const cu=await meta(12,p.x.toFixed(0),p.y.toFixed(0)).catch(()=>null);
+    if(cu){const k=Object.keys(cu);const ry=k.find(x=>/^rok_aktualizace$/i.test(x)),dt=k.find(x=>/datum/i.test(x)&&typeof cu[x]==='number');
+      let t=cu[ry]?String(cu[ry]):'';if(dt){const d=new Date(cu[dt]);t=`${d.getDate()}. ${d.getMonth()+1}. ${d.getFullYear()}`;}
+      if(t){BYID.now.s=`Aktuální letecký snímek z ${t} · ČÚZK`;TAIL[0].s=BYID.now.s;buildTL();render();}}
+  }catch(e){metaOK=false;$('archNote').textContent='Roky snímků se nepodařilo načíst živě – zobrazuji roky pro Pelhřimov.';}
+}
+map.on('moveend',()=>{const c=map.getCenter();st.c=[+c.lat.toFixed(5),+c.lng.toFixed(5)];st.z=map.getZoom();save();updLinks();clearTimeout(tmr);tmr=setTimeout(loadYears,700);});
+function updLinks(){
+  const c=map.getCenter(),r=RES[map.getZoom()]||1;
+  const z=Math.max(5,Math.min(18,Math.round(Math.log2(156543.03*Math.cos(c.lat*Math.PI/180)/r))));
+  $('lnkMapy').href=`https://mapy.com/cs/19stoleti?x=${c.lng.toFixed(5)}&y=${c.lat.toFixed(5)}&z=${z}`;
+}
+
+buildTL();render();updLinks();loadYears();
+}
+</script>
+</body>
+</html>
