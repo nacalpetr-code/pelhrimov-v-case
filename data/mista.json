@@ -375,7 +375,9 @@
         },
         "dnes": {
           "druh": "Dnešní ortofoto · ne fotografie z ulice",
-          "popis": "V pravé mapě lze prozkoumat dnešní dopravní prostor. Ověřenou dvojici uličních záběrů zatím nemáme."
+          "popis": "V pravé mapě lze prozkoumat dnešní dopravní prostor. Ověřenou dvojici uličních záběrů zatím nemáme. Samostatný archivní pohled z Příkopů před demolicemi v 70. letech ukazuje další domy, nikoli tentýž nárožní dům.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska8844.html",
+          "odkazText": "Doplňkový archivní pohled z Příkopů"
         }
       }
     },
@@ -2241,6 +2243,65 @@
           "popis": "Pohled na již zrekonstruovaný areál, původně publikovaný provozovatelem. Shodné stanoviště s dřívějším snímkem nepotvrzeno.",
           "url": "https://m.vodnimlyny.cz/en/mlyny/estates/detail/6292-hodejovicky-mlyn",
           "odkazText": "Otevřít fotografii areálu po úpravách"
+        }
+      }
+    },
+    {
+      "id": "svatojanske-namesti",
+      "nazev": "Svatojánské náměstí → průtah u bývalé Rekrey",
+      "lat": 49.43236,
+      "lon": 15.228,
+      "popis": "ČVUT zachycuje proměnu někdejšího Svatojánského náměstí při výstavbě městského průtahu. Domky a dlážděný prostor nahradila široká dopravní křižovatka. Bod orientačně označuje lokalitu u bývalé Rekrey, nikoli stanoviště fotografie. Na rozdíl od zastávky hotelu jde o zaniklé náměstí a proměnu ulic.",
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5698.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie zaniklého náměstí",
+          "datum": "1973",
+          "popis": "Václav Martínek vyfotografoval prostor před přestavbou, obr. E–15. Záběr z let 1935–1937 v archivu Šechtl a Voseček doplňuje pohled z Kamenného mostu.",
+          "url": "https://www.fa.cvut.cz/fakulta/ustavy/15119-ustav-urbanismu/puvod-a-atributy/naki_ii_dg16p02r025_metodika.pdf#page=183",
+          "odkazText": "Otevřít fotografie 1973 a 2018 vedle sebe",
+          "autor": "Václav Martínek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie křižovatky",
+          "datum": "2018",
+          "popis": "Ester Havlová zachytila obdobný průhled po přestavbě, obr. E–15. Přesná shoda stanoviště není potvrzena.",
+          "url": "https://www.fa.cvut.cz/fakulta/ustavy/15119-ustav-urbanismu/puvod-a-atributy/naki_ii_dg16p02r025_metodika.pdf#page=183",
+          "odkazText": "Otevřít srovnávací záběr z roku 2018",
+          "autor": "Ester Havlová"
+        }
+      }
+    },
+    {
+      "id": "polni-dvur",
+      "nazev": "Polní dvůr · demolice na cestě ke Skrýšovu",
+      "lat": 49.41652,
+      "lon": 15.23282,
+      "popis": "Podle městské kroniky byl Polní dvůr č. 241 směrem ke Skrýšovu zbořen v roce 1986. Číslo 241 najdeme v adresním registru i dnes. Značka míří na dnešní adresní místo, nikoli na nezávisle ověřené hranice zbořeného objektu.",
+      "zdroj": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-40-lety-rok-1986/",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historické ortofoto a kronika",
+          "datum": "demolice 1986",
+          "popis": "Záznam o demolici je v městské kronice. Ověřená pozemní fotografie dvora zatím chybí.",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-40-lety-rok-1986/",
+          "odkazText": "Otevřít zápis o demolici"
+        },
+        "dnes": {
+          "druh": "Dnešní adresní místo a ortofoto",
+          "popis": "Číslo je evidované i dnes; registr sám nepotvrzuje stavební totožnost objektů před a po roce 1986.",
+          "url": "https://www.mesec.cz/rejstrik-firem/adresni-misto-pelhrimov-241-39301-20128665",
+          "odkazText": "Ověřit dnešní adresu a souřadnice"
         }
       }
     }
