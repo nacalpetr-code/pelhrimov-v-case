@@ -1540,6 +1540,90 @@
           "odkazText": "Otevřít novější fotografie areálu"
         }
       }
+    },
+    {
+      "id": "myslotin-kaplicka",
+      "nazev": "Myslotín · kaplička s obnoveným šindelem",
+      "lat": 49.403155,
+      "lon": 15.199237,
+      "zdroj": "https://www.myslotin.cz/kaplicka/",
+      "popis": "Při opravě roku 2012 se plech nahradil štípaným dřevěným šindelem. Pod oplechováním věžičky se našla zpráva klempířů z roku 1926. Bod orientuje na obec, nikoli na přesný obrys kapličky.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Starší dokumentace · kaplička a opravy střechy",
+          "datum": "opravy doloženy pro 1926 a 2012",
+          "popis": "Obecní historie zachycuje postup oprav i fotografii bez jisté datace; nepovažujeme ji za jistý snímek před opravou.",
+          "url": "https://www.myslotin.cz/kaplicka/",
+          "odkazText": "Otevřít historii a fotografii kapličky"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · kaplička v Myslotíně",
+          "popis": "Galerie obce na Commons obsahuje samostatné fotografie kapličky. Přesná dvojice snímků ze stejného postavení není ověřená.",
+          "url": "https://commons.wikimedia.org/wiki/Category:Myslot%C3%ADn",
+          "odkazText": "Otevřít fotografii kapličky v galerii"
+        }
+      }
+    },
+    {
+      "id": "putimov-navsi-film",
+      "nazev": "Putimov · náves ve filmu z roku 1969",
+      "lat": 49.41342,
+      "lon": 15.26814,
+      "zdroj": "https://vysocina.rozhlas.cz/v-putimove-promitnou-dokument-o-nataceni-trezoroveho-filmu-smutecni-slavnost-7134980",
+      "popis": "Putimovská náves je skutečnou lokací filmu Smuteční slavnost. Bod označuje dohledanou oblast u čp. 85. Snímek z hraného filmu ukazuje skutečnou zástavbu, není však dokumentem o chování obyvatel ani o událostech námětu.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Filmový záběr · situace Opuštěná náves",
+          "datum": "1969",
+          "popis": "Záběr ze Smuteční slavnosti, československého hraného filmu, z putimovské návsi.",
+          "url": "https://filmovamista.cz/2038-Smutecni-slavnost",
+          "odkazText": "Otevřít filmové záběry z Putimova"
+        },
+        "dnes": {
+          "druh": "Novější srovnávací fotografie · filmová lokace",
+          "popis": "Srovnávací snímky v katalogu filmových míst, záběr Opuštěná náves u čp. 85. Přesný rok novějších snímků ani totožná poloha fotoaparátu zde nejsou ověřené.",
+          "url": "https://filmovamista.cz/uzivatel/226?page=775&tab=photos&view=timeline",
+          "odkazText": "Otevřít snímky filmové lokace"
+        }
+      }
+    },
+    {
+      "id": "nemojov-blazkuv-zamek",
+      "nazev": "Nemojov · valy a příkopy Blažkova zámku",
+      "lat": 49.39447,
+      "lon": 15.26181,
+      "zdroj": "https://www.pelhrimovsko.cz/cz/kam-na-vylet/kam-na-prochazku/okolo-tvrziste.htm",
+      "popis": "V lesním terénu se dochovaly valy a příkopy; označení Blažkův zámek neznamená dochovanou zámeckou budovu. Bod ukazuje polohu tvrziště, nikoliv rekonstruovaný tvar stavby.",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historický archeologický plán · není fotografie",
+          "datum": "publikováno roku 1903",
+          "popis": "Soukupův soupis, obr. 147 (tištěná s. 117): situace a dva příčné profily. Plán dokumentuje terén, ne podobu zaniklé stavby.",
+          "url": "https://repozytorium.biblos.pk.edu.pl/redo/resources/37626/file/scans/DEFAULT/OCR_rezultaty/100000301131_A_v1_200dpi_q60.pdf#page=130",
+          "odkazText": "Otevřít historický plán tvrziště"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · dochovaný terén",
+          "popis": "Fotografie valů a příkopů, nikoliv stejné měřítko jako historický plán. Přehled přímo identifikuje lokalitu u Nemojova.",
+          "url": "https://www.hrady-zriceniny.cz/hrad_nemojov.htm",
+          "odkazText": "Otevřít fotografie a popis tvrziště"
+        }
+      }
     }
   ]
 }
