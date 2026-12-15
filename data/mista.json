@@ -2125,6 +2125,63 @@
           "odkazText": "Otevřít krajskou dokumentaci po obnově"
         }
       }
+    },
+    {
+      "id": "zamek-vlasenicky-dvur",
+      "nazev": "Vlásenický dvůr · zámek od vrchnosti k letním táborům",
+      "lat": 49.42453,
+      "lon": 15.16094,
+      "popis": "V areálu Vlásenického dvora stojí zámeček z počátku 19. století. Po změnách využití sloužil mimo jiné od 70. let k dětským letním pobytům. Pozdější přístavba změnila exteriér. Bod označuje zámeček severozápadně od návsi, nikoli novější školu.",
+      "zdroj": "https://www.hrady.cz/zamek-vlasenice",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická mapa a stavební historie",
+          "popis": "Vlevo je historický mapový kontext dvora. Samostatnou dobovou fotografii zámečku zatím nemáme bezpečně určenou.",
+          "url": "https://www.hrady.cz/zamek-vlasenice",
+          "odkazText": "Otevřít stavební historii zámečku"
+        },
+        "dnes": {
+          "druh": "Novější fotografie exteriéru",
+          "popis": "Galerie ukazuje fasádu a dvouramenné schodiště; svým vzhledem sama nedokládá současný provoz. Areál není volně přístupný.",
+          "url": "https://www.hrady.cz/zamek-vlasenice",
+          "odkazText": "Otevřít fotografii a popis zámečku"
+        }
+      }
+    },
+    {
+      "id": "tichy-radetsky-mlyn",
+      "nazev": "U Radětína · Tichý mlýn od vodních kol k penzionu",
+      "lat": 49.45,
+      "lon": 15.23111,
+      "popis": "Obecní mlýn čp. 234 je doložen opisem smlouvy z roku 1760. Soupis vodních děl z roku 1932 uvádí tři vodní kola na svrchní vodu. Dnes provozovatel na stejné adrese nabízí ubytování. Nejde o bývalý Horní hamr v Podolcích.",
+      "zdroj": "https://www.vodnimlyny.cz/en/mlyny/estates/detail/6422-tichy-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Katastrální mapa a archivní prameny",
+          "datum": "1829, 1886 a 1953",
+          "popis": "V dokumentaci je císařský otisk, písemnost SOkA a letecký snímek. Starý záběr z úrovně terénu nebyl ověřen.",
+          "url": "https://www.vodnimlyny.cz/en/mlyny/estates/detail/6422-tichy-mlyn",
+          "odkazText": "Otevřít mapy a dokumenty v části Ikonografie"
+        },
+        "dnes": {
+          "druh": "Novější fotografie exteriéru",
+          "datum": "30. 6. 2023",
+          "popis": "Dokumentační záběry ukazují dnešní objekt v podobě zachycené v roce 2023. Stav náhonu dokumentuje samostatná starší fotografie z roku 2017.",
+          "url": "https://www.vodnimlyny.cz/en/mlyny/estates/detail/6422-tichy-mlyn",
+          "odkazText": "Otevřít galerii exteriéru a náhonu",
+          "autor": "No.666 (2023), pepino (2017)"
+        }
+      }
     }
   ]
 }
