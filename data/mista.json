@@ -1152,6 +1152,63 @@
           "odkazText": "Otevřít fotografii v Historické penologii"
         }
       }
+    },
+    {
+      "id": "pivovar-na-hradisti",
+      "nazev": "Nový pivovar Na Hradišti → Poutník",
+      "lat": 49.430551,
+      "lon": 15.220544,
+      "zdroj": "https://pivovarpelhrimov.cz/historie/",
+      "popis": "Výstavba pivovaru Na Hradišti začala roku 1898 a vařit se tu začalo koncem roku 1899. Jde o jiný areál než zbouraný starý pivovar za radnicí.",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní vyobrazení · vznik pivovaru",
+          "datum": "výstavba 1898–1899, rok snímku neurčen",
+          "popis": "Oficiální historie uvádí vyobrazení stavby a starého dvora. Jednotlivé snímky nejsou datované; nelze je překrývat s dnešním záběrem.",
+          "url": "https://pivovarpelhrimov.cz/historie/",
+          "odkazText": "Otevřít historii a archivní vyobrazení"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · provoz pivovaru",
+          "datum": "prosinec 2024",
+          "popis": "Školní exkurze ve fungujícím pivovaru. Jde o dokumentaci areálu a provozu, ne o shodný pohled na starý dvůr.",
+          "url": "https://www.cza-hu.cz/exkurze-do-pivovaru-poutnik/",
+          "odkazText": "Otevřít fotodokumentaci exkurze"
+        }
+      }
+    },
+    {
+      "id": "herrmann-fleischl",
+      "nazev": "Perleťářský dům Herrmann a Fleischl",
+      "lat": 49.4278183,
+      "lon": 15.2253842,
+      "zdroj": "https://iispp.npu.cz/mis_local/downloadDocument.htm?hash=1d2a639abafb273f8df2ca8be2e7c142&userid=anonymous#page=1",
+      "popis": "Kanceláře a sklady perleťářské firmy stojí na rohu Nádražní a Křemešnické. Později zde vznikla mechanická tkalcovna a střechu pozměnila nástavba. Obchodní dům čp. 823 není Vodrážkův mlýn, v němž firma vyráběla knoflíky.",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · obchodní dům před úpravou střechy",
+          "datum": "1914",
+          "popis": "Archiv datuje skleněný negativ rokem 1914; záběr ukazuje horní část obchodního domu, nikoliv továrnu u Bělé.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska5777.html",
+          "odkazText": "Otevřít snímek z roku 1914"
+        },
+        "dnes": {
+          "druh": "Novější dokumentace · změny fasády a střechy",
+          "popis": "Památkový průzkum dokládá pásový vikýř na místě čtyř původních vikýřů a výměnu oken. Fotodokumentace není vydávána za aktuální snímek.",
+          "url": "https://iispp.npu.cz/mis_local/downloadDocument.htm?hash=1d2a639abafb273f8df2ca8be2e7c142&userid=anonymous#page=7",
+          "odkazText": "Otevřít fotografie památkového průzkumu"
+        }
+      }
     }
   ]
 }
