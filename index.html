@@ -62,7 +62,7 @@ input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line
   </div>
 
 <style>
-.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--soft);border-radius:12px;padding:4px;gap:4px}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:var(--soft);border-radius:12px;padding:4px;gap:4px}
 .seg button{min-height:40px;border:0;border-radius:9px;background:none;cursor:pointer;font-weight:600;font-size:15px}
 .seg button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 3px rgba(0,0,0,.18)}
 #opw{display:none;margin-top:10px;font-size:15px}
@@ -75,11 +75,12 @@ input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line
     <h2>Zobrazení</h2>
     <div class="seg" role="group" aria-label="Režim zobrazení">
       <button data-m="one" aria-pressed="true">Jedna vrstva</button>
+      <button id="pairOpen" type="button">Dvě mapy A/B</button>
       <button data-m="swipe" aria-pressed="false">Posuvník</button>
       <button data-m="fade" aria-pressed="false">Prolnutí</button>
     </div>
     <label id="opw">Viditelnost vrstvy A: <b id="opv">60 %</b><input id="op" type="range" min="0" max="100" value="60"></label>
-    <p class="hint"><span class="key"><span class="dot" style="background:var(--a)"></span>A – kliknutím na řádek</span> · <span class="key"><span class="dot" style="background:var(--b)"></span>B – tlačítkem „B“ (srovnání)</span></p>
+    <p class="hint"><span class="key"><span class="dot" style="background:var(--a)"></span>A – kliknutím na řádek</span> · <span class="key"><span class="dot" style="background:var(--b)"></span>B – tlačítkem „B“ otevře dvě mapy</span></p>
   </div>
 
 <style>
@@ -188,24 +189,24 @@ input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line
 </div>
 
 <dialog id="compareDialog" aria-label="Tehdy a teď">
-<header><strong>Tehdy a teď</strong> <button id="compareClose">Zavřít</button></header>
+<header><div><strong>Dvě synchronní mapy</strong><small class="syncHelp">Posun a zoom se přenáší z obou map.</small></div><button id="compareClose">Ukončit porovnání</button></header>
 <nav><button id="previousPlace">Předchozí</button><select id="placeChoice" aria-label="Vybrat místo"><option value="">Vlastní místo</option></select><button id="nextPlace">Další místo</button></nav>
 <p id="placeNote" aria-live="polite"></p>
 <details id="placeEvidence" open hidden><summary>Pohled z ulice a zdroje <span id="pairMatch"></span></summary><div id="viewCards"></div></details>
-<div class="pair"><section><label>Tehdy <select id="pastSelect"></select></label><div id="pastMap"></div><small id="pastState"></small></section>
-<section><label>Dnes <select id="presentSelect"></select></label><div id="presentMap"></div><small id="presentState"></small></section></div>
-<button id="compareSwipe">Posuvník · 50. léta a dnes</button></dialog>
+<div class="pair"><section><label>A <select id="pastSelect" aria-label="Rok a podklad mapy A"></select></label><div id="pastMap"></div><small id="pastState"></small></section>
+<section><label>B <select id="presentSelect" aria-label="Rok a podklad mapy B"></select></label><div id="presentMap"></div><small id="presentState"></small></section></div>
+<button id="compareSwipe">Místo dvou map použít posuvník</button></dialog>
 <style>
 #compareOpen,#compareDialog button,#compareDialog select{min-height:36px;cursor:pointer}
-#compareDialog{padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:min(1200px,95vw);height:min(820px,94dvh);box-sizing:border-box}
-#compareDialog[open]{display:flex;flex-direction:column;gap:6px}
+#compareDialog{padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:min(1800px,98vw);height:97dvh;box-sizing:border-box}
+#compareDialog .syncHelp{display:block;color:var(--mut);font-size:.8rem}#compareDialog[open]{display:flex;flex-direction:column;gap:6px}
 #compareDialog header,#compareDialog nav{display:flex;align-items:center;justify-content:space-between;gap:4px}
 #compareDialog .pair{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .pair section{min-width:0;min-height:0;display:flex;flex-direction:column;position:relative}
 .pair label{display:flex;align-items:center;gap:6px;font-weight:bold}.pair select,#placeChoice{min-width:0;flex:1}
 .pair .leaflet-container{flex:1;min-height:0}.pair small{position:absolute;bottom:16px;left:4px;z-index:500;background:white;color:#333}
 #compareDialog{overflow:auto}
-#compareDialog .pair{flex:1 0 270px} #compareDialog .pair section{min-height:125px}
+#compareDialog .pair{flex:1 0 340px} #compareDialog .pair section{min-height:125px}
 #placeEvidence[hidden]{display:none}
 #placeEvidence{border:1px solid var(--line);border-radius:8px;background:var(--soft);padding:7px}
 #placeEvidence summary{cursor:pointer;font-weight:bold}
@@ -324,7 +325,7 @@ function render(){
   $('prev').disabled=i<=0;$('next').disabled=i>=ORDER.length-1;
   $('tagA').textContent='A · '+dA.yl;$('tagB').textContent='B · '+dB.yl;
   $('tagA').style.display=$('tagB').style.display=st.m==='swipe'?'block':'none';
-  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===st.m)));
+  document.querySelectorAll('.seg button[data-m]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===st.m)));
   $('opw').style.display=st.m==='fade'?'block':'none';
   $('op').value=st.op;$('opv').textContent=st.op+' %';
   document.querySelectorAll('.it').forEach(el=>{el.classList.toggle('isA',el.dataset.id===st.A);el.classList.toggle('isB',st.m!=='one'&&el.dataset.id===st.B);});
@@ -343,13 +344,14 @@ function buildTL(){
 $('tl').addEventListener('click',e=>{
   const a=e.target.closest('[data-a]'),b=e.target.closest('[data-b]');
   if(a){st.A=a.dataset.a;render();}
-  else if(b){st.B=b.dataset.b;if(st.m==='one')st.m='swipe';render();}
+  else if(b){st.B=b.dataset.b;st.m='one';render();openCompare.years(st.A,st.B);}
 });
-document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{st.m=b.dataset.m;render();}));
+$('pairOpen').onclick=()=>{st.m='one';render();openCompare.years(st.A,st.B);};
+document.querySelectorAll('.seg button[data-m]').forEach(b=>b.addEventListener('click',()=>{st.m=b.dataset.m;render();}));
 $('op').addEventListener('input',e=>{st.op=+e.target.value;render();});
 const step=k=>{const i=ORDER.indexOf(BYID[st.A])+k;if(i>=0&&i<ORDER.length){st.A=ORDER[i].id;render();}};
 $('prev').addEventListener('click',()=>step(-1));$('next').addEventListener('click',()=>step(1));
-document.addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName||''))return;if(e.target.closest&&e.target.closest('#map'))return;if(e.key==='ArrowLeft'&&!e.altKey){e.preventDefault();step(-1);}if(e.key==='ArrowRight'&&!e.altKey){e.preventDefault();step(1);}});
+document.addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName||''))return;if(e.target.closest&&e.target.closest('#map,#compareDialog'))return;if(e.key==='ArrowLeft'&&!e.altKey){e.preventDefault();step(-1);}if(e.key==='ArrowRight'&&!e.altKey){e.preventDefault();step(1);}});
 
 const hdl=$('hdl');
 hdl.addEventListener('pointerdown',e=>{hdl.setPointerCapture(e.pointerId);e.preventDefault();});
@@ -413,13 +415,13 @@ function updLinks(){
   $('lnkMapy').href=`https://mapy.com/cs/19stoleti?x=${c.lng.toFixed(5)}&y=${c.lat.toFixed(5)}&z=${z}`;
 }
 
-function compareSwipe(p,z) {
+function compareSwipe(p,z,a,b) {
   map.closePopup();
   map.setView([p.lat,p.lon],z ?? (p.presnost==='obec'?11:13));
-  Object.assign(st,{A:'o50',B:'now',m:'swipe',f:0.5});
+  Object.assign(st,{A:a || 'o50',B:b || 'now',m:'swipe',f:0.5});
   render();
 }
-const openCompare=comparison({crs,layers:()=>ORDER,makeLayer:mk,swipe:compareSwipe,center:()=>map.getCenter(),zoom:()=>map.getZoom()});
+const openCompare=comparison({crs,layers:()=>ORDER,makeLayer:mk,swipe:compareSwipe,center:()=>map.getCenter(),zoom:()=>map.getZoom(),onClose:(c,z)=>map.setView(c,z,{animate:false}),onYears:(a,b)=>{st.A=a;st.B=b;render();}});
 photoLayer(map,openCompare);
 buildTL();render();updLinks();loadYears();
 }
