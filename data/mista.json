@@ -6,7 +6,7 @@
       "nazev": "Obchodní dům Vysočina",
       "lat": 49.432389,
       "lon": 15.222606,
-      "popis": "Archivní průhled Solní ulicí z roku 1936 zachycuje domy, které podle popisu archivu ustoupily obchodnímu domu.",
+      "popis": "Archivní průhled Solní ulicí z roku 1936 zachycuje domy, které podle popisu archivu ustoupily obchodnímu domu. Ke stavbě ustoupila i hospoda U Bučků zvaná Na Růžku, zbouraná v dubnu 1989. Bod označuje obchodní dům, ne polohu někdejšího vchodu do hospody.",
       "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm1957.html",
       "vrstvy": {
         "tehdy": "o50",
@@ -15,16 +15,16 @@
       "pohled": {
         "shoda": "bez-paru",
         "tehdy": {
-          "druh": "Archivní fotografie z ulice",
-          "datum": "1936",
-          "popis": "Průhled Solní ulicí. Snímek je dostupný v archivu; zde jej bez doložené licence nezobrazujeme.",
-          "url": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm1957.html",
-          "odkazText": "Otevřít archivní fotografii"
+          "druh": "Archivní fotografie · hospoda U Bučků",
+          "datum": "před demolicí v dubnu 1989",
+          "popis": "Snímek z Muzea Vysočiny je na straně 10 pod přepisem kroniky. Starší průhled Solní ulicí z roku 1936 zůstává jako doplňující zdroj k vývoji stejného místa.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=29959&id_org=11891#page=10",
+          "odkazText": "Otevřít fotografii hospody a kroniku"
         },
         "dnes": {
           "druh": "Fotografie z ulice · jiný úhel",
           "datum": "20. 10. 2018",
-          "popis": "Boční vjezd z Hrnčířské ulice. Dobový snímek je pořízený ze Solní, nejde o stejný pohled.",
+          "popis": "Boční vjezd z Hrnčířské ulice. Nejde o stejný pohled jako na dobovém snímku hospody.",
           "url": "https://commons.wikimedia.org/wiki/File:Obchodni_dum_Vysocina_Pelhrimov.jpg",
           "odkazText": "Otevřít originál na Commons",
           "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Obchodni_dum_Vysocina_Pelhrimov.jpg/960px-Obchodni_dum_Vysocina_Pelhrimov.jpg",
@@ -1318,6 +1318,34 @@
         "dnes": {
           "druh": "Dnešní ortofoto · zástavba v Lesní",
           "popis": "V pravé mapě je současná zástavba. Pozemní snímek ze shodného stanoviště nemáme."
+        }
+      }
+    },
+    {
+      "id": "sokol-prazska-policie",
+      "nazev": "Sokolské hřiště na Pražské → areál policie",
+      "lat": 49.434542,
+      "lon": 15.221437,
+      "zdroj": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=48273&id_org=11891#page=5",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Městská historická rubrika identifikuje někdejší sokolské hřiště na Pražské jako prostor dnešní policie. Bod označuje úředně doloženou adresu Pražská 1738, nikoli hranice bývalého hřiště nebo postavení fotografa.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · jízdní Sokol na hřišti",
+          "datum": "přesný rok snímku neurčen",
+          "popis": "Muzejní fotografie v historické rubrice k roku 1925. K poznání místa slouží mj. Váňova vila a věže za cvičištěm; rok samotného snímku v popisku není.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=48273&id_org=11891#page=5",
+          "odkazText": "Otevřít fotografii jízdního Sokola"
+        },
+        "dnes": {
+          "druh": "Dnešní ortofoto a ověřená adresa",
+          "popis": "Pravá mapa ukazuje zastavěný prostor. Nejde o současný pozemní snímek ze shodného místa.",
+          "url": "https://policie.gov.cz/kontakty-pelhrimov",
+          "odkazText": "Ověřit dnešní adresu Policie ČR"
         }
       }
     }
