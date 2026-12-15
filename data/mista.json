@@ -411,6 +411,72 @@
           "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
+    },
+    {
+      "id": "solni-brana-a-hradby",
+      "nazev": "Solní brána · dochované cimbuří",
+      "lat": 49.430419,
+      "lon": 15.221503,
+      "zdroj": "https://www.archmap.cz/cs/ulice/7953",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "U průjezdu Solní brány zůstává zeď s cimbuřím a střílnami. Dobový snímek je složený ze dvou různých míst; k Solní bráně patří jen levá část. Bod označuje polohu novějšího fotoaparátu.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní snímek · jen odkaz",
+          "datum": "1929 · podle archivu",
+          "popis": "Vlevo zbytek hradeb u Solní brány; vpravo jiné místo, předbraní Rynárecké brány.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/desky/deska3952.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · jiný výřez",
+          "datum": "18. 3. 2010",
+          "autor": "Txllxt TxllxT",
+          "popis": "Pohled do průjezdu Solní brány z ulice Solní. Není ze stejného ověřeného stanoviště jako dobový detail.",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov_-_Soln%C3%AD_-_View_East_on_Soln%C3%AD_br%C3%A1na_1682.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Pelh%C5%99imov_-_Soln%C3%AD_-_View_East_on_Soln%C3%AD_br%C3%A1na_1682.jpg/960px-Pelh%C5%99imov_-_Soln%C3%AD_-_View_East_on_Soln%C3%AD_br%C3%A1na_1682.jpg",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "svatovitske-namesti",
+      "nazev": "Svatovítské náměstí · kostel a zvonice",
+      "lat": 49.432797,
+      "lon": 15.223569,
+      "zdroj": "https://www.pelhrimovsko.cz/cz/o-meste/50-let-mestske-pamatkove-rezervace/mestska-pamatkova-rezervace-8-dil.htm",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Městská série popisuje změny parku a průjezdu kolem kostela sv. Víta. Dobový archivní snímek sleduje zvonici s kostelem v pozadí, novější fotografie zachycuje samotný kostel.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní snímek · jen odkaz",
+          "datum": "kolem 1900",
+          "popis": "Zvonice pohledem ze Svatovítského náměstí, kostel za ní.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0251.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · jiný výřez",
+          "datum": "17. 9. 2014",
+          "autor": "Petr1888",
+          "popis": "Kostel sv. Víta ze Svatovítského náměstí, ne stejný výřez se zvonicí.",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Kostel_svat%C3%A9ho_V%C3%ADta_v_Pelh%C5%99imov%C4%9B_01.JPG",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kostel_svat%C3%A9ho_V%C3%ADta_v_Pelh%C5%99imov%C4%9B_01.JPG/960px-Kostel_svat%C3%A9ho_V%C3%ADta_v_Pelh%C5%99imov%C4%9B_01.JPG",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
     }
   ]
 }
