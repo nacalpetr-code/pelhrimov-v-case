@@ -1833,6 +1833,65 @@
           "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
+    },
+    {
+      "id": "rohuv-mlyn",
+      "nazev": "Rybníček · roubená mlýnice Rohova mlýna",
+      "lat": 49.47339,
+      "lon": 15.30503,
+      "popis": "Rohův mlýn čp. 11 u Chvojnova býval na Kopaninském potoce. Původní roubenou mlýnici zachycují snímky z roku 2012. Podle dokumentace vodních mlýnů ji později nahradila nová stavba; přesný rok demolice není doložen. Část vybavení se dostala do mlynářského muzea ve Světcích.",
+      "zdroj": "https://www.vodnimlyny.cz/mlyny/objekty/detail/152-rohuv-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Fotografie původní mlýnice",
+          "datum": "2012",
+          "popis": "Snímky D. Veverky ukazují roubenou mlýnici před demolicí, včetně stavebních a technologických detailů. Letecký podklad z 50. let je starší než fotografie.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/152-rohuv-mlyn",
+          "odkazText": "Otevřít fotodokumentaci původní mlýnice",
+          "autor": "D. Veverka"
+        },
+        "dnes": {
+          "druh": "Letecký snímek a dokumentace proměny",
+          "popis": "Nový objekt stojí podle databáze na místě mlýnice. Stejný novější pozemní záběr se nepodařilo ověřit.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/152-rohuv-mlyn",
+          "odkazText": "Otevřít záznam o přestavbě areálu"
+        }
+      }
+    },
+    {
+      "id": "brychcuv-mlyn",
+      "nazev": "Střítež pod Křemešníkem · Brychcův mlýn a zaniklá nádržka",
+      "lat": 49.44022,
+      "lon": 15.32894,
+      "popis": "Pod hrází na Kladinském potoce fungoval Brychcův mlýn čp. 21. Databáze uvádí v roce 1932 jedno vodní kolo; z areálu se dochovaly části mlýnice a zařízení. Záběr z roku 2017 ukazuje prostor bývalé nádržky a vrbu u někdejší hráze.",
+      "zdroj": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6553-brychcuv-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Katastrální mapa a letecký snímek",
+          "datum": "1829 a 1953",
+          "popis": "Databáze odkazuje na císařský otisk z roku 1829 a výřez z leteckého snímkování 1953; nejde o fotografie ze země. K vývoji vodního díla uvádí prameny SOkA Pelhřimov.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6553-brychcuv-mlyn",
+          "odkazText": "Otevřít historické mapy a prameny"
+        },
+        "dnes": {
+          "druh": "Novější fotografie z místa",
+          "datum": "28. 9. 2017",
+          "popis": "Pohled od jihu zachycuje zastřešené zdi mlýnice a místo bývalé nádržky; galerie ukazuje také zbytek žentouru. Fotografie není z téhož stanoviště jako letecký podklad.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6553-brychcuv-mlyn",
+          "odkazText": "Otevřít fotografie dochovaných částí",
+          "autor": "pepino"
+        }
+      }
     }
   ]
 }
