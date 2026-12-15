@@ -1,4 +1,4 @@
-function comparison({crs, layers, makeLayer, swipe, center, zoom}) {
+function comparison({crs, layers, makeLayer, swipe, center, zoom, onClose, onYears}) {
   const $=id=>document.getElementById(id),dialog=$('compareDialog');
   const maps=[],active=[],names=['past','present'];
   let places=[],busy=false,current=null,started=false;
@@ -45,14 +45,17 @@ function comparison({crs, layers, makeLayer, swipe, center, zoom}) {
   }
   function sync(i) {
     if(busy || !dialog.open)return;
-    busy=true;try {maps[1-i].setView(maps[i].getCenter(),maps[i].getZoom(),{animate:false});}finally{busy=false;}
+    const source=maps[i],target=maps[1-i],c=source.getCenter(),z=source.getZoom();
+    if(target.getZoom()===z && target.getCenter().equals(c,1e-10))return;
+    busy=true;try {target.setView(c,z,{animate:false});}finally{busy=false;}
   }
   function setLayer(i) {
     const id=$(names[i]+'Select').value;
+    if(active[i] && active[i].compareId===id)return;
     if(active[i])maps[i].removeLayer(active[i]);
     const descriptor=layers().find(l=>l.id===id);if(!descriptor)return;
     const layer=makeLayer(descriptor,'tilePane','compare-'+i);
-    active[i]=layer;const msg=$(names[i]+'State');msg.textContent='';
+    active[i]=layer;layer.compareId=id;const msg=$(names[i]+'State');msg.textContent='';
     if(layer.compareError)layer.off('tileerror',layer.compareError).off('tileload',layer.compareLoad);
     layer.compareError=()=>{msg.textContent='Část podkladu je nedostupná';};
     layer.compareLoad=()=>{msg.textContent='';};
@@ -66,30 +69,40 @@ function comparison({crs, layers, makeLayer, swipe, center, zoom}) {
     names.forEach((name,i)=>{
       maps[i].on('move zoom',()=>sync(i));
 
-      $(name+'Select').onchange=()=>setLayer(i);
+      $(name+'Select').onchange=()=>{setLayer(i);onYears?.(...getYears());};
     });
   }
-  async function open(p) {
-    if(!dialog.open)dialog.showModal();await data;
-    if(!dialog.open)return;
+  const getYears=()=>names.map(name=>$(name+'Select').value);
+  let launch=0;
+  async function open(p,yearPair) {
+    const request=++launch, wasOpen=dialog.open, startCenter=center(), startZoom=zoom();
+    if(!wasOpen)dialog.showModal();
+    if(!yearPair)await data;
+    if(!dialog.open || request!==launch)return;
     if(!maps.length)setup();
     names.forEach((name,i)=>{
-      const sel=$(name+'Select'),last=sel.value;sel.replaceChildren();
-      layers().filter(l=>i?['now','ztm'].includes(l.id):!['now','ztm'].includes(l.id)).forEach(l=>sel.add(new Option(l.yl+' · '+l.n,l.id)));
+      const sel=$(name+'Select'),last=yearPair?.[i] || sel.value;sel.replaceChildren();
+      layers().forEach(l=>sel.add(new Option(l.yl+' · '+l.n,l.id)));
       sel.value=[...sel.options].some(o=>o.value===last)?last:i?'now':'o50';
-      maps[i].invalidateSize();setLayer(i);
+      maps[i].invalidateSize({pan:false});setLayer(i);
     });
-    if(p){choose(null);maps[0].setView([p.lat,p.lon],p.presnost==='obec'?11:13);$('placeNote').textContent=p.nazev+' · '+p.poznamka;}
-    else if(!started)choose(places[0]);
-    else evidence(current);
+    if(yearPair){
+      choose(null);maps[0].setView(startCenter,startZoom,{animate:false});
+    }else if(p){
+      choose(null);maps[0].setView([p.lat,p.lon],p.presnost==='obec'?11:13,{animate:false});$('placeNote').textContent=p.nazev+' · '+(p.poznamka || '');
+    }else if(!started)choose(places[0]);
+    else if(current)evidence(current);
+    else if(!wasOpen)maps[0].setView(startCenter,startZoom,{animate:false});
     started=true;
     sync(0);
   }
+  open.years=(a,b)=>open(null,[a,b]);
   function step(n){const i=places.indexOf(current);if(places.length)choose(places[i<0?(n<0?places.length-1:0):(i+n+places.length)%places.length]);}
   $('previousPlace').onclick=()=>step(-1);$('nextPlace').onclick=()=>step(1);
   list.onchange=()=>choose(places.find(p=>p.id===list.value));
   $('placeEvidence').addEventListener('toggle',()=>maps.forEach(m=>m.invalidateSize({pan:false})));
   $('compareOpen').onclick=()=>open();$('compareClose').onclick=()=>dialog.close();
-  $('compareSwipe').onclick=()=>{const c=maps[0].getCenter(),z=maps[0].getZoom();dialog.close();swipe({lat:c.lat,lon:c.lng},z);};
+  dialog.addEventListener('close',()=>{if(maps.length)onClose?.(maps[0].getCenter(),maps[0].getZoom());});
+  $('compareSwipe').onclick=()=>{const c=maps[0].getCenter(),z=maps[0].getZoom(),[a,b]=getYears();dialog.close();swipe({lat:c.lat,lon:c.lng},z,a,b);};
   return open;
 }
