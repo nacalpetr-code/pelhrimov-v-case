@@ -2304,6 +2304,61 @@
           "odkazText": "Ověřit dnešní adresu a souřadnice"
         }
       }
+    },
+    {
+      "id": "tenisova-hala-v-sadech",
+      "nazev": "V Sadech · rozestavěná tenisová hala a dnešní areál",
+      "lat": 49.43683,
+      "lon": 15.22699,
+      "popis": "Kronikářský přehled k roku 1993 dokládá prodej nedostavěné tenisové haly v Sadech. Dnes ČUS eviduje na adrese K Tenisu 1741 halu a antukové kurty TK Pelhřimov. Sousední nedostavěný hotel z archivní fotografie není tato hala.",
+      "zdroj": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=44158&id_org=11891#page=10",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní stavební snímek",
+          "datum": "k období kolem roku 1993, přesný rok snímku neurčen",
+          "popis": "Vpravo je nedostavěná hala, vlevo nedokončený hotel. Archiv Muzea Vysočiny Pelhřimov.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=44158&id_org=11891#page=10",
+          "odkazText": "Otevřít městské noviny se snímkem"
+        },
+        "dnes": {
+          "druh": "Současný sportovní areál",
+          "popis": "Evidovaný areál TK Pelhřimov na shodné adrese. Poloha historického fotoaparátu ani shodný novější pozemní záběr nejsou ověřené.",
+          "url": "https://iscus.cz/kraje/vysocina/pasport/12247",
+          "odkazText": "Otevřít pasport tenisové haly"
+        }
+      }
+    },
+    {
+      "id": "cakovicky-mlyn-hejlovka",
+      "nazev": "Čakovice · zbytky mlýnice na Hejlovce",
+      "lat": 49.45967,
+      "lon": 15.17333,
+      "popis": "Pod Čakovicemi na Hejlovce se zachoval dům po bývalém mlýně. Obytná část prošla úpravami, z mlýnice zůstala podle dokumentace část obvodového zdiva. Jde o Čakovický mlýn u Pelhřimova, nikoli o stejnojmenný mlýn jinde v Čechách.",
+      "zdroj": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6192-cakovicky-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická mapa a prameny k mlýnu",
+          "popis": "O původním provozu vypovídají prameny v databázi vodních mlýnů. Letecký podklad ukazuje areál v dobové krajině; inventář nestanoví datum zániku mlýnice.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6192-cakovicky-mlyn",
+          "odkazText": "Otevřít historii a archivní prameny"
+        },
+        "dnes": {
+          "druh": "Dokumentace dochovaných staveb",
+          "popis": "Databáze popisuje přestavěný obytný dům a zbytky obvodových zdí. Odpovídající dvojice pozemních fotek z téhož místa není ověřená.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6192-cakovicky-mlyn",
+          "odkazText": "Otevřít dokumentaci současných pozůstatků"
+        }
+      }
     }
   ]
 }
