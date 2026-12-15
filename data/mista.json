@@ -1348,6 +1348,32 @@
           "odkazText": "Ověřit dnešní adresu Policie ČR"
         }
       }
+    },
+    {
+      "id": "kaplicka-na-obci",
+      "nazev": "Kaplička a dřevěná lávka u Bělé → upravený tok",
+      "lat": 49.433607,
+      "lon": 15.225658,
+      "zdroj": "https://www.znicenekostely.cz/objekt/detail/19913?limit=100&offset=72&page=64",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "popis": "Kaplička sv. Jana Nepomuckého byla po vichřici obnovena roku 1848 a zbořena v roce 1925 při regulaci Bělé. Její původní stáří ani osud sochy nejsou doložené. Bod přibližně označuje místo u dnešního přechodu z ulice V. B. Juhna do lokality Na Obci, nikoli půdorys kapličky; nejde o Kamenný most.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · kaplička a neregulovaná Bělá",
+          "datum": "před zbořením roku 1925",
+          "popis": "Muzejní snímek zachycuje dřevěnou lávku přes neregulovanou řeku a kapličku. Datum pořízení není upřesněné.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=48273&id_org=11891#page=5",
+          "odkazText": "Otevřít fotografii na straně 5"
+        },
+        "dnes": {
+          "druh": "Dnešní ortofoto · upravený tok Bělé",
+          "popis": "Současný přechod a okolí lze prohlédnout v pravé mapě. Ověřený pozemní snímek ze shodného místa nemáme."
+        }
+      }
     }
   ]
 }
