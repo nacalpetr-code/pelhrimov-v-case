@@ -96,6 +96,105 @@
           "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
         }
       }
+    },
+    {
+      "id": "perla-synagoga",
+      "nazev": "Perla · bývalá synagoga",
+      "lat": 49.43167,
+      "lon": 15.22528,
+      "popis": "V Růžové ulici stála novogotická synagoga z let 1890–1891. Roku 1967 byla zbourána a místo dnes zaujímá obchodní dům Perla. Bod označuje zaniklou stavbu, ne fotoaparát.",
+      "zdroj": "https://www.pelhrimovsko.cz/cz/kam-na-vylet/zidovske-pamatky/pelhrimov-%E2%80%93-zanikly-objekt.htm",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní snímek · jen odkaz",
+          "datum": "Datum fotografie neověřeno",
+          "popis": "Městský archivní článek uvádí dobové vyobrazení; bez doložené volné licence zobrazujeme jen odkaz.",
+          "url": "https://www.pelhrimovsko.cz/DATA/noviny_archiv/2008-16.pdf#page=5",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Fotografie z ulice",
+          "datum": "25. 4. 2015",
+          "autor": "Aktron / Wikimedia Commons",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "popis": "Perla z jiného stanoviště; nejde o stejný pohled jako na dobovém snímku.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov%2C_obchodn%C3%AD_d%C5%AFm.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Pelh%C5%99imov%2C_obchodn%C3%AD_d%C5%AFm.jpg/960px-Pelh%C5%99imov%2C_obchodn%C3%AD_d%C5%AFm.jpg"
+        }
+      },
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      }
+    },
+    {
+      "id": "jihlavska-brana",
+      "nazev": "Jihlavská brána · Palackého",
+      "lat": 49.43205,
+      "lon": 15.225281,
+      "popis": "Bránu zachycují oba snímky z Palackého ulice. Přesná poloha dobového fotoaparátu není doložená; bod označuje bránu.",
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0289.html",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní snímek · jen odkaz",
+          "datum": "kolem 1905",
+          "popis": "Zakončení dnešní Palackého ulice podle archivního popisu.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0289.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Fotografie z ulice",
+          "datum": "18. 3. 2010",
+          "autor": "Txllxt TxllxT",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "popis": "Pohled z Palackého směrem k Jihlavské bráně; nemusí odpovídat dobovému výřezu.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov_-_Palack%C3%A9ho_-_View_ENE_on_Doln%C3%AD_%28Jihlavsk%C3%A1%29_br%C3%A1na_-_Jihlava_Gate_%2836_m%29.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pelh%C5%99imov_-_Palack%C3%A9ho_-_View_ENE_on_Doln%C3%AD_%28Jihlavsk%C3%A1%29_br%C3%A1na_-_Jihlava_Gate_%2836_m%29.jpg/960px-Pelh%C5%99imov_-_Palack%C3%A9ho_-_View_ENE_on_Doln%C3%AD_%28Jihlavsk%C3%A1%29_br%C3%A1na_-_Jihlava_Gate_%2836_m%29.jpg"
+        }
+      },
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      }
+    },
+    {
+      "id": "rynarecka-brana",
+      "nazev": "Rynárecká brána · Nádražní",
+      "lat": 49.429798,
+      "lon": 15.223615,
+      "popis": "Archivní záběr z Nádražní zachycuje domy, které podle archivního popisu ustoupily roku 1911 nárožní secesní stavbě. Druhý snímek ukazuje bránu z opačné strany.",
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/skatule1/diacek0037.html",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní snímek · jen odkaz",
+          "datum": "před 1911 · podle zástavby",
+          "popis": "Šechtl a Voseček označuje reprodukci za stranově převrácenou. Není vhodná pro přesné překrytí.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/skatule1/diacek0037.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Fotografie z ulice",
+          "datum": "21. 8. 2015",
+          "autor": "donald judge",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "popis": "Pohled z centra s kavárnou Na Kolíbce, nikoliv z Nádražní.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov%2C_Ryn%C3%A1reck%C3%A1_br%C3%A1na_a_kav%C3%A1rna_Na_Kol%C3%ADbce.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Pelh%C5%99imov%2C_Ryn%C3%A1reck%C3%A1_br%C3%A1na_a_kav%C3%A1rna_Na_Kol%C3%ADbce.jpg/960px-Pelh%C5%99imov%2C_Ryn%C3%A1reck%C3%A1_br%C3%A1na_a_kav%C3%A1rna_Na_Kol%C3%ADbce.jpg"
+        }
+      },
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      }
     }
   ]
 }
