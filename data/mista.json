@@ -580,6 +580,64 @@
           "odkazText": "Otevřít originál na Commons"
         }
       }
+    },
+    {
+      "id": "kostelik-boziho-tela",
+      "nazev": "Zaniklý kostelík Božího Těla · směr Skrýšov",
+      "lat": 49.411776,
+      "lon": 15.230355,
+      "zdroj": "https://www.znicenekostely.cz/objekt/detail/12352",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "popis": "Gotický kostelík se hřbitovem na jih od Pelhřimova sloužil také obyvatelům Skrýšova. Kostel zbořili roku 1905. Bod označuje polohu uváděnou databází zaniklých kostelů, ne přesný archeologicky zaměřený půdorys.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · jen odkaz",
+          "datum": "před demolicí v roce 1905",
+          "popis": "Městské noviny reprodukují snímek kostelíka před zbořením. Přesné datum expozice neznáme.",
+          "url": "https://www.pelhrimovsko.cz/DATA/noviny_archiv/2008-07%20pro%20web.pdf#page=5",
+          "odkazText": "Otevřít historický pohled"
+        },
+        "dnes": {
+          "druh": "Novější fotografie pozemku · jen odkaz",
+          "datum": "červenec 2019",
+          "popis": "Milan Caha zdokumentoval místo zaniklého kostela a hřbitova. Fotografie neukazuje stojící stavbu ani prokazatelně stejné stanoviště.",
+          "url": "https://www.hrady.cz/kostel-boziho-tela-pelhrimov",
+          "odkazText": "Otevřít fotografii místa"
+        }
+      }
+    },
+    {
+      "id": "psince-autobusove-nadrazi",
+      "nazev": "Rybník Psince → autobusové nádraží",
+      "lat": 49.4257,
+      "lon": 15.22275,
+      "zdroj": "https://www.penoviny.cz/poutni-mista-pelhrimova-a-okoli-a-jejich-osudy/",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "popis": "Pelhřimovské noviny kladou zaniklý rybník Psince do prostoru dnešního autobusového nádraží. Bod ukazuje orientační polohu u autobusového areálu, nikoli hranici původní vodní plochy.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická zmínka · bez ověřené fotografie rybníka",
+          "datum": "rybník uváděn v souvislosti s rokem 1658",
+          "popis": "Městský článek spojuje původní břeh rybníka s místem božích muk u pozdější kaple. Datum zániku rybníka ani odpovídající snímek zde nedokládáme.",
+          "url": "https://www.penoviny.cz/poutni-mista-pelhrimova-a-okoli-a-jejich-osudy/",
+          "odkazText": "Otevřít městský článek"
+        },
+        "dnes": {
+          "druh": "Fotografie autobusového nádraží po přestavbě · jen odkaz",
+          "datum": "7. 5. 2009",
+          "popis": "Fotografie Romana Bezemka ukazuje nádraží už po zmenšení nástupišť a výstavbě supermarketu. Jde o datovaný novější doklad, ne o aktuální záběr z roku 2026.",
+          "url": "https://archiv.spvd.cz/index.php/pelhrimov",
+          "odkazText": "Otevřít dopravní fotodokumentaci"
+        }
+      }
     }
   ]
 }
