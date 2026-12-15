@@ -514,6 +514,72 @@
           "odkazText": "Otevřít originál na Commons"
         }
       }
+    },
+    {
+      "id": "faruv-dum",
+      "nazev": "Fárův dům · kubistická přestavba",
+      "lat": 49.430787,
+      "lon": 15.22262,
+      "zdroj": "https://www.pelhrimovsko.cz/en/about-pelhrimov/sights-and-monuments/fara%C2%B4s-house.htm",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Dům čp. 13 dostal v letech 1913–1914 kubistickou podobu podle návrhu Pavla Janáka. Dobový snímek zachycuje už výsledek přestavby, ne předchozí barokní fasádu. Bod je na náměstí před domem.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní snímek · jen odkaz",
+          "datum": "1914 nebo později · podle archivu",
+          "popis": "Fárův dům v širším záběru náměstí po kubistické přestavbě.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0290.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · jiný výřez",
+          "datum": "18. 3. 2010",
+          "autor": "Txllxt TxllxT",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "popis": "Kubistické průčelí čp. 13 z náměstí.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov_-_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_-_View_SW_on_F%C3%A1r%C5%AFv_d%C5%AFm_-_Cubism_1913-14_by_Pavel_Jan%C3%A1k.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Pelh%C5%99imov_-_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_-_View_SW_on_F%C3%A1r%C5%AFv_d%C5%AFm_-_Cubism_1913-14_by_Pavel_Jan%C3%A1k.jpg/960px-Pelh%C5%99imov_-_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_-_View_SW_on_F%C3%A1r%C5%AFv_d%C5%AFm_-_Cubism_1913-14_by_Pavel_Jan%C3%A1k.jpg",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "srejnarovsky-dum",
+      "nazev": "Šrejnarovský dům · čp. 10",
+      "lat": 49.430976,
+      "lon": 15.222358,
+      "zdroj": "https://www.pelhrimovsko.cz/cz/o-meste/pamatky/srejnarovsky-dum-cp-10.htm",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Renesanční dům čp. 10 z roku 1614 nese jméno Kryštofa Šrejnara. Na archivním záběru tvoří skupinu se zámkem a kostelem; novější snímek ukazuje průčelí z náměstí.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní snímek · jen odkaz",
+          "datum": "datum neověřeno",
+          "popis": "Dům vlevo, za ním zámek pánů z Říčan, napravo kostel sv. Bartoloměje.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0406.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · jiný výřez",
+          "datum": "18. 3. 2010",
+          "autor": "Txllxt TxllxT",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "popis": "Průčelí domu z Masarykova náměstí, ne stejný výřez jako archivní snímek.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov_-_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_-_View_West_on_%C5%A0rejnarovsk%C3%BD_d%C5%AFm_1614.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Pelh%C5%99imov_-_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_-_View_West_on_%C5%A0rejnarovsk%C3%BD_d%C5%AFm_1614.jpg/960px-Pelh%C5%99imov_-_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_-_View_West_on_%C5%A0rejnarovsk%C3%BD_d%C5%AFm_1614.jpg",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
     }
   ]
 }
