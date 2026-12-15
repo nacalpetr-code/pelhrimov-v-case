@@ -1624,6 +1624,64 @@
           "odkazText": "Otevřít fotografie a popis tvrziště"
         }
       }
+    },
+    {
+      "id": "modeta-alfatex-alfa",
+      "nazev": "Přádelna a Modeta → obchodní centrum Alfa",
+      "lat": 49.426315,
+      "lon": 15.228001,
+      "zdroj": "https://www.alfapelhrimov.cz/kontakty_centrum",
+      "popis": "Přádelnu J. F. Kouřimského z dobového snímku, pozdější areál Modety a Alfatexu, přeměnili na obchodní centrum Alfa v roce 2009. Jde o areál Křemešnická 650, nikoliv o sousední škrobárnu.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · přádelna J. F. Kouřimský",
+          "datum": "1938",
+          "popis": "Urbanistická studie ČVUT na tištěných stranách 34–35 uvádí historický snímek přádelny.",
+          "url": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+          "odkazText": "Otevřít původní snímek v portfoliu"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · bývalý Alfatex, dnes obchodní centrum",
+          "datum": "publikováno v roce 2018",
+          "popis": "Ve stejném portfoliu je novější pozemní fotografie areálu po změně využití. Stanoviště ani přesný rok snímku nejsou potvrzené.",
+          "url": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+          "odkazText": "Otevřít oba pohledy na stejném dvojlistu"
+        }
+      }
+    },
+    {
+      "id": "skrobarna-kremesnicka",
+      "nazev": "Škrobárna v Křemešnické · výroba tehdy i dnes",
+      "lat": 49.4268,
+      "lon": 15.229129,
+      "zdroj": "https://www.skrobarny.com/historie",
+      "popis": "Pelhřimovská škrobárna má podle vlastního historického přehledu počátek v roce 1871. Stále funguje v Křemešnické 818. Bod ukazuje adresní areál, ne bezpečně doložený půdorys původní výrobní budovy; nelze ji zaměňovat s obchodním centrem Alfa.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní letecký pohled · průmyslová část města",
+          "datum": "60. léta 20. století",
+          "popis": "Městská památková série výslovně označuje na dobovém pohledu škrobárnu vlevo a Modetu vpravo. Nejde o uliční snímek.",
+          "url": "https://www.pelhrimovsko.cz/cz/o-meste/50-let-mestske-pamatkove-rezervace/mestska-pamatkova-rezervace-2-dil.htm",
+          "odkazText": "Otevřít historický pohled a jeho popis"
+        },
+        "dnes": {
+          "druh": "Novější reportáž · fungující škrobárna",
+          "datum": "2026",
+          "popis": "Reportáž o provozu v dnešním areálu není opakováním historického leteckého snímku.",
+          "url": "https://www.irozhlas.cz/ekonomika/brambory-odvezt-na-skladku-a-z-ni-do-skrobarny-ta-pelhrimovska-zahajila-kampan-i_2609040600_brz",
+          "odkazText": "Otevřít reportáž z novějšího provozu"
+        }
+      }
     }
   ]
 }
