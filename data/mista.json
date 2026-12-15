@@ -346,10 +346,69 @@
           "autor": "Petr1888",
           "licence": "CC BY-SA 4.0",
           "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "popis": "Fotografie budovy Růžová 34, ale druhé průčelí. Doložený pohled ze strany Na Příkopech z 3. 4. 2013 je v univerzitní práci (odkaz v přehledu zdrojů).",
+          "popis": "Fotografie budovy Růžová 34, ale druhé průčelí. Doložený pohled ze strany Na Příkopech z 3. 4. 2013 je v univerzitní práci uvedené v archivním přehledu projektu.",
           "url": "https://commons.wikimedia.org/wiki/File:Z%C3%A1kladn%C3%AD_%C5%A1kola%2C_R%C5%AF%C5%BEov%C3%A1_34_Pelh%C5%99imov.JPG",
           "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Z%C3%A1kladn%C3%AD_%C5%A1kola%2C_R%C5%AF%C5%BEov%C3%A1_34_Pelh%C5%99imov.JPG/960px-Z%C3%A1kladn%C3%AD_%C5%A1kola%2C_R%C5%AF%C5%BEov%C3%A1_34_Pelh%C5%99imov.JPG",
           "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "narozi-pod-jihlavskou-branou",
+      "nazev": "Nárožní dům pod Jihlavskou bránou → křižovatka",
+      "lat": 49.43205,
+      "lon": 15.225281,
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0852.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Nárožní dům u ulic Na Příkopech a Václava Petrů zanikl podle popisu archivní fotografie při rozšiřování křižovatky v 60. letech. Bod označuje blízkou bránu, nikoli doložené hranice domu.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní pohled z ulice · jen odkaz",
+          "datum": "kolem 1910",
+          "popis": "Nárožní dům ještě stojí. Tato karta nepřiřazuje domu jiné demolice v okolí brány.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0852.html",
+          "odkazText": "Otevřít archivní fotografii"
+        },
+        "dnes": {
+          "druh": "Dnešní ortofoto · ne fotografie z ulice",
+          "popis": "V pravé mapě lze prozkoumat dnešní dopravní prostor. Ověřenou dvojici uličních záběrů zatím nemáme."
+        }
+      }
+    },
+    {
+      "id": "dekanska-zahrada-vankuv-domek",
+      "nazev": "Děkanská zahrada · Vaňkův domek",
+      "lat": 49.432,
+      "lon": 15.22,
+      "zdroj": "https://www.pelhrimovsko.cz/cz/zahradni-domek-v-dekanske-zahrade.htm",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Podle archivního popisu původní zahradní domek vyhořel v roce 1895. Děkan F. B. Vaněk nechal na jeho místě v roce 1933 vystavět nový ve stejném stylu. Nyní je v něm Vaňkův památník. Bod označuje zahradu orientačně.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotoreportáž · jen odkaz",
+          "datum": "1934",
+          "popis": "Fotoreportáž rok po stavbě nového domku. Nezachycuje dřevěný domek z 18. století.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/35mm/film35mm0015.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie zahrady · jiný výřez",
+          "datum": "1. 6. 2022",
+          "popis": "Děkanská zahrada se zahradním domkem; shoda stanoviště s dobovou fotoreportáží není ověřená.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov%2C_D%C4%9Bkansk%C3%A1_zahrada_s_domkem_F._B._Va%C5%88ka.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pelh%C5%99imov%2C_D%C4%9Bkansk%C3%A1_zahrada_s_domkem_F._B._Va%C5%88ka.jpg/960px-Pelh%C5%99imov%2C_D%C4%9Bkansk%C3%A1_zahrada_s_domkem_F._B._Va%C5%88ka.jpg",
+          "autor": "František Šťastný",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
     }
