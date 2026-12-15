@@ -19,3 +19,9 @@ Další prameny: městská série [Horní brána](https://www.pelhrimovsko.cz/cz
 5. **Další části Pelhřimova, PSČ 393 01** – zkusit pro Skrýšov, Radětín a Starý Pelhřimov doložit konkrétní objekt historickou fotografií a moderním protějškem; bez takového důkazu neumisťovat pouhý odhad.
 
 Mimo stávající rozsah: **Křemešník, kostel Nejsvětější Trojice**, NPÚ vede v obci Nový Rychnov, k. ú. Sázava pod Křemešníkem. Teprve při rozšíření regionu použít [dobové fotografie u Hotelu Křemešník](https://www.hotelkremesnik.cz/cs/kremesnik/13-kostel/20-kostel) a [moderní licencovaný pohled Hakjosef](https://commons.wikimedia.org/wiki/File:K%C5%99eme%C5%A1n%C3%ADk_kostel_nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice_2.jpg).
+
+## Nové stopy bez bezpečného bodu na mapě
+
+- **Barokní špýchar za soudem:** [městská kronika 1989, strana 10](https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=29959&id_org=11891#page=10) lokalizuje špýchar za soud a uvádí demolici leden–květen 1989; [Atlas české architektury](https://www.archmap.cz/cs/obec/7950?page=1) uvádí pro sýpku z roku 1730 až podzim 1989. Dokud není ověřeno, zda jde o stejný objekt, a doložena původní parcela, neumisťovat bod ani tvrdit přesné datum demolice. Zkusit původní mapový podklad nebo NPÚ evidenci.
+- **Na Růžku / U Bučků a Hercikův dům:** stejná kronika doložila demolici v dubnu 1989 a otiskla dobovou fotografii hospody z muzea. Kandidát na zastávku, pokud se spolehlivě určí nároží a současný stav. Archivní fotografii odkazovat, nepřebírat.
+- **Dvě zaniklé barokní usedlosti:** [atlas obce](https://www.archmap.cz/cs/obec/7950?page=1) nabízí katalogové záznamy 18996 a 18997. Nezaměnit sídliště či stavby bez mapového listu nebo doloženého čp.
