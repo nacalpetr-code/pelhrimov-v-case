@@ -2182,6 +2182,67 @@
           "autor": "No.666 (2023), pepino (2017)"
         }
       }
+    },
+    {
+      "id": "hejlovsky-mlyn-castkovice",
+      "nazev": "Částkovice · Hejlovský mlýn pod hrází",
+      "lat": 49.40322,
+      "lon": 15.16178,
+      "popis": "Hejlovský mlýn čp. 17 stojí pod hrází Hejlovského rybníka. V databázi vodních mlýnů jsou otisk a skica z roku 1829 i fotografie dochovaných částí vybavení. Současný záběr z roku 2026 ukazuje areál, který byl po skončení mletí upraven pro rekreaci.",
+      "zdroj": "https://databaze.vodnimlyny.cz/mlyny/objekty/detail/3660-hejlovsky-mlyn",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická katastrální mapa",
+          "datum": "1829",
+          "popis": "Císařský otisk a indikační skica jsou v části Historické mapy. Barevná mapa v levém panelu je vojenské mapování, ne císařský otisk.",
+          "url": "https://databaze.vodnimlyny.cz/mlyny/objekty/detail/3660-hejlovsky-mlyn",
+          "odkazText": "Otevřít otisk a skicu mlýna"
+        },
+        "dnes": {
+          "druh": "Novější fotografie exteriéru",
+          "datum": "31. 10. 2026",
+          "popis": "Záběr areálu pod hrází u Částkovic. Srovnává polohu a prostředí s historickou mapou, nikoli stejný fotografický úhel.",
+          "url": "https://commons.wikimedia.org/wiki/File:Hejlovsk%C3%BD_ml%C3%BDn_-_Hejlovka_(%C5%BDelivka)_01.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Hejlovsk%C3%BD_ml%C3%BDn_-_Hejlovka_(%C5%BDelivka)_01.jpg/960px-Hejlovsk%C3%BD_ml%C3%BDn_-_Hejlovka_(%C5%BDelivka)_01.jpg",
+          "autor": "Jiří Zelenka (Pohled 111)",
+          "licence": "CC0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      }
+    },
+    {
+      "id": "hodejovicky-mlyn",
+      "nazev": "Hodějovice · od mlýnice k ubytovacímu areálu",
+      "lat": 49.46792,
+      "lon": 15.20061,
+      "popis": "Hodějovický mlýn pod vsí na Hejlovce fungoval nejpozději v první polovině 18. století. Dochované snímky v databázi ukazují původní stodolu a hlavní budovu při zahájení rekonstrukce, pozdější snímek pak rekreační areál. Mlýnská technologie už podle popisu na místě není.",
+      "zdroj": "https://m.vodnimlyny.cz/en/mlyny/estates/detail/6292-hodejovicky-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Fotografie původních staveb před úpravami",
+          "datum": "přesný rok neurčen",
+          "popis": "Záběr mlýna při zahájení přestavby a záběr stodoly před rekonstrukcí jsou v části Ikonografie. Letecký snímek z roku 1953 je samostatný starší zdroj.",
+          "url": "https://m.vodnimlyny.cz/en/mlyny/estates/detail/6292-hodejovicky-mlyn",
+          "odkazText": "Otevřít snímky a historické mapy"
+        },
+        "dnes": {
+          "druh": "Fotografie po rekonstrukci",
+          "datum": "přesný rok neurčen",
+          "popis": "Pohled na již zrekonstruovaný areál, původně publikovaný provozovatelem. Shodné stanoviště s dřívějším snímkem nepotvrzeno.",
+          "url": "https://m.vodnimlyny.cz/en/mlyny/estates/detail/6292-hodejovicky-mlyn",
+          "odkazText": "Otevřít fotografii areálu po úpravách"
+        }
+      }
     }
   ]
 }
