@@ -1456,6 +1456,90 @@
           "odkazText": "Otevřít krajský záznam školy"
         }
       }
+    },
+    {
+      "id": "hotel-prochazka-zalozna",
+      "nazev": "Hotel Procházka → záložna a Česká spořitelna",
+      "lat": 49.43056,
+      "lon": 15.22371,
+      "zdroj": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-30-lety-rok-1994-2-dil/",
+      "popis": "Hotel Procházka, dříve Jančík, ustoupil budově hospodářské záložny. Česká spořitelna v ní v roce 1994 zahájila provoz po rekonstrukci. Jde o Masarykovo náměstí čp. 30, nikoli o bývalou městskou spořitelnu v Palackého.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · hotel před zbouráním",
+          "datum": "před stavbou záložny, přesný rok neurčen",
+          "popis": "Časopis Čtenář na straně 25 přináší fotografii hotelu pod historickým názvem Procháska (dříve Jančík).",
+          "url": "https://www.knihovnakladno.cz/en/ctenar/stahnout-pdf/191#page=25",
+          "odkazText": "Otevřít archivní fotografii hotelu"
+        },
+        "dnes": {
+          "druh": "Novější doložení využití · pobočka na náměstí",
+          "popis": "Městská kronika doložila otevření po rekonstrukci. Ověřený současný pozemní záběr z místa dobové fotografie zde nemáme.",
+          "url": "https://www.kurzy.cz/banky/ceska-sporitelna/pobocky/pelhrimov/masarykovo-namesti/30",
+          "odkazText": "Otevřít záznam pobočky"
+        }
+      }
+    },
+    {
+      "id": "altenhoferovsky-dum",
+      "nazev": "Altenhoferovský dům · bývalá škola",
+      "lat": 49.4317306,
+      "lon": 15.2228872,
+      "zdroj": "https://www.pelhrimovsko.cz/data/Propaga%C4%8Dn%C3%AD%20dokumenty/stezka_po_stavebnich_slozich.pdf#page=2",
+      "popis": "Čp. 56 ve Školní vzniklo oddělením zadního traktu dnešní radnice po roce 1662. Matěj Altenhofer dům v roce 1763 odkázal městu pro školu. Objekt dosud stojí, aktuální využití karta netvrdí.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · Altenhoferovský dům",
+          "datum": "rok pořízení neurčen",
+          "popis": "Archivní snímek identifikuje dům ve Školní ulici. Není vydáván za snímek z doby, kdy v domě fungovala škola.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5723.html",
+          "odkazText": "Otevřít archivní fotografii"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · stejný dům čp. 56",
+          "popis": "Fotografie dochovaného domu; shodné stanoviště s archivním záběrem ani rok pořízení nejsou ověřené.",
+          "url": "https://www.hrady.cz/palac-dum-altenhoferovsky-dum",
+          "odkazText": "Otevřít fotografii a historii domu"
+        }
+      }
+    },
+    {
+      "id": "kaple-panny-marie-bolestne",
+      "nazev": "Kaple Panny Marie Bolestné · někdejší poutní areál",
+      "lat": 49.4265084,
+      "lon": 15.2247119,
+      "zdroj": "https://www.penoviny.cz/poutni-mista-pelhrimova-a-okoli-a-jejich-osudy/",
+      "popis": "Poutní kapli z let 1710–1714 původně doplňovaly ambity a nárožní kaplička sv. Floriána. Historický komplex a dnešní dochované části lze porovnat; kartu nezaměňovat se zaniklým kostelíkem Božího Těla.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · poutní kaple",
+          "datum": "kolem roku 1905",
+          "popis": "Přesné datum a orientace reprodukce nejsou potvrzené; archiv uvádí dataci v rozmezí 1900–1910.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0247.html",
+          "odkazText": "Otevřít dobový pohled"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · kaple a dochované části",
+          "popis": "Odkaz na snímky areálu s více stanovišti. Karta netvrdí přesnou shodu záběrů a nepřebírá náhledy bez výběru a ověření konkrétní licence.",
+          "url": "https://commons.wikimedia.org/wiki/Category:Chapel_of_Our_Lady_of_Sorrows_(Pelh%C5%99imov)",
+          "odkazText": "Otevřít novější fotografie areálu"
+        }
+      }
     }
   ]
 }
