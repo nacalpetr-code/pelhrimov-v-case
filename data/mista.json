@@ -477,6 +477,43 @@
           "odkazText": "Otevřít originál na Commons"
         }
       }
+    },
+    {
+      "id": "strmechy-tolerancni-modlitebna",
+      "nazev": "Strměchy · toleranční modlitebna",
+      "lat": 49.444839,
+      "lon": 15.306178,
+      "zdroj": "https://pamatky.e-cirkev.cz/evangelicke-pamatky/pelhrimov-strmechy/",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Evangelická modlitebna nad obcí byla podle Českobratrské církve evangelické posvěcena v listopadu 1788. Dvě fotografie zachycují tutéž stavbu v odstupu více než 75 let. Nejde o geometricky zarovnaný pár.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie z archivu ČCE",
+          "datum": "7. 8. 1938",
+          "popis": "Historický pohled na modlitebnu ve Strměchách.",
+          "url": "https://commons.wikimedia.org/wiki/File:Strm%C4%9Bchy%2C_evangelick%C3%BD_kostel_%28Archiv_%C4%8CCE%29.jpg",
+          "obrazek": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Strm%C4%9Bchy%2C_evangelick%C3%BD_kostel_%28Archiv_%C4%8CCE%29.jpg",
+          "autor": "Ústřední archiv Českobratrské církve evangelické",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "odkazText": "Otevřít originál na Commons"
+        },
+        "dnes": {
+          "druh": "Novější fotografie z místa",
+          "datum": "2. 3. 2014",
+          "popis": "Dochovaná modlitebna. Přesná poloha obou fotoaparátů není porovnaná.",
+          "url": "https://commons.wikimedia.org/wiki/File:Strm%C4%9Bchy-kostel2014.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Strm%C4%9Bchy-kostel2014.jpg/960px-Strm%C4%9Bchy-kostel2014.jpg",
+          "autor": "Ben Skála, Benfoto",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
     }
   ]
 }
