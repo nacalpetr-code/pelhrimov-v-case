@@ -1428,6 +1428,34 @@
           "popis": "V pravé mapě lze prozkoumat dnešní zástavbu mezi ulicí Na Výsluní a historickým centrem. Ověřený pozemní protějšek nemáme."
         }
       }
+    },
+    {
+      "id": "masarykovy-skoly-gymnazium",
+      "nazev": "Masarykovy chlapecké školy → současné gymnázium",
+      "lat": 49.428905,
+      "lon": 15.221569,
+      "zdroj": "https://www.gyoa.cz/data/cf4/000534_000928.pdf#page=12",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Budova Masarykových škol v Jirsíkově čp. 244 sloužila chlapeckým školám i živnostenské výuce, dnes tu sídlí gymnázium. Nejde o původní gymnázium v Růžové ani bývalou dívčí školu čp. 875.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní obrazový doklad · školní budova",
+          "datum": "nové školy otevřeny roku 1926",
+          "popis": "Školní publikace ukazuje historický letecký pohled na školu a její okolí; přesný rok snímku zde neuvádíme. Šikmý letecký záběr není fotka pořízená z ulice.",
+          "url": "https://www.gyoa.cz/data/cf4/000534_000928.pdf#page=12",
+          "odkazText": "Otevřít školní publikaci na straně 12"
+        },
+        "dnes": {
+          "druh": "Současná mapa · dnešní budova gymnázia",
+          "popis": "Kraj na stejné adrese eviduje dnešní sídlo gymnázia a obchodní akademie; protějšek z přesně stejné letecké polohy nemáme.",
+          "url": "https://extranet.kr-vysocina.cz/rejstrik-organizaci/detail/40",
+          "odkazText": "Otevřít krajský záznam školy"
+        }
+      }
     }
   ]
 }
