@@ -697,6 +697,68 @@
           "popis": "Pravá mapa ukazuje současné ortofoto na místě mlýna. Nedokládáme, že jakýkoli nový dům odpovídá původnímu půdorysu."
         }
       }
+    },
+    {
+      "id": "kaple-sv-anny",
+      "nazev": "Kaple sv. Anny · od poutní kaple k torzu",
+      "lat": 49.44336,
+      "lon": 15.23536,
+      "zdroj": "https://pamatkovykatalog.cz/kaple-sv-anny-704906",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Na archivní fotografii má kaple střechu s věžičkou. Zbytky střechy a věžičky byly v roce 1991 odstraněny. Novější fotografie ukazuje stav v roce 2012, nikoli výsledek později plánované obnovy.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie s věžičkou · jen odkaz",
+          "datum": "datum pořízení neověřeno",
+          "popis": "Městské noviny reprodukují historický pohled na kapli z archivu Muzea Vysočiny Pelhřimov.",
+          "url": "https://www.pelhrimovsko.cz/DATA/noviny_archiv/2008-07%20pro%20web.pdf#page=5",
+          "odkazText": "Otevřít dobový pohled"
+        },
+        "dnes": {
+          "druh": "Novější fotografie bez střechy",
+          "datum": "27. 7. 2012",
+          "popis": "Stav před novějšími plány obnovy. Prohlídka neposuzuje, jak kaple vypadá v roce 2026.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov_sv_Anna.JPG",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Pelh%C5%99imov_sv_Anna.JPG/960px-Pelh%C5%99imov_sv_Anna.JPG",
+          "autor": "Isolda11",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "kulturni-dum-maj",
+      "nazev": "Závodní klub Agrostroje → kulturní dům Máj",
+      "lat": 49.429057,
+      "lon": 15.219591,
+      "zdroj": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=26674&id_org=11891#page=10",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Základní kámen položili roku 1966, Závodní klub ROH Máj otevřeli 25. října 1968. Z někdejšího závodního klubu se stal městský kulturní dům; novější dokumentace ukazuje malé a venkovní jeviště po obnově.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Městská kronika · stavba klubu",
+          "datum": "1966–1968",
+          "popis": "Textový doklad začátku stavby a data otevření. Přesně určený snímek ze stavby zatím nezobrazujeme.",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-60-lety-rok-1966/",
+          "odkazText": "Otevřít městskou kroniku"
+        },
+        "dnes": {
+          "druh": "Novější video · malá a venkovní scéna",
+          "datum": "květen 2022",
+          "popis": "Prohlídka po otevření zrekonstruované malé scény a nové venkovní scény. Není záběrem odpovídajícím historickému pohledu.",
+          "url": "https://www.youtube.com/watch?v=E1qJSUyqrDc",
+          "odkazText": "Pustit prohlídku scén"
+        }
+      }
     }
   ]
 }
