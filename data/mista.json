@@ -759,6 +759,73 @@
           "odkazText": "Pustit prohlídku scén"
         }
       }
+    },
+    {
+      "id": "linhartuv-dum",
+      "nazev": "Staré domy u brány → Linhartův dům",
+      "lat": 49.429406,
+      "lon": 15.223466,
+      "zdroj": "https://www.pamatkovykatalog.cz/linhartuv-dum-13831403",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "popis": "Domy u Rynárecké brány zbourali roku 1911. Na nároží Tylovy, Nádražní a Příkopů stojí secesní dům čp. 836, postavený v letech 1911–1912 podle projektu Ladislava Novotného.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · domy před zbořením",
+          "datum": "před rokem 1911",
+          "popis": "Pohled z Nádražní k Rynárecké bráně; měněné domy vlevo. Přesný rok pořízení není ověřený.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/skatule1/diacek0037.html",
+          "odkazText": "Otevřít archivní fotografii"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · sestavené panorama",
+          "datum": "18. 3. 2010",
+          "popis": "Secesní dům z jiného stanoviště; jde o složení více snímků, ne překryv historické fotografie.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov_-_Tylova_-_ICE_Photocompilation_Viewing_from_South_to_WSW_on_Linhart%C5%AFv_d%C5%AFm_1911_by_Ladislav_Novotn%C3%BD.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Pelh%C5%99imov_-_Tylova_-_ICE_Photocompilation_Viewing_from_South_to_WSW_on_Linhart%C5%AFv_d%C5%AFm_1911_by_Ladislav_Novotn%C3%BD.jpg/960px-Pelh%C5%99imov_-_Tylova_-_ICE_Photocompilation_Viewing_from_South_to_WSW_on_Linhart%C5%AFv_d%C5%AFm_1911_by_Ladislav_Novotn%C3%BD.jpg",
+          "autor": "Txllxt TxllxT",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "kalvarie",
+      "nazev": "Kalvárie → obnovená kaple sv. Kříže",
+      "lat": 49.429768,
+      "lon": 15.218959,
+      "zdroj": "https://www.pelhrimovsko.cz/data/noviny_archiv/2015-18pw.pdf#page=1",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "popis": "Na místě barokní kaple Božího hrobu z roku 1671 byla v letech 1883–1886 postavena novogotická Kalvárie. Po chátrání a převodu na město se po obnově roku 2015 otevřela jako společenská síň. Oba snímky ukazují novější novogotickou stavbu, nikoliv barokní předchůdkyni.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Fotografie · před městskou obnovou",
+          "datum": "18. 8. 2009",
+          "popis": "Stav před převzetím městem a revitalizací. Snímek původní barokní kaple zde nemáme.",
+          "url": "https://commons.wikimedia.org/wiki/File:Kaple_Kalv%C3%A1rie_-_kostel_sv._K%C5%99%C3%AD%C5%BEe%2C_Pelh%C5%99imov.JPG",
+          "obrazek": "https://upload.wikimedia.org/wikipedia/commons/4/42/Kaple_Kalv%C3%A1rie_-_kostel_sv._K%C5%99%C3%AD%C5%BEe%2C_Pelh%C5%99imov.JPG",
+          "autor": "Honajz",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "dnes": {
+          "druh": "Fotografie · během roku znovuotevření",
+          "datum": "27. 8. 2015",
+          "popis": "Stejná kaple v roce dokončení obnovy, před říjnovým znovuotevřením; jiný záběr.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov-kaple-svK%C5%99%C3%AD%C5%BEe--kalv%C3%A1rie2015.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Pelh%C5%99imov-kaple-svK%C5%99%C3%AD%C5%BEe--kalv%C3%A1rie2015.jpg/960px-Pelh%C5%99imov-kaple-svK%C5%99%C3%AD%C5%BEe--kalv%C3%A1rie2015.jpg",
+          "autor": "Ben Skála, Benfoto",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
     }
   ]
 }
