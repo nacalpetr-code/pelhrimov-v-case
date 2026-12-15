@@ -1209,6 +1209,34 @@
           "odkazText": "Otevřít fotografie památkového průzkumu"
         }
       }
+    },
+    {
+      "id": "divci-skola-obchodni-akademie",
+      "nazev": "Komenského dívčí školy → obchodní akademie",
+      "lat": 49.4294319,
+      "lon": 15.2212936,
+      "zdroj": "https://www.gyoa.cz/data/cf4/000534_000928.pdf#page=12",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Někdejší obecnou a měšťanskou dívčí školu v Jirsíkově ulici čp. 875 později využila obchodní akademie. Nejde o bývalé gymnázium v Růžové ani o vedlejší bývalou poštu čp. 841, dnes knihovnu.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · dívčí obecná a měšťanská škola",
+          "datum": "kolem roku 1910",
+          "popis": "Dobový záběr z archivní evidence Šechtl a Voseček, bez převzetí náhledu.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0849.html",
+          "odkazText": "Otevřít archivní fotografii"
+        },
+        "dnes": {
+          "druh": "Novější doložení využití · školní budova",
+          "popis": "Kraj označuje čp. 875 jako výukovou budovu obchodní akademie; ověřený novější pozemní záběr zatím nezobrazujeme.",
+          "url": "https://smlouvy.gov.cz/smlouva/soubor/6821340/KUJIP018L1X6.pdf#page=53",
+          "odkazText": "Otevřít identifikaci školní budovy"
+        }
+      }
     }
   ]
 }
