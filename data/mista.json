@@ -1374,6 +1374,60 @@
           "popis": "Současný přechod a okolí lze prohlédnout v pravé mapě. Ověřený pozemní snímek ze shodného místa nemáme."
         }
       }
+    },
+    {
+      "id": "sporitelna-palackeho",
+      "nazev": "Městská spořitelna po přestavbě → Komerční banka",
+      "lat": 49.4312354,
+      "lon": 15.2236868,
+      "zdroj": "https://pamatkovykatalog.cz/mestska-sporitelna-dnes-komercni-banka-a-s-20674273",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Spořitelna v Palackého ulici prošla funkcionalistickou přestavbou roku 1928. Stavbu na adrese Palackého 77 dnes využívá Komerční banka. Bod ukazuje budovu, nikoli stanoviště fotografie u brány.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · Palackého po přestavbě",
+          "datum": "po roce 1928, přesný rok neurčen",
+          "popis": "Průhled z Jihlavské brány, podle archivního popisu je přestavěná spořitelna uprostřed.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm2778.html",
+          "odkazText": "Otevřít dobový pohled"
+        },
+        "dnes": {
+          "druh": "Současný stav · doložená bankovní pobočka",
+          "popis": "Památkový katalog a banka označují stejný objekt; párová uliční fotografie zde není.",
+          "url": "https://www.kb.cz/cs/pobocky-a-bankomaty/pobocky/pelhrimov-palackeho",
+          "odkazText": "Otevřít dnešní adresu pobočky"
+        }
+      }
+    },
+    {
+      "id": "na-vysluni-historicky-pohled",
+      "nazev": "Pelhřimov od dnešní ulice Na Výsluní",
+      "lat": 49.43035,
+      "lon": 15.22857,
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0249.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Archiv lokalizuje staré panorama do prostoru dnešní ulice Na Výsluní. Bod pouze vymezuje oblast v ulici, nikoli přesné stanoviště či pozdější půdorys.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní panorama · město při pohledu zvenčí",
+          "datum": "kolem roku 1910",
+          "popis": "Přibližné datování podle popisu v archivu; přesný rok, výška a místo kamery nejsou doložené.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0249.html",
+          "odkazText": "Otevřít archivní panorama"
+        },
+        "dnes": {
+          "druh": "Současná mapa · struktura zástavby",
+          "popis": "V pravé mapě lze prozkoumat dnešní zástavbu mezi ulicí Na Výsluní a historickým centrem. Ověřený pozemní protějšek nemáme."
+        }
+      }
     }
   ]
 }
