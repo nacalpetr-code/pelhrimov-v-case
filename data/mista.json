@@ -1922,6 +1922,64 @@
           "autor": "Šulc"
         }
       }
+    },
+    {
+      "id": "kremesnik-hostinec",
+      "nazev": "Křemešník · starý hostinec → poutní hotel",
+      "lat": 49.40331,
+      "lon": 15.325,
+      "popis": "Křemešnický hostinec prošel v roce 1940 přestavbou. Dvě fotografie v práci Jihočeské univerzity vedle sebe zachycují původní hostinec ze 30. let a pozdější podobu Hotelu Křemešník. Stejné stanoviště není potvrzené.",
+      "zdroj": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/40067/DP_Chalupova.pdf?sequence=1#page=200",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie hostince",
+          "datum": "30. léta 20. století",
+          "popis": "Obr. 8 v příloze: zimní záběr před přestavbou. Muzeum Vysočiny Pelhřimov, fotoarchiv F1427-x1138.",
+          "url": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/40067/DP_Chalupova.pdf?sequence=1#page=200",
+          "odkazText": "Otevřít oba záběry v práci JU"
+        },
+        "dnes": {
+          "druh": "Novější fotografie hotelu",
+          "datum": "v práci publikované roku 2019",
+          "popis": "Obr. 9 v příloze: pozdější podoba hotelu. Přesné datum záběru není v popisku uvedené.",
+          "url": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/40067/DP_Chalupova.pdf?sequence=1#page=200",
+          "odkazText": "Otevřít novější záběr v práci JU"
+        }
+      }
+    },
+    {
+      "id": "kremesnik-vodni-kaple",
+      "nazev": "Křemešník · Vodní kaple po pádu stromu a obnově",
+      "lat": 49.40669,
+      "lon": 15.32219,
+      "popis": "Kapli sv. Jana Křtitele u pramene vážně poškodil strom v prosinci 2023. Roku 2024 dostala nový krov a modřínový šindel; obnoveny byly také štít a omítky. Na zásah a obnovu odkazují město i Matice Křemešnická.",
+      "zdroj": "https://www.penoviny.cz/opravena-kaplicka-na-kremesniku-se-docka-zehnani/",
+      "vrstvy": {
+        "tehdy": "a2022",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Dokumentace poškození",
+          "datum": "2023–2024",
+          "popis": "Sbírková stránka Matice dokumentuje stav po pádu stromu. Snímek z mapové vrstvy 2022 předchází samotné škodě.",
+          "url": "https://donio.cz/sbirkanakremesnik",
+          "odkazText": "Otevřít dokumentaci Matice Křemešnické"
+        },
+        "dnes": {
+          "druh": "Dokumentace dokončené opravy",
+          "datum": "listopad 2024",
+          "popis": "Městská zpráva popisuje dokončené opravy, aktuality Matice ukazují novou podobu. Shodné stanoviště pozemních fotek není potvrzené.",
+          "url": "https://donio.cz/sbirkanakremesnik",
+          "odkazText": "Otevřít aktualitu o dokončení kaple"
+        }
+      }
     }
   ]
 }
