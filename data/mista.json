@@ -1237,6 +1237,89 @@
           "odkazText": "Otevřít identifikaci školní budovy"
         }
       }
+    },
+    {
+      "id": "chvojnov-kostel",
+      "nazev": "Chvojnov · kostel Nanebevzetí Panny Marie",
+      "lat": 49.460681,
+      "lon": 15.27747,
+      "zdroj": "https://farnost-chvojnov.cz/",
+      "popis": "Starý soupis zachycuje chvojnovský kostel ještě s jehlancovou střechou věže; novější snímek dovoluje porovnat její pozdější sedlové zakončení. Přesné datum této změny zatím neuvádíme.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · kostel a věž",
+          "datum": "publikováno v roce 1903",
+          "popis": "Obr. 78 Soukupova soupisu (tištěná strana 62). Přesný okamžik snímku ani autor neurčeny.",
+          "url": "https://repozytorium.biblos.pk.edu.pl/redo/resources/37626/file/scans/DEFAULT/OCR_rezultaty/100000301131_A_v1_200dpi_q60.pdf#page=75",
+          "odkazText": "Otevřít obr. 78 v soupisu z roku 1903"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · týž kostel",
+          "datum": "publikováno v roce 2025",
+          "popis": "V průvodci KČT je přímo označený snímek téhož farního kostela; stanoviště snímků není ověřeno.",
+          "url": "https://vyvoj.kct-cerinek.cz/wp-content/uploads/2025/04/35_Pochod_ke_Dni_Zeme.pdf#page=7",
+          "odkazText": "Otevřít fotografii v průvodci KČT"
+        }
+      }
+    },
+    {
+      "id": "atelier-solni",
+      "nazev": "Fotoateliér Šechtl–Voseček → kavárna",
+      "lat": 49.431634,
+      "lon": 15.221895,
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm2784.html",
+      "popis": "V prostoru u hradební zdi vznikl roku 1925 fotografický ateliér. Archiv jej výslovně ztotožňuje s dnešní kavárnou v Solní ulici čp. 419.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · původní fotoateliér",
+          "datum": "rok pořízení neurčen",
+          "popis": "Snímek z archivního cyklu Procházka Pelhřimovem k atelieru. Rok 1925 označuje stavbu, nikoliv pořízení filmu.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm2784.html",
+          "odkazText": "Otevřít dobový snímek ateliéru"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · kavárna v ateliéru",
+          "popis": "Fotografie zveřejnil současný provozovatel. Nejde o přesné opakování archivního záběru; datum pořízení není uvedené.",
+          "url": "https://www.kavarna-atelier.cz/",
+          "odkazText": "Otevřít fotografie kavárny"
+        }
+      }
+    },
+    {
+      "id": "lesni-pole",
+      "nazev": "Žně na kraji města → zástavba v Lesní",
+      "lat": 49.43721,
+      "lon": 15.22206,
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/desky/deska5463.html",
+      "popis": "Archivní fotografie zachytila žně v prostoru pozdějšího státního statku a současné Lesní ulice. Bod je orientační v dnešní ulici, nikoli odhad pozice fotoaparátu nebo hranice pole.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · zemědělské práce",
+          "datum": "1926",
+          "popis": "Dnešní Pražskou silnici archiv v záběru identifikuje vpravo mezi stromy.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/desky/deska5463.html",
+          "odkazText": "Otevřít snímek žní"
+        },
+        "dnes": {
+          "druh": "Dnešní ortofoto · zástavba v Lesní",
+          "popis": "V pravé mapě je současná zástavba. Pozemní snímek ze shodného stanoviště nemáme."
+        }
+      }
     }
   ]
 }
