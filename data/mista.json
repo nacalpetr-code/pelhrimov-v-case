@@ -1682,6 +1682,64 @@
           "odkazText": "Otevřít reportáž z novějšího provozu"
         }
       }
+    },
+    {
+      "id": "pohled-z-kremesnicke-1941",
+      "nazev": "Pohled do města z Křemešnické silnice",
+      "lat": 49.42682,
+      "lon": 15.2292,
+      "zdroj": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+      "popis": "Portfolio ČVUT srovnává pohled od silnice na Křemešník roku 1941 s pohledem od stejné silnice v době studie. Tato zastávka se týká pohledu na město, ne jednotlivého průmyslového závodu. Mapový bod je orientační v koridoru Křemešnické ulice, nikoli odhad polohy fotoaparátu.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · pohled k městu",
+          "datum": "1941",
+          "popis": "Snímek v portfoliu popsaný jako pohled na město z Křemešnické silnice.",
+          "url": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+          "odkazText": "Otevřít dobový pohled na dvojstraně 34–35"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · pohled od stejné silnice",
+          "datum": "publikováno v roce 2018",
+          "popis": "Portfolio uvádí druhý záběr z téže silnice. Přesná poloha ani rok pořízení nového snímku nejsou potvrzené.",
+          "url": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+          "odkazText": "Otevřít srovnávací záběr v portfoliu"
+        }
+      }
+    },
+    {
+      "id": "kino-vesmir",
+      "nazev": "Kino Vesmír · od otevření k modernizaci",
+      "lat": 49.4297003,
+      "lon": 15.2204242,
+      "zdroj": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=39463&id_org=11891#page=10",
+      "popis": "Nové kino Vesmír otevřelo 4. listopadu 1962. Snímky před kinem a z pozdější proměny uvnitř dokládají dvě různé fáze téhož kina na třídě Legií čp. 988.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · prostranství před kinem",
+          "datum": "období otevření v roce 1962, datum snímku neurčeno",
+          "popis": "Muzejní archiv ukazuje sochu před nově vybudovaným kinem. Fotografie není záběrem ze sálu.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=39463&id_org=11891#page=10",
+          "odkazText": "Otevřít muzejní snímek v kronice"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · modernizovaný interiér",
+          "datum": "2023",
+          "popis": "Městská reportáž ukazuje modernizaci projekce a sedadel. Jde o interiér, nikoliv shodný novější pohled před budovou.",
+          "url": "https://www.penoviny.cz/lepsi-obraz-i-zvuk-misto-casti-sedadel-jsou-lehatka-kino-vesmir-proslo-promenou/",
+          "odkazText": "Otevřít snímky po modernizaci"
+        }
+      }
     }
   ]
 }
