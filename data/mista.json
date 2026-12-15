@@ -1980,6 +1980,63 @@
           "odkazText": "Otevřít aktualitu o dokončení kaple"
         }
       }
+    },
+    {
+      "id": "rybnik-straz",
+      "nazev": "Rybník Stráž · od půjčovny loděk k obnovenému koupališti",
+      "lat": 49.42596,
+      "lon": 15.20663,
+      "popis": "Archivní záběr u rybníka připomíná půjčování loděk v 60. letech. Revitalizace přírodního koupaliště byla dokončena v červenci 2023; nový stav dokumentuje galerie projektu. Bod označuje břeh rybníka, ne místo pořízení starého záběru.",
+      "zdroj": "https://www.penoviny.cz/data/2024-cervenec/noviny-06-male.pdf#page=6",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie od rybníka",
+          "datum": "60. léta 20. století, přesný rok snímku neurčen",
+          "popis": "Snímek u kronikářského článku je z archivu Muzea Vysočiny Pelhřimov. Letecký podklad z 50. let je starší než popsaný snímek.",
+          "url": "https://www.penoviny.cz/data/2024-cervenec/noviny-06-male.pdf#page=6",
+          "odkazText": "Otevřít městskou kroniku a archivní fotografii"
+        },
+        "dnes": {
+          "druh": "Fotodokumentace revitalizace",
+          "datum": "projekt dokončen v červenci 2023",
+          "popis": "Galerie projektu ukazuje upravený rybník a jeho břeh. Úhel není totožný s archivním záběrem.",
+          "url": "https://cik.ckait.cz/2025/revitalizace-rybnika-straz-v-pelhrimove/",
+          "odkazText": "Otevřít projekt a fotografie"
+        }
+      }
+    },
+    {
+      "id": "sluzatky-tvrz",
+      "nazev": "Služátky · renesanční tvrz v dnešní usedlosti",
+      "lat": 49.45663,
+      "lon": 15.25335,
+      "popis": "Někdejší renesanční tvrz tvoří jihovýchodní část později přestavěné usedlosti čp. 4. Zachovaly se druhotně osazené kamenické články a zbytek východního příkopu. Jde o soukromý objekt, fotografie ukazují jen dostupné vnější pohledy.",
+      "zdroj": "https://www.hrady-zriceniny.cz/tisk_sluzatky.htm",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická mapa a stavební historie",
+          "popis": "Starší mapový podklad ukazuje historický kontext vsi, nikoli samostatnou renesanční tvrz. Přestavby popisuje přehled se zdroji.",
+          "url": "https://www.hrady-zriceniny.cz/tisk_sluzatky.htm",
+          "odkazText": "Otevřít stavební historii tvrze"
+        },
+        "dnes": {
+          "druh": "Novější fotografie dochované usedlosti",
+          "datum": "2026",
+          "popis": "Realizované vnější záběry ukazují dnešní usedlost, nikoli zachovanou tvrz v původní podobě.",
+          "url": "https://www.hrady-zriceniny.cz/f_sluzatky.htm",
+          "odkazText": "Otevřít fotografickou galerii tvrze"
+        }
+      }
     }
   ]
 }
