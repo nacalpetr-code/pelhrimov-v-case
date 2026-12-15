@@ -195,6 +195,97 @@
         "tehdy": "o50",
         "dnes": "now"
       }
+    },
+    {
+      "id": "stary-pivovar-za-radnici",
+      "nazev": "Starý pivovar → parkoviště za radnicí",
+      "lat": 49.43143,
+      "lon": 15.22322,
+      "zdroj": "https://www.pelhrimovsko.cz/cz/o-meste/50-let-mestske-pamatkove-rezervace.htm",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Městská série popisuje starý pivovar za radnicí: na pohlednici je ještě zachycený, později byl zbourán a nahradilo jej parkoviště. Střed mapy ukazuje orientační bod u radnice, ne zaměřený půdorys pivovaru.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní letecká pohlednice · ne pohled z ulice",
+          "datum": "polovina 60. let · série města",
+          "popis": "Starý pivovar je v levé dolní části pohlednice s okolím náměstí sv. Víta.",
+          "url": "https://www.pelhrimovsko.cz/cz/o-meste/50-let-mestske-pamatkove-rezervace/mestska-pamatkova-rezervace-2-dil.htm",
+          "odkazText": "Otevřít pohlednici v městské sérii"
+        },
+        "dnes": {
+          "druh": "Doložené parkoviště · bez uliční fotografie",
+          "datum": "potvrzeno nejpozději 2016",
+          "popis": "Pelhřimovské noviny uvádějí příjezd na parkoviště za radnicí; pravá mapa nabízí ortofoto. Snímek ze země zatím nemáme.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=19016&id_org=11891#page=1",
+          "odkazText": "Otevřít městský zdroj"
+        }
+      }
+    },
+    {
+      "id": "ke-spravedlnosti-panorama",
+      "nazev": "Ke Spravedlnosti · panorama Pelhřimova",
+      "lat": 49.4306,
+      "lon": 15.2236,
+      "zdroj": "https://www.fa.cvut.cz/fakulta/ustavy/15119-ustav-urbanismu/puvod-a-atributy/naki_ii_dg16p02r025_metodika.pdf#page=134",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "ČVUT srovnává panorama ze šibeničního vrchu s pohlednicí pořízenou o něco níž po svahu. Mapa je záměrně vystředěná na pozorované město, nikoli na přesné stanoviště fotografů. Oba snímky jsou dostupné v publikaci.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Historická pohlednice a archivní výřez",
+          "datum": "datum snímků neověřeno",
+          "popis": "Obr. D-44 a D-45. Metodika upozorňuje, že část pohlednice byla patrně retušovaná; jiné archivní foto ukazuje skutečnou podobu tohoto detailu.",
+          "url": "https://www.fa.cvut.cz/fakulta/ustavy/15119-ustav-urbanismu/puvod-a-atributy/naki_ii_dg16p02r025_metodika.pdf#page=134",
+          "odkazText": "Otevřít obr. D-44 a D-45"
+        },
+        "dnes": {
+          "druh": "Novější panoramatický záběr z vyhlídky",
+          "datum": "publikováno 2019 · datum pořízení neověřeno",
+          "popis": "Obr. D-43. V publikaci je vedle pohlednice z podobného směru. Odkazujeme, protože volná licence obrázků není doložená.",
+          "url": "https://www.fa.cvut.cz/fakulta/ustavy/15119-ustav-urbanismu/puvod-a-atributy/naki_ii_dg16p02r025_metodika.pdf#page=134",
+          "odkazText": "Otevřít obr. D-43"
+        }
+      }
+    },
+    {
+      "id": "vlakove-nadrazi",
+      "nazev": "Vlakové nádraží · původní a nová budova",
+      "lat": 49.4192,
+      "lon": 15.2225,
+      "zdroj": "https://www.idnes.cz/cestovani/po-cesku/na-co-zira-masinfira-224-tabor-pelhrimov-ceske-drahy.A240205_162645_po-cesku_vrja",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Původní výpravní budovu v roce 1985 nahradila nová. Dobová pohlednice a novější snímek zachycují stejnou železniční stanici, nikoli jednu dochovanou budovu.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Kolorovaná pohlednice · původní budova",
+          "datum": "datum pohlednice neověřeno",
+          "popis": "Snímek vpravo nahoře na straně 6 Pelhřimovských novin. Rok 1935 patří článku, neprokazuje vznik pohlednice.",
+          "url": "https://www.penoviny.cz/data/2025/02-unor/pe-noviny-02k.pdf#page=6",
+          "odkazText": "Otevřít dobovou pohlednici"
+        },
+        "dnes": {
+          "druh": "Fotografie novější výpravní budovy",
+          "datum": "27. 6. 2020",
+          "popis": "Novější snímek areálu; přesné stanoviště pohlednice není doložené.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelhrimovnadrazi.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Pelhrimovnadrazi.jpg/960px-Pelhrimovnadrazi.jpg",
+          "autor": "Anatol Svahilec",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
     }
   ]
 }
