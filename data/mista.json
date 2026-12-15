@@ -1717,14 +1717,14 @@
       "nazev": "Kino Vesmír · od otevření k modernizaci",
       "lat": 49.4297003,
       "lon": 15.2204242,
-      "zdroj": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=39463&id_org=11891#page=10",
-      "popis": "Nové kino Vesmír otevřelo 4. listopadu 1962. Snímky před kinem a z pozdější proměny uvnitř dokládají dvě různé fáze téhož kina na třídě Legií čp. 988.",
+      "zdroj": "https://www.penoviny.cz/lepsi-obraz-i-zvuk-misto-casti-sedadel-jsou-lehatka-kino-vesmir-proslo-promenou/",
+      "popis": "Nové kino Vesmír otevřelo 4. listopadu 1962. Snímky před kinem dokládají ranou a novější podobu budovy na třídě Legií čp. 988; filmový sál dále prošel modernizací roku 2023.",
       "vrstvy": {
         "tehdy": "o50",
         "dnes": "now"
       },
       "pohled": {
-        "shoda": "bez-paru",
+        "shoda": "priblizne",
         "tehdy": {
           "druh": "Archivní fotografie · prostranství před kinem",
           "datum": "období otevření v roce 1962, datum snímku neurčeno",
@@ -1733,11 +1733,14 @@
           "odkazText": "Otevřít muzejní snímek v kronice"
         },
         "dnes": {
-          "druh": "Novější fotografie · modernizovaný interiér",
-          "datum": "2023",
-          "popis": "Městská reportáž ukazuje modernizaci projekce a sedadel. Jde o interiér, nikoliv shodný novější pohled před budovou.",
-          "url": "https://www.penoviny.cz/lepsi-obraz-i-zvuk-misto-casti-sedadel-jsou-lehatka-kino-vesmir-proslo-promenou/",
-          "odkazText": "Otevřít snímky po modernizaci"
+          "druh": "Novější fotografie · venkovní pohled na kino",
+          "datum": "27. 8. 2015",
+          "popis": "Stejná budova před modernizací z roku 2023; poloha fotoaparátu není doložena jako shodná s dobovým snímkem.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov-kino-Vesm%C3%ADr2015.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Pelh%C5%99imov-kino-Vesm%C3%ADr2015.jpg/960px-Pelh%C5%99imov-kino-Vesm%C3%ADr2015.jpg",
+          "autor": "Ben Skála, Benfoto",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       }
     }
