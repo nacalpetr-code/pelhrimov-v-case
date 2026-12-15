@@ -826,6 +826,35 @@
           "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       }
+    },
+    {
+      "id": "juhnova-veduta",
+      "nazev": "Pelhřimov kolem roku 1812 · Juhnova veduta",
+      "lat": 49.431397,
+      "lon": 15.223389,
+      "zdroj": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/28146/Pelhrimov.pdf?sequence=1#page=12",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "popis": "Vojtěch Benedikt Juhn zachytil Pelhřimov od východu. Bod na mapě označuje zobrazené centrum, nikoliv stanoviště autora. Výchozí historická mapa je z let 1842–1852, ne z roku 1812.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Veduta · výtvarné dílo, nikoliv fotografie",
+          "datum": "kolem roku 1812",
+          "popis": "Pohled na městské věže a zástavbu. Vyobrazení není dokladem přesných proporcí ani místa, odkud se autor díval.",
+          "url": "https://commons.wikimedia.org/wiki/File:Juhnova_veduta_Pelh%C5%99imova.jpg",
+          "obrazek": "https://upload.wikimedia.org/wikipedia/commons/4/46/Juhnova_veduta_Pelh%C5%99imova.jpg",
+          "autor": "Vojtěch Benedikt Juhn",
+          "licence": "Public Domain",
+          "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        "dnes": {
+          "druh": "Současná mapa · historické centrum",
+          "popis": "Dnešní půdorys centra najdete vpravo. Ověřený snímek ze shodného stanoviště nemáme."
+        }
+      }
     }
   ]
 }
