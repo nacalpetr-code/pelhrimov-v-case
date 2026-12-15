@@ -638,6 +638,65 @@
           "odkazText": "Otevřít dopravní fotodokumentaci"
         }
       }
+    },
+    {
+      "id": "stary-pelhrimov-kostel-sv-jana",
+      "nazev": "Starý Pelhřimov · kostel po požáru",
+      "lat": 49.4352,
+      "lon": 15.19655,
+      "zdroj": "https://pamatkovykatalog.cz/kostel-sv-jana-krtitele-692594",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Kostel sv. Jana Křtitele po požáru v roce 1930 obnovili. Dobový doklad ukazuje poškozený interiér; novější fotografie dokládá dochovanou stavbu zvenčí, nikoli stav interiéru.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie interiéru po požáru",
+          "datum": "1930",
+          "popis": "První snímek na straně 10 městských novin reprodukuje interiér po požáru. Nejasná práva: jen odkaz.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=31176&id_org=11891#page=10",
+          "odkazText": "Otevřít snímek interiéru"
+        },
+        "dnes": {
+          "druh": "Novější fotografie exteriéru",
+          "datum": "25. 4. 2015",
+          "popis": "Obnovený kostel zvenčí. Novější fotografie interiéru ze stejného pohledu nebyla ověřena.",
+          "url": "https://commons.wikimedia.org/wiki/File:Star%C3%BD_Pelh%C5%99imov%2C_kostel_01.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Star%C3%BD_Pelh%C5%99imov%2C_kostel_01.jpg/960px-Star%C3%BD_Pelh%C5%99imov%2C_kostel_01.jpg",
+          "autor": "Czeva",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "prostredni-mlyn-na-bele",
+      "nazev": "Prostřední mlýn · bývalé čp. 130 na Bělé",
+      "lat": 49.433222,
+      "lon": 15.224167,
+      "zdroj": "https://www.vodnimlyny.cz/mlyny/objekty/detail/7563-prostredni-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Prostřední mlýn je v Pelhřimově doložen roku 1453. Databáze vodních mlýnů jej eviduje jako zaniklý, přesto ještě nabízí východní uliční pohled z roku 2012. Přesný rok demolice neuvádíme.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Datované uliční zobrazení · jen odkaz",
+          "datum": "2012",
+          "popis": "Pohled od východu před zánikem, v galerii databáze; ortofoto a katastrální mapa dokládají polohu čp. 130.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/7563-prostredni-mlyn",
+          "odkazText": "Otevřít galerii a archivní mapy"
+        },
+        "dnes": {
+          "druh": "Místo zaniklého mlýna · bez ověřené fotografie z ulice",
+          "popis": "Pravá mapa ukazuje současné ortofoto na místě mlýna. Nedokládáme, že jakýkoli nový dům odpovídá původnímu půdorysu."
+        }
+      }
     }
   ]
 }
