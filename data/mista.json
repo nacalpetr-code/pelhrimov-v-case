@@ -7,7 +7,32 @@
       "lat": 49.432389,
       "lon": 15.222606,
       "popis": "Archivní průhled Solní ulicí z roku 1936 zachycuje domy, které podle popisu archivu ustoupily obchodnímu domu.",
-      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm1957.html"
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm1957.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie z ulice",
+          "datum": "1936",
+          "popis": "Průhled Solní ulicí. Snímek je dostupný v archivu; zde jej bez doložené licence nezobrazujeme.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm1957.html",
+          "odkazText": "Otevřít archivní fotografii"
+        },
+        "dnes": {
+          "druh": "Fotografie z ulice · jiný úhel",
+          "datum": "20. 10. 2018",
+          "popis": "Boční vjezd z Hrnčířské ulice. Dobový snímek je pořízený ze Solní, nejde o stejný pohled.",
+          "url": "https://commons.wikimedia.org/wiki/File:Obchodni_dum_Vysocina_Pelhrimov.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Obchodni_dum_Vysocina_Pelhrimov.jpg/960px-Obchodni_dum_Vysocina_Pelhrimov.jpg",
+          "autor": "PeregrinuxXX",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
     },
     {
       "id": "kaufland",
@@ -15,7 +40,62 @@
       "lat": 49.4392911,
       "lon": 15.2114831,
       "popis": "Na ortofotu z roku 2004 je u Pražské nezastavěná plocha. V roce 2007 už vidíme střechu prodejny a řady aut na parkovišti. Městská kronika datuje stavbu od června do listopadu 2006 a otevření do prosince.",
-      "zdroj": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-20-lety-rok-2006/"
+      "zdroj": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-20-lety-rok-2006/",
+      "vrstvy": {
+        "tehdy": "a2004",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Letecký snímek, nikoli fotografie z ulice",
+          "datum": "2004",
+          "popis": "Nezastavěnou plochu lze ověřit v levé mapě. Dobovou fotografii pořízenou ze země zatím nemáme."
+        },
+        "dnes": {
+          "druh": "Současná prodejna",
+          "popis": "Dnešní půdorys a parkoviště ukazuje pravá mapa. Odkaz vede na údaje o prodejně, ne na ověřený pohled ze stejného místa.",
+          "url": "https://prodejny.kaufland.cz/aktualne/servis/prodejna/pelhrimov-3010.html",
+          "odkazText": "Otevřít stránku prodejny"
+        }
+      }
+    },
+    {
+      "id": "masarykovo-namesti",
+      "nazev": "Masarykovo náměstí",
+      "lat": 49.430975,
+      "lon": 15.22285,
+      "popis": "Stejné náměstí ve dvou obdobích, ale z jiné pozice a v jiném záběru. Bod na mapě odpovídá stanovišti novějšího panoramatu.",
+      "zdroj": "https://commons.wikimedia.org/wiki/File:Vojt%C4%9Bch_Razima%2C_Sametov%C3%A1_revoluce_1989.jpg",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Dobová fotografie z náměstí",
+          "datum": "22. 11. 1989",
+          "popis": "Listopadové události na pelhřimovském náměstí.",
+          "url": "https://commons.wikimedia.org/wiki/File:Vojt%C4%9Bch_Razima%2C_Sametov%C3%A1_revoluce_1989.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Vojt%C4%9Bch_Razima%2C_Sametov%C3%A1_revoluce_1989.jpg/960px-Vojt%C4%9Bch_Razima%2C_Sametov%C3%A1_revoluce_1989.jpg",
+          "autor": "Vrrr",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "dnes": {
+          "druh": "Panorama náměstí · jiný úhel",
+          "datum": "25. 5. 2013",
+          "popis": "Celkový pohled na náměstí.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov%2C_panorama_n%C3%A1m%C4%9Bst%C3%AD.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Pelh%C5%99imov%2C_panorama_n%C3%A1m%C4%9Bst%C3%AD.jpg/960px-Pelh%C5%99imov%2C_panorama_n%C3%A1m%C4%9Bst%C3%AD.jpg",
+          "autor": "Aktron / Wikimedia Commons",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      }
     }
   ]
 }
