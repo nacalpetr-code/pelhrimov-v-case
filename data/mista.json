@@ -165,19 +165,19 @@
     },
     {
       "id": "rynarecka-brana",
-      "nazev": "Rynárecká brána · Nádražní",
+      "nazev": "Rynárecká brána · pohled od centra",
       "lat": 49.429798,
       "lon": 15.223615,
-      "popis": "Archivní záběr z Nádražní zachycuje domy, které podle archivního popisu ustoupily roku 1911 nárožní secesní stavbě. Druhý snímek ukazuje bránu z opačné strany.",
-      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/skatule1/diacek0037.html",
+      "popis": "Obě fotografie zachycují severní stranu brány od města. Přesná poloha obou fotoaparátů a shodný výřez nejsou doložené. Pohled z opačné strany před demolicemi z roku 1911 zůstává u Linhartova domu.",
+      "zdroj": "https://repozytorium.biblos.pk.edu.pl/redo/resources/37626/file/scans/DEFAULT/OCR_rezultaty/100000301131_A_v1_200dpi_q60.pdf#page=167",
       "pohled": {
         "shoda": "priblizne",
         "tehdy": {
-          "druh": "Archivní snímek · jen odkaz",
-          "datum": "před 1911 · podle zástavby",
-          "popis": "Šechtl a Voseček označuje reprodukci za stranově převrácenou. Není vhodná pro přesné překrytí.",
-          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/skatule1/diacek0037.html",
-          "odkazText": "Otevřít dobový snímek"
+          "druh": "Archivní fotografie · pohled od severu",
+          "datum": "publikováno v roce 1903",
+          "popis": "Obr. 187 v Soupisu Josefa Soukupa je výslovně označen jako pohled na Rynáreckou bránu od severu. Přesný rok pořízení a autor fotografie nejsou potvrzené.",
+          "url": "https://repozytorium.biblos.pk.edu.pl/redo/resources/37626/file/scans/DEFAULT/OCR_rezultaty/100000301131_A_v1_200dpi_q60.pdf#page=167",
+          "odkazText": "Otevřít obr. 187 v historickém soupisu"
         },
         "dnes": {
           "druh": "Fotografie z ulice",
@@ -185,7 +185,7 @@
           "autor": "donald judge",
           "licence": "CC BY 2.0",
           "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "popis": "Pohled z centra s kavárnou Na Kolíbce, nikoliv z Nádražní.",
+          "popis": "Týž pohled od centra na severní stranu brány s kavárnou Na Kolíbce, s novějším výřezem. Máme stejnou stranu, ne ověřené totožné stanoviště.",
           "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov%2C_Ryn%C3%A1reck%C3%A1_br%C3%A1na_a_kav%C3%A1rna_Na_Kol%C3%ADbce.jpg",
           "odkazText": "Otevřít originál na Commons",
           "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Pelh%C5%99imov%2C_Ryn%C3%A1reck%C3%A1_br%C3%A1na_a_kav%C3%A1rna_Na_Kol%C3%ADbce.jpg/960px-Pelh%C5%99imov%2C_Ryn%C3%A1reck%C3%A1_br%C3%A1na_a_kav%C3%A1rna_Na_Kol%C3%ADbce.jpg"
