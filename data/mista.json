@@ -286,6 +286,72 @@
           "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
+    },
+    {
+      "id": "ruzova-ulice-od-namesti",
+      "nazev": "Růžová ulice · průhled od náměstí",
+      "lat": 49.43096,
+      "lon": 15.22402,
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0837.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Dobový průhled z náměstí zachycuje dlážděnou ulici a obchody. Novější fotografie je detail jednoho domu v téže ulici, ne náhrada celého průhledu. Bod je u nároží náměstí.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Dobová fotografie · jen odkaz",
+          "datum": "datum neověřeno",
+          "popis": "Archivní celek ulice; lze číst některé firemní nápisy a vidět tehdejší výlohy.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0837.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · jiný výřez",
+          "datum": "21. 8. 2014",
+          "autor": "Ben Skála, Benfoto",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "popis": "Dům čp. 36 z téže ulice, bez ověřené shody s konkrétním domem či výřezem dobové fotografie.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov-d%C5%AFm-R%C5%AF%C5%BEov%C3%A1-%C4%8D36-2014.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Pelh%C5%99imov-d%C5%AFm-R%C5%AF%C5%BEov%C3%A1-%C4%8D36-2014.jpg/960px-Pelh%C5%99imov-d%C5%AFm-R%C5%AF%C5%BEov%C3%A1-%C4%8D36-2014.jpg",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "byvale-realne-gymnazium",
+      "nazev": "Bývalé gymnázium · Růžová 34",
+      "lat": 49.430818,
+      "lon": 15.224694,
+      "zdroj": "https://storymaps.arcgis.com/stories/fb7d0f5e818e436690e82c65e4198d71",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Základní kámen budovy položili 23. června 1872. Novorenesanční budova v Růžové ulici sloužila gymnáziu a dnes ji využívá průmyslová škola. Nejde o současné gymnázium v Jirsíkově ulici.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Dobová fotografie · jen odkaz",
+          "datum": "datum neověřeno",
+          "popis": "Průčelí téhož školního objektu do ulice Na Příkopech.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0834.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · jiný výřez",
+          "datum": "17. 9. 2014",
+          "autor": "Petr1888",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "popis": "Fotografie budovy Růžová 34, ale druhé průčelí. Doložený pohled ze strany Na Příkopech z 3. 4. 2013 je v univerzitní práci (odkaz v přehledu zdrojů).",
+          "url": "https://commons.wikimedia.org/wiki/File:Z%C3%A1kladn%C3%AD_%C5%A1kola%2C_R%C5%AF%C5%BEov%C3%A1_34_Pelh%C5%99imov.JPG",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Z%C3%A1kladn%C3%AD_%C5%A1kola%2C_R%C5%AF%C5%BEov%C3%A1_34_Pelh%C5%99imov.JPG/960px-Z%C3%A1kladn%C3%AD_%C5%A1kola%2C_R%C5%AF%C5%BEov%C3%A1_34_Pelh%C5%99imov.JPG",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
     }
   ]
 }
