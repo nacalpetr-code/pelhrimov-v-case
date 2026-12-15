@@ -2037,6 +2037,94 @@
           "odkazText": "Otevřít fotografickou galerii tvrze"
         }
       }
+    },
+    {
+      "id": "kremesnik-poutni-kostel",
+      "nazev": "Křemešník · poutní kostel Nejsvětější Trojice",
+      "lat": 49.40379,
+      "lon": 15.32458,
+      "popis": "Archivní vyobrazení poutního kostela z roku 1900 lze porovnat s pozemní fotografií z roku 2020. Jde o kostel na vrcholu, nikoli o kapli u studánky nebo sousední hostinec.",
+      "zdroj": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/35861/Dvorakova.pdf?sequence=1#page=66",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie exteriéru",
+          "datum": "1900 podle popisku",
+          "popis": "Historický exteriér ve vysokoškolské práci; přesná poloha fotoaparátu není doložena.",
+          "url": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/35861/Dvorakova.pdf?sequence=1#page=66",
+          "odkazText": "Otevřít archivní záběr v práci JU"
+        },
+        "dnes": {
+          "druh": "Fotografie exteriéru",
+          "datum": "9. 5. 2020",
+          "popis": "Geotagovaný pozdější snímek téhož kostela, nikoli z ověřeného shodného stanoviště.",
+          "url": "https://commons.wikimedia.org/wiki/File:K%C5%99eme%C5%A1n%C3%ADk_kostel_nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice_2.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/K%C5%99eme%C5%A1n%C3%ADk_kostel_nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice_2.jpg/960px-K%C5%99eme%C5%A1n%C3%ADk_kostel_nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice_2.jpg",
+          "autor": "Hakjosef",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      }
+    },
+    {
+      "id": "sidiliste-pod-naspem",
+      "nazev": "Pod Náspem · první léta panelového sídliště",
+      "lat": 49.4274064,
+      "lon": 15.2211719,
+      "popis": "Archivní pohled od jihu zachycuje nové domy v prostoru mezi Friedovou, třídou Legií, 5. května a Pod Náspem. Dataci archiv odhaduje do 60. let. Souřadnice jsou poloha fotografovaných domů, ne stanoviště fotografky.",
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/nikon/nfilm4221.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie nového sídliště",
+          "datum": "60. léta 20. století, odhad",
+          "popis": "Pohled od jihu od Marie Šechtlové. Mapový podklad z 50. let je starší než fotografie.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/nikon/nfilm4221.html",
+          "odkazText": "Otevřít archivní snímek",
+          "autor": "Marie Šechtlová"
+        },
+        "dnes": {
+          "druh": "Dnešní ortofoto",
+          "popis": "Porovnání půdorysů domů a jejich okolí. Pozdější odpovídající pozemní snímek není ověřen."
+        }
+      }
+    },
+    {
+      "id": "sv-mikulas-u-vlasenicke-cesty",
+      "nazev": "Cesta do Vlásenice · opravená kaplička sv. Mikuláše",
+      "lat": 49.42329,
+      "lon": 15.18998,
+      "popis": "Drobná kaplička při cestě z Pelhřimova do Vlásenice prošla obnovou v roce 2025. Není to kaple na návsi ve Vlásenici. Krajská dokumentace umožňuje porovnat stav před obnovou a výsledek.",
+      "zdroj": "https://www.penoviny.cz/data/2026/02-unor/pe-noviny-02.pdf#page=5",
+      "vrstvy": {
+        "tehdy": "a2024",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Fotodokumentace před obnovou",
+          "datum": "před obnovou 2025, datum záběru neurčeno",
+          "popis": "Fotografie stavu před obnovou v krajských podkladech. Samotné ortofoto 2024 nenahrazuje detail fasády.",
+          "url": "https://www.kr-vysocina.cz/assets/File.ashx?id_dokumenty=4136524&id_org=450008#page=1",
+          "odkazText": "Otevřít krajskou dokumentaci před a po"
+        },
+        "dnes": {
+          "druh": "Fotodokumentace po obnově",
+          "datum": "obnova 2025",
+          "popis": "Novější stav v regionální dokumentaci. Čas a přesné postavení fotografa nejsou potvrzené.",
+          "url": "https://www.kr-vysocina.cz/assets/File.ashx?id_dokumenty=4136524&id_org=450008#page=1",
+          "odkazText": "Otevřít krajskou dokumentaci po obnově"
+        }
+      }
     }
   ]
 }
