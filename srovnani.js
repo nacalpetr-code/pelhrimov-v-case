@@ -14,6 +14,7 @@ function comparison({crs, layers, makeLayer, swipe, center, zoom, onClose, onYea
   function evidence(p) {
     $('placeEvidence').hidden=!p?.pohled;
     $('viewCards').replaceChildren();
+    requestAnimationFrame(resizeMaps);
     if(!p?.pohled)return;
     $('pairMatch').textContent=({'stejne-stanoviste':'· stejné stanoviště','priblizne':'· stejné místo, jiný úhel','bez-paru':'· bez ověřené dvojice'})[p.pohled.shoda] || '· shoda neověřena';
     for(const [key,title] of [['tehdy','Tehdy'],['dnes','Dnes']]){
@@ -28,7 +29,7 @@ function comparison({crs, layers, makeLayer, swipe, center, zoom, onClose, onYea
       const a=link(v.odkazText || 'Otevřít zdroj',v.url);if(a)card.append(a);
       $('viewCards').append(card);
     }
-    requestAnimationFrame(()=>maps.forEach(m=>m.invalidateSize({pan:false})));
+
   }
   function choose(p, applyDefaults=true) {
     current=p;list.value=p?.id || '';
@@ -42,6 +43,12 @@ function comparison({crs, layers, makeLayer, swipe, center, zoom, onClose, onYea
       if([...sel.options].some(o=>o.value===id)){sel.value=id;setLayer(i);}
     }}
     maps[0].setView([p.lat,p.lon],13,{animate:false});
+  }
+  function resizeMaps() {
+    if(!dialog.open || !maps.length)return;
+    const c=maps[0].getCenter(),z=maps[0].getZoom();
+    busy=true;
+    try {maps.forEach(m=>{m.invalidateSize({pan:false});m.setView(c,z,{animate:false});});}finally{busy=false;}
   }
   function sync(i) {
     if(busy || !dialog.open)return;
@@ -100,7 +107,7 @@ function comparison({crs, layers, makeLayer, swipe, center, zoom, onClose, onYea
   function step(n){const i=places.indexOf(current);if(places.length)choose(places[i<0?(n<0?places.length-1:0):(i+n+places.length)%places.length]);}
   $('previousPlace').onclick=()=>step(-1);$('nextPlace').onclick=()=>step(1);
   list.onchange=()=>choose(places.find(p=>p.id===list.value));
-  $('placeEvidence').addEventListener('toggle',()=>maps.forEach(m=>m.invalidateSize({pan:false})));
+  $('placeEvidence').addEventListener('toggle',resizeMaps);
   $('compareOpen').onclick=()=>open();$('compareClose').onclick=()=>dialog.close();
   dialog.addEventListener('close',()=>{if(maps.length)onClose?.(maps[0].getCenter(),maps[0].getZoom());});
   $('compareSwipe').onclick=()=>{const c=maps[0].getCenter(),z=maps[0].getZoom(),[a,b]=getYears();dialog.close();swipe({lat:c.lat,lon:c.lng},z,a,b);};
