@@ -1892,6 +1892,36 @@
           "autor": "pepino"
         }
       }
+    },
+    {
+      "id": "vodrazkuv-mlyn-horni-hamr",
+      "nazev": "Podolce · Vodrážkův mlýn → továrna na perleťové knoflíky",
+      "lat": 49.44519,
+      "lon": 15.22758,
+      "popis": "Vodrážkův mlýn neboli Horní hamr v Podolcích čp. 236 získala podle dokumentace v roce 1887 firma Hermann & Fleischl a upravila jej pro výrobu perleťových knoflíků. V roce 1930 je továrna stále doložená. V roce 2012 areál dokumentovali už jako zpustlý. Jde o výrobní místo na Bělé, ne o dům firmy čp. 823.",
+      "zdroj": "https://www.vodnimlyny.cz/hr/mlyny/estates/detail/2335-vodrazkuv-mlyn-horni-hamr",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie továrny",
+          "datum": "1900 podle popisu v databázi",
+          "popis": "Pohled na továrnu z archivu Zdeňka Pechara; autor fotografie není v popisku určen.",
+          "url": "https://www.vodnimlyny.cz/hr/mlyny/estates/detail/2335-vodrazkuv-mlyn-horni-hamr",
+          "odkazText": "Otevřít historický pohled v části Ikonografie"
+        },
+        "dnes": {
+          "druh": "Novější fotografie stejného areálu",
+          "datum": "2012",
+          "popis": "Šulcův snímek je označený Hamr. Shodné stanoviště ani dnešní stav z něj nelze doložit.",
+          "url": "https://www.vodnimlyny.cz/hr/mlyny/estates/detail/2335-vodrazkuv-mlyn-horni-hamr",
+          "odkazText": "Otevřít novější fotodokumentaci",
+          "autor": "Šulc"
+        }
+      }
     }
   ]
 }
