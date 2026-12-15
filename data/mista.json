@@ -945,6 +945,91 @@
           "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
+    },
+    {
+      "id": "hotel-rekrea",
+      "nazev": "Hotel Rekrea → City Center Pelhřimov",
+      "lat": 49.432362,
+      "lon": 15.228002,
+      "zdroj": "https://www.fa.cvut.cz/galerie/diplomove-prace/2020-0-adela-pelhrimov-urbanisticka-studie-85359/f5-dp-2020-seflova-adela-priloha-portfolio_dvojstranky.pdf#page=35",
+      "popis": "Stavba hotelu v letech 1976–1983 znamenala podle urbanistické studie přestavbu dříve zastavěného místa. Bývalý hotel na dnešní adrese Slovanského bratrství 2445 nyní slouží mj. dlouhodobému bydlení.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · stavba hotelu",
+          "datum": "1976–1983 (období stavby)",
+          "popis": "Snímky rozestavěného hotelu v městských novinách. Nezaměňovat za fotografii dřívější zástavby.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=43307&id_org=11891#page=10",
+          "odkazText": "Otevřít stavební fotografie"
+        },
+        "dnes": {
+          "druh": "Novější prezentace · obytná budova",
+          "popis": "Aktuální prezentace stejného domu s průčelím a nabídkou dlouhodobého pronájmu. Rok pořízení záběrů a stejné stanoviště nejsou ověřené.",
+          "url": "https://www.citypelhrimov.cz/",
+          "odkazText": "Otevřít City Center a video"
+        }
+      }
+    },
+    {
+      "id": "posta-knihovna",
+      "nazev": "Bývalá pošta → městská knihovna",
+      "lat": 49.429458,
+      "lon": 15.222142,
+      "zdroj": "https://www.knih-pe.cz/knihovna/o-nas/historie-knihovny.html",
+      "popis": "Knihovna se přestěhovala do zrekonstruované bývalé pošty v Jirsíkově ulici čp. 841 koncem roku 2001 a pro čtenáře otevřela v únoru 2002. Sousední dívčí škola je odlišný objekt, zachycený na stejném negativu.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · dívčí škola a pošta",
+          "datum": "20. století, přesný rok neověřen",
+          "popis": "Skleněný negativ Josefa Jindřicha Šechtla zachycuje dvojici sousedních budov.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/desky/deska9395.html",
+          "odkazText": "Otevřít fotografii školy a pošty",
+          "autor": "Josef Jindřich Šechtl"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · městská knihovna",
+          "popis": "Knihovna zveřejňuje vlastní fotogalerii prostor; datum snímků a shodný vnější pohled nejsou doložené.",
+          "url": "https://www.knih-pe.cz/fotogalerie.html",
+          "odkazText": "Otevřít galerii knihovny"
+        }
+      }
+    },
+    {
+      "id": "mestske-sady-na-obci",
+      "nazev": "Městské sady a Na Obci · pohled přes Bělou",
+      "lat": 49.433617,
+      "lon": 15.2221,
+      "zdroj": "https://www.vysocinatourism.cz/images/stories/Marketing/Propagacni-materialy/Turisticke_brozury/108_KV_NAUCNE_STEZKY_2009.pdf#page=38",
+      "popis": "Sady vznikaly v okolí soukenického rybníka. Vývoj parku zahrnoval zavezení rybníka a úpravu Bělé; dnes parkem vede naučná stezka. Bod označuje začátek stezky, nikoliv někdejší hladinu či přesné stanoviště fotografa.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · městské sady v popředí",
+          "datum": "počátek 20. století",
+          "popis": "Pohled od silnice na Humpolec. Archiv uvádí 1905 a v popisu kolem roku 1910; přesný rok není jistý.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/skatule1/diacek0036.html",
+          "odkazText": "Otevřít historický pohled"
+        },
+        "dnes": {
+          "druh": "Současný park · naučná stezka",
+          "popis": "Městská stránka zachycuje trasu a dnešní využití. Novější fotografie ze stejného stanoviště není ověřená.",
+          "url": "https://www.pelhrimovsko.cz/cz/co-v-pelhrimove/mestske-sady.htm",
+          "odkazText": "Otevřít naučnou stezku"
+        }
+      }
     }
   ]
 }
