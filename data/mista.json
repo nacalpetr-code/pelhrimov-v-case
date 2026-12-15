@@ -1800,6 +1800,39 @@
           "odkazText": "Otevřít adresu v mapě"
         }
       }
+    },
+    {
+      "id": "libkova-voda-zvony",
+      "nazev": "Libkova Voda · věšení zvonů u sv. Petra a Pavla",
+      "lat": 49.37607,
+      "lon": 15.18823,
+      "popis": "Archiv Josefa Jindřicha Šechtla zachycuje věšení zvonů v Libkově Vodě v roce 1925. Novější snímek ukazuje kostel sv. Petra a Pavla v roce 2017, nikoli stejný výjev.",
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska9010.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie události",
+          "datum": "1925",
+          "popis": "Snímek ze série o věšení zvonů. Neprokazuje, které zvony jsou dnes ve věži.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska9010.html",
+          "odkazText": "Otevřít snímek v archivu Šechtl a Voseček",
+          "autor": "Josef Jindřich Šechtl"
+        },
+        "dnes": {
+          "druh": "Novější fotografie kostela z ulice",
+          "datum": "6. 5. 2017",
+          "popis": "Pohled na kostel v jiném záběru; datum je datum snímku, nikoli aktuální ověření stavu.",
+          "url": "https://commons.wikimedia.org/wiki/File:Libkova_Voda,_kostel_svat%C3%BDch_Petra_a_Pavla.jpg",
+          "obrazek": "https://upload.wikimedia.org/wikipedia/commons/1/19/Libkova_Voda,_kostel_svat%C3%BDch_Petra_a_Pavla.jpg",
+          "autor": "Sovicka169",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
     }
   ]
 }
