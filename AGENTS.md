@@ -4,7 +4,7 @@ Web: https://nacalpetr-code.github.io/pelhrimov-v-case/ (GitHub Pages, větev `m
 Statické HTML bez build kroku. Knihovny z CDN (jsDelivr). Mapové podklady se načítají živě z veřejných služeb.
 
 ## Soubory
-- `index.html` – 2D mapa (Leaflet 1.9.4 + proj4 + Proj4Leaflet). Časová osa vrstev, režimy Jedna vrstva / Posuvník / Prolnutí, překryvy (dnešní budovy, parcely, rok snímku 50. let), obce s PSČ 393 01, hledání přes Nominatim.
+- `index.html` – 2D mapa (Leaflet 1.9.4 + proj4 + Proj4Leaflet). Časová osa vrstev, režimy Jedna vrstva / Dvě mapy A/B / Posuvník / Prolnutí, překryvy (dnešní budovy, parcely, rok snímku 50. let), obce s PSČ 393 01, hledání přes Nominatim.
 - `prochazka.html` – 3D procházka (three.js 0.170 přes importmap). Doby 1842 / 50. léta / dnes, chůze a let, minimapa, skoky na místa.
 - `img/` – náhledy.
 
@@ -40,3 +40,5 @@ Statické HTML bez build kroku. Knihovny z CDN (jsDelivr). Mapové podklady se n
 Prohlídka čte data/mista.json. Nové místo potřebuje stabilní id, název, lat/lon ve WGS84, stručný doložený popis a URL zdroje. Fotografie jsou v data/fotky.json, kontrola se spouští příkazem node scripts/validate.js. Přehled zdrojů, mezer a toho, co se v datové fázi nepodařilo otevřít, je v data/zdroje-a-mezery.md. Snímky, které nejsou bodem na mapě, jsou v data/kandidati.md. Souřadnice mohou označovat objekt, ulici či obec. Neznámé stanoviště nesmí být prezentováno jako přesné. Při rozšíření na jiné město ověřte poštovní obvod, rozsah validátoru, pokrytí a práva mapových služeb, souřadnicový systém a zvlášť hranice modelu 3D.
 
 Položky prohlídky mohou mít `vrstvy` (`tehdy`, `dnes` = existující ID vrstvy, např. `a2004`, `now`) a `pohled` (`tehdy`, `dnes`, `shoda`). Každá strana může mít druh, datum, popis a URL zdroje, licencovaný obrázek vyžaduje autora a licenci. `shoda` je `stejne-stanoviste`, `priblizne` nebo `bez-paru`. Starý letecký snímek není záběr z ulice a nelicencovaný snímek je jen odkaz. `Dnes` může být doložená novější fotografie s uvedeným datem.
+
+Tlačítko B v hlavní časové ose otevírá synchronní porovnání `srovnani.js` s aktuální vrstvou A a právě vybranou B. Obě mapy lze samostatně přepnout na jiný podklad, jejich střed a přiblížení jsou společné. Posuvník je výslovná alternativa, nikoli výchozí. Fotodůkazy a komentované zastávky zůstávají dostupné v tomto porovnání. Pro ruční test z čerstvé mapy vyberte A 50. léta a stiskněte B u 2017, ověřte tah a zoom z obou stran a rozložení 390/1280 px.
