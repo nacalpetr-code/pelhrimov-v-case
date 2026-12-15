@@ -74,7 +74,7 @@ function comparison({crs, layers, makeLayer, swipe, center, zoom, onClose, onYea
       m.setView(center(),zoom());maps.push(m);
     }
     names.forEach((name,i)=>{
-      maps[i].on('move zoom',()=>sync(i));
+      maps[i].on('move zoom moveend zoomend',()=>sync(i));
 
       $(name+'Select').onchange=()=>{setLayer(i);onYears?.(...getYears());};
     });
