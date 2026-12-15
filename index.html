@@ -189,7 +189,8 @@ input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line
 <dialog id="compareDialog" aria-label="Tehdy a teď">
 <header><strong>Tehdy a teď</strong> <button id="compareClose">Zavřít</button></header>
 <nav><button id="previousPlace">Předchozí</button><select id="placeChoice" aria-label="Vybrat místo"><option value="">Vlastní místo</option></select><button id="nextPlace">Další místo</button></nav>
-<p id="placeNote"></p>
+<p id="placeNote" aria-live="polite"></p>
+<details id="placeEvidence" open hidden><summary>Pohled z ulice a zdroje <span id="pairMatch"></span></summary><div id="viewCards"></div></details>
 <div class="pair"><section><label>Tehdy <select id="pastSelect"></select></label><div id="pastMap"></div><small id="pastState"></small></section>
 <section><label>Dnes <select id="presentSelect"></select></label><div id="presentMap"></div><small id="presentState"></small></section></div>
 <button id="compareSwipe">Posuvník · 50. léta a dnes</button></dialog>
@@ -202,6 +203,17 @@ input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line
 .pair section{min-width:0;min-height:0;display:flex;flex-direction:column;position:relative}
 .pair label{display:flex;align-items:center;gap:6px;font-weight:bold}.pair select,#placeChoice{min-width:0;flex:1}
 .pair .leaflet-container{flex:1;min-height:0}.pair small{position:absolute;bottom:16px;left:4px;z-index:500;background:white;color:#333}
+#compareDialog{overflow:auto}
+#compareDialog .pair{flex:1 0 270px} #compareDialog .pair section{min-height:125px}
+#placeEvidence[hidden]{display:none}
+#placeEvidence{border:1px solid var(--line);border-radius:8px;background:var(--soft);padding:7px}
+#placeEvidence summary{cursor:pointer;font-weight:bold}
+#pairMatch{font-size:.77em;font-weight:normal}
+#viewCards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:6px}
+#viewCards article{min-width:0;background:var(--bg);border-radius:6px;padding:8px;font-size:.85em;overflow-wrap:anywhere}
+#viewCards h3,#viewCards p{margin:0 0 5px}
+#viewCards img{display:block;width:100%;max-height:210px;object-fit:contain}
+#viewCards a{display:inline-flex;align-items:center;min-height:30px}
 #placeNote{margin:0;font-size:14px}#placeNote:empty{display:none}
 @media(max-width:700px){#compareDialog .pair{grid-template-columns:1fr;grid-template-rows:1fr 1fr}#compareDialog{width:100vw;height:96dvh;padding:6px}}
 </style>
