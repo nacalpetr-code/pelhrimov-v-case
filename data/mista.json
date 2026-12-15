@@ -1743,6 +1743,63 @@
           "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       }
+    },
+    {
+      "id": "u-splavu-bela",
+      "nazev": "U Splavu · od staré Bělé k městskému břehu",
+      "lat": 49.42855,
+      "lon": 15.22762,
+      "popis": "Dvě pohlednice zachycují partii U Splavu v letech 1925 a 1926. Dnes ukazuje proměnu okolí městský břeh s novým parkovištěm v Průběžné ulici a pěším brodem z roku 2026. Bod označuje dnešní ulici U Splavu, nikoli ověřené stanoviště pohlednic ani polohu původního jezu.",
+      "zdroj": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní pohlednice",
+          "datum": "1925 a 1926",
+          "popis": "Obě pohlednice jsou otištěné ve studii FA ČVUT. Výchozí mapový podklad z 50. let je mladší než fotografie.",
+          "url": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+          "odkazText": "Otevřít pohlednice ve studii FA ČVUT"
+        },
+        "dnes": {
+          "druh": "Fotografie proměny okolí",
+          "datum": "červen 2026",
+          "popis": "Městská fotoreportáž ukazuje nedávné úpravy u Bělé, nikoli stejný pohled nebo prokazatelně stejný půdorys.",
+          "url": "https://www.penoviny.cz/nove-parkoviste-u-bele-rozsirilo-kapacitu-centra-mesta/",
+          "odkazText": "Otevřít městskou fotoreportáž"
+        }
+      }
+    },
+    {
+      "id": "kartacovna-prikopy",
+      "nazev": "Stará Kartáčovna → budova spojů v Příkopech",
+      "lat": 49.43023,
+      "lon": 15.22502,
+      "popis": "Podle městské kroniky zbourali starou Kartáčovnu roku 1983 kvůli budově okresní správy spojů. V roce 1984 převzal staveniště nové pošty a telekomunikační budovy dodavatel. Pozdější areál spojů je doložen na adrese Příkopy 1889; značka je na novější budově, přesný půdorys továrny není ověřen.",
+      "zdroj": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-40-lety-rok-1983-2-dil/",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Městská kronika a letecký podklad",
+          "datum": "1983–1984",
+          "popis": "Kronika popisuje demolici a přípravu nového areálu. Samostatný archivní snímek kartáčovny nemáme ověřený.",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-40-lety-rok-1983-2-dil/",
+          "odkazText": "Otevřít kronikářský záznam o demolici"
+        },
+        "dnes": {
+          "druh": "Adresní mapa",
+          "popis": "Areál na Příkopech 1889. Nejde o někdejší poštu pod gymnáziem ani o historický hostinec Stará pošta.",
+          "url": "https://mapy.com/en/?id=11232831&source=addr",
+          "odkazText": "Otevřít adresu v mapě"
+        }
+      }
     }
   ]
 }
