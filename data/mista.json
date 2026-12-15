@@ -1123,6 +1123,35 @@
           "odkazText": "Otevřít fotografii na straně 31"
         }
       }
+    },
+    {
+      "id": "okresni-soud-veznice",
+      "nazev": "Okresní soud a věznice · pozdější nástavba",
+      "lat": 49.4288873,
+      "lon": 15.2209113,
+      "zdroj": "https://www.vs.gov.cz/media/organizacni-jednotky/generalni-reditelstvi/informacni-servis/historicka-penologie/2024/hp-01-24-web-od.pdf#page=24",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Soud se roku 1907 přesunul ze staré budovy zámku do nové budovy s věznicí. Fotografie krátce po dokončení ještě nezachycuje nástavbu z dvacátých let. Soud dnes sídlí na adrese třída Legií 876.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · krátce po dokončení",
+          "datum": "1907",
+          "popis": "Podle archivního popisu je budova ještě bez nástavby a ulici před ní zatím neosvětlují pozdější lampy.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/desky/deska6155.html",
+          "odkazText": "Otevřít fotografii z roku 1907"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · pozdější podoba soudu",
+          "datum": "publikováno v roce 2024",
+          "popis": "Vyobrazení současného stavu v časopise Vězeňské služby. Samotné datum snímku ani stejné stanoviště zdroj neuvádí.",
+          "url": "https://www.vs.gov.cz/media/organizacni-jednotky/generalni-reditelstvi/informacni-servis/historicka-penologie/2024/hp-01-24-web-od.pdf#page=24",
+          "odkazText": "Otevřít fotografii v Historické penologii"
+        }
+      }
     }
   ]
 }
