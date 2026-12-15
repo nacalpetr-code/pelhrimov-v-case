@@ -855,6 +855,96 @@
           "popis": "Dnešní půdorys centra najdete vpravo. Ověřený snímek ze shodného stanoviště nemáme."
         }
       }
+    },
+    {
+      "id": "nemocnice-1903",
+      "nazev": "Nemocnice z roku 1903 → dnešní areál",
+      "lat": 49.433513,
+      "lon": 15.229845,
+      "zdroj": "https://www.hospital-pe.cz/historie",
+      "popis": "Nová okresní nemocnice byla otevřena roku 1903. Původní zařízení mělo 64 lůžek a dalších 16 v infekčním pavilonu; mapa dnes ukazuje rozlehlejší areál. Bod označuje dnešní oficiální adresu, ne ověřený půdorys prvního pavilonu.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · první areál",
+          "datum": "1904",
+          "popis": "Snímek v jubilejním almanachu nemocnice. Nezaměňovat s provizorním provozem v bývalé chlapecké škole.",
+          "url": "https://www.hospital-pe.cz/file.php?nid=19023&oid=8230828#page=6",
+          "odkazText": "Otevřít snímek v almanachu"
+        },
+        "dnes": {
+          "druh": "Novější dokumentace · současný areál",
+          "datum": "2026",
+          "popis": "Nemocnice představuje orientační systém a rozmístění pavilonů; nejde o srovnatelný pozemní záběr z roku 1904.",
+          "url": "https://www.hospital-pe.cz/aktuality/nova-interaktivni-mapa-arealu-orientace-v-nemocnici-snadno-a-rychle",
+          "odkazText": "Otevřít novou mapu areálu"
+        }
+      }
+    },
+    {
+      "id": "skolni-tyrse",
+      "nazev": "Zástavba u Školní a Tyrše → parkoviště",
+      "lat": 49.43204,
+      "lon": 15.22176,
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5704.html",
+      "popis": "Archivní popis spojuje pravou stranu snímku s domy zbouranými v sedmdesátých letech. Bod ukazuje novější parkovací plochu u OD Vysočina, nikoli přesný půdorys původních domů ani neověřené místo hospody U Bučků.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · původní zástavba",
+          "datum": "před demolicí v 70. letech",
+          "popis": "Vlevo dům na nároží Školní a Tyršovy; srovnávaná zástavba je podle archivu vpravo. Přesný rok neověřen.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5704.html",
+          "odkazText": "Otevřít archivní záběr nároží"
+        },
+        "dnes": {
+          "druh": "Současná mapa · parkovací plocha",
+          "popis": "V mapě lze dohledat parkování u OD. Ověřenou fotografii ze stejného stanoviště zatím nemáme.",
+          "url": "https://www.openstreetmap.org/way/98456671",
+          "odkazText": "Otevřít mapu parkoviště"
+        }
+      }
+    },
+    {
+      "id": "janakova-vila",
+      "nazev": "Strachovská · Drechselova (Janákova) vila",
+      "lat": 49.431428,
+      "lon": 15.218356,
+      "zdroj": "https://pamatkovykatalog.cz/janakova-vila-673169",
+      "popis": "Kubistickou vilu ve Strachovské ulici čp. 331 navrhl Pavel Janák pro Jana Drechsela. Historický negativ a novější snímek zachycují tutéž stavbu.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · Drechselova vila",
+          "datum": "po stavbě v letech 1912–1913, přesný rok neověřen",
+          "popis": "Skleněný negativ Josefa Jindřicha Šechtla; otevřený odkaz na archiv, bez převzetí náhledu.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/desky/deska9401.html",
+          "odkazText": "Otevřít archivní fotografii",
+          "autor": "Josef Jindřich Šechtl"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · kubistická fasáda",
+          "datum": "17. 9. 2014",
+          "popis": "Fasáda téže vily, shodné stanoviště s archivem není doložené.",
+          "url": "https://commons.wikimedia.org/wiki/File:Jan%C3%A1kova_vila_v_Pelh%C5%99imov%C4%9B_03.JPG",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Jan%C3%A1kova_vila_v_Pelh%C5%99imov%C4%9B_03.JPG/960px-Jan%C3%A1kova_vila_v_Pelh%C5%99imov%C4%9B_03.JPG",
+          "autor": "Petr1888",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
     }
   ]
 }
