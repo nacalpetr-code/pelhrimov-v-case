@@ -38,6 +38,7 @@ function comparison({crs, layers, makeLayer, swipe, center, zoom, onClose, onYea
     if(!p)return;
     $('placeNote').append(p.popis+' ');
     const a=link('Zdroj popisu',p.zdroj);if(a)$('placeNote').append(a);
+    for (const x of p.odkazy || []) { const extra=link(x.text,x.url); if(extra) $('placeNote').append(' · ',extra); }
     if(applyDefaults){for(const [i,key] of ['tehdy','dnes'].entries()){
       const sel=$(names[i]+'Select'),id=p.vrstvy?.[key];
       if([...sel.options].some(o=>o.value===id)){sel.value=id;setLayer(i);}
