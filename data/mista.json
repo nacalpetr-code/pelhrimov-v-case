@@ -2418,6 +2418,65 @@
           "odkazText": "Otevřít fotografickou dokumentaci"
         }
       }
+    },
+    {
+      "id": "pankova-branka",
+      "nazev": "Karlovo náměstí · zaniklá Pánkova branka",
+      "lat": 49.43228,
+      "lon": 15.22433,
+      "popis": "Archiv klade Pánkovu branku na dnešní křižovatku ulic Kralerta a Dr. Tyrše a uvádí demolici roku 1892. Prameny se rozcházejí v dataci jejího vzniku. Bod je orientační při křižovatce, nejde o zaměřený půdorys stavby.",
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5702.html",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická ilustrace, nikoli fotografie",
+          "datum": "publikováno v Soupisu roku 1903",
+          "popis": "Branku zachytil Josef Soukup. Publikace vyšla později, než byla branka podle novějších zdrojů zbourána.",
+          "url": "https://www.gyoa.cz/data/cf4/000534_000931.pdf#page=16",
+          "odkazText": "Otevřít Soukupovo vyobrazení"
+        },
+        "dnes": {
+          "druh": "Archivní fotografie místa po zániku a dnešní mapa",
+          "datum": "1935–1937",
+          "popis": "Archivní záběr ukazuje křižovatku po zániku branky; v pozadí stojí jiná stavba, Jihlavská brána. Pravá mapa ukazuje současné uspořádání.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5702.html",
+          "odkazText": "Otevřít snímek místa po zániku branky"
+        }
+      }
+    },
+    {
+      "id": "cejkov-lesni-mlyn",
+      "nazev": "Čejkov · Lesní mlýn před požárem a po něm",
+      "lat": 49.36369,
+      "lon": 15.32842,
+      "popis": "Pozemek Lesního mlýna čp. 25 je doložen katastrálními podklady z roku 1829. Novější dokumentace zahrnuje fotografie požárem poškozeného objektu v roce 2017 a projektovou vizualizaci z roku 2019. Vizualizace nedokládá, že byla novostavba dokončena.",
+      "zdroj": "https://www.vodnimlyny.cz/mlyny/objekty/detail/1287-lesni-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická mapa a letecké snímky",
+          "datum": "1829, 1953 a 1962",
+          "popis": "Ikonografie obsahuje císařský otisk, indikační skicu i letecké záběry mlýna před požárem.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/1287-lesni-mlyn",
+          "odkazText": "Otevřít historický katastr a letecké pohledy"
+        },
+        "dnes": {
+          "druh": "Dokumentární fotografie po požáru",
+          "datum": "2017",
+          "popis": "Fotografie HZS zachycují stav po požáru, ne dnešní ověřený stav. Vizualizace projektu z roku 2019 je od nich oddělená.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/1287-lesni-mlyn",
+          "odkazText": "Otevřít fotografie po požáru",
+          "autor": "HZS Kraje Vysočina"
+        }
+      }
     }
   ]
 }
