@@ -2359,6 +2359,65 @@
           "odkazText": "Otevřít dokumentaci současných pozůstatků"
         }
       }
+    },
+    {
+      "id": "letensky-mlyn-dlouha-ves",
+      "nazev": "Dlouhá Ves · Letenský mlýn a jeho vodní pohon",
+      "lat": 49.36928,
+      "lon": 15.27522,
+      "popis": "Čp. 4 v Dlouhé Vsi je v pramenech z konce 18. století doloženo jako mlýn. Pohon se měnil od vodních kol k turbíně. Archivní dokumentace zachycuje také využití převodu ve stodole.",
+      "zdroj": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6409-letensky-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní schéma mlýnského pohonu",
+          "datum": "1970",
+          "popis": "Dokument SOkA Pelhřimov znázorňuje přenos síly mlýnského kola ke stodole. Nejde o dobovou fotografii.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6409-letensky-mlyn",
+          "odkazText": "Otevřít archivní schéma v ikonografii"
+        },
+        "dnes": {
+          "druh": "Pozdější fotografie vodního díla",
+          "datum": "28. 7. 2017",
+          "popis": "Fotografie dokumentuje hladinu mlýnské nádržky. Nedokládá současnou funkčnost zařízení.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6409-letensky-mlyn",
+          "odkazText": "Otevřít fotografii nádržky",
+          "autor": "pepino"
+        }
+      }
+    },
+    {
+      "id": "rozkovsky-mlyn-krasikovice",
+      "nazev": "Krasíkovice · Rožkovský mlýn a malá vodní elektrárna",
+      "lat": 49.47028,
+      "lon": 15.22092,
+      "popis": "Rožkovský mlýn čp. 11 u Krasíkovic je zakreslen v prvním vojenském mapování. Novější dokumentace zde eviduje malou vodní elektrárnu a ukazuje odtokový kanál i vnější pohledy na mlýn. Nejde o stejnojmenný mlýn na Hané.",
+      "zdroj": "https://m.vodnimlyny.cz/de/mlyny/estates/detail/4533-rozkovsky-mlyn",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická mapa",
+          "datum": "1764–1768 a 1829",
+          "popis": "V ikonografii je první vojenské mapování i císařský otisk. Levý panel používá jiný podklad, druhé vojenské mapování.",
+          "url": "https://m.vodnimlyny.cz/de/mlyny/estates/detail/4533-rozkovsky-mlyn",
+          "odkazText": "Otevřít mapové prameny mlýna"
+        },
+        "dnes": {
+          "druh": "Pozdější fotografie exteriéru a vodního díla",
+          "datum": "2015",
+          "popis": "Dokumentace ukazuje vnější pohledy, bránu do dvora a výtok pod mlýnicí. Nejde o shodný pozemní pár ani doklad aktuálního výkonu elektrárny.",
+          "url": "https://m.vodnimlyny.cz/de/mlyny/estates/detail/4533-rozkovsky-mlyn",
+          "odkazText": "Otevřít fotografickou dokumentaci"
+        }
+      }
     }
   ]
 }
