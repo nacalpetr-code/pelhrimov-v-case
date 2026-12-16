@@ -330,7 +330,7 @@
         "tehdy": "o50",
         "dnes": "now"
       },
-      "popis": "Základní kámen budovy položili 23. června 1872. Novorenesanční budova v Růžové ulici sloužila gymnáziu a dnes ji využívá průmyslová škola. Nejde o současné gymnázium v Jirsíkově ulici.",
+      "popis": "Základní kámen budovy položili 23. června 1872. Novorenesanční budova v Růžové ulici sloužila gymnáziu a dnes ji využívá průmyslová škola. Nejde o současné gymnázium v Jirsíkově ulici. Původní pamětní desku Josefa Jiřího Švece odhalili v roce 1926. Podle kroniky ji roku 1940 sejmuli a byla zničena; náhradní desku odhalili 28. října 1946. Archivní a pozdější snímek tedy neukazují tutéž desku ani shodný uliční záběr.",
       "pohled": {
         "shoda": "priblizne",
         "tehdy": {
@@ -351,7 +351,25 @@
           "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Z%C3%A1kladn%C3%AD_%C5%A1kola%2C_R%C5%AF%C5%BEov%C3%A1_34_Pelh%C5%99imov.JPG/960px-Z%C3%A1kladn%C3%AD_%C5%A1kola%2C_R%C5%AF%C5%BEov%C3%A1_34_Pelh%C5%99imov.JPG",
           "odkazText": "Otevřít originál na Commons"
         }
-      }
+      },
+      "odkazy": [
+        {
+          "text": "Odhalení původní desky (1926, Josef Jindřich Šechtl)",
+          "url": "https://sechtl-vosecek.ucw.cz/en/cml/desky/deska9302.html"
+        },
+        {
+          "text": "Náhradní deska (foto František Jedlička, 11. 8. 2011)",
+          "url": "https://www.vets.cz/vpm/mista/obec/467-pelhrimov/R%C5%AF%C5%BEov%C3%A1/"
+        },
+        {
+          "text": "Městská kronika: sejmutí a náhrada desky",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-80-lety-rok-1946/"
+        },
+        {
+          "text": "Městský portál: umístění desky",
+          "url": "https://www.pelhrimovsko.cz/cz/co-v-pelhrimove/pametni-desky/svec-josef-jiri.htm"
+        }
+      ]
     },
     {
       "id": "narozi-pod-jihlavskou-branou",
