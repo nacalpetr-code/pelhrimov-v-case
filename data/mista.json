@@ -6,7 +6,7 @@
       "nazev": "Obchodní dům Vysočina",
       "lat": 49.432389,
       "lon": 15.222606,
-      "popis": "Archivní průhled Solní ulicí z roku 1936 zachycuje domy, které podle popisu archivu ustoupily obchodnímu domu. Ke stavbě ustoupila i hospoda U Bučků zvaná Na Růžku, zbouraná v dubnu 1989. Bod označuje obchodní dům, ne polohu někdejšího vchodu do hospody.",
+      "popis": "Archivní průhled Solní ulicí z roku 1936 zachycuje domy, které podle popisu archivu ustoupily obchodnímu domu. Ke stavbě ustoupila i hospoda U Bučků zvaná Na Růžku, zbouraná v dubnu 1989. Bod označuje obchodní dům, ne polohu někdejšího vchodu do hospody. Podle městské kroniky bylo při přípravě stavby v letech 1988–1989 zbořeno celkem 20 domů v části Hrnčířské a ulice Josefa Vlasáka. Obchodní dům byl dokončen a začal sloužit až roku 1996.",
       "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm1957.html",
       "vrstvy": {
         "tehdy": "o50",
@@ -32,7 +32,17 @@
           "licence": "CC BY-SA 4.0",
           "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
-      }
+      },
+      "odkazy": [
+        {
+          "text": "Kronika: demolice při přípravě stavby",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=26765&id_org=11891#page=10"
+        },
+        {
+          "text": "Kronika: dokončení roku 1996",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-30-lety-rok-1996-2-dil/"
+        }
+      ]
     },
     {
       "id": "kaufland",
@@ -2495,6 +2505,40 @@
           "autor": "HZS Kraje Vysočina"
         }
       }
+    },
+    {
+      "id": "strachovska-demolice",
+      "nazev": "Strachovská · postupné bourání staré zástavby",
+      "lat": 49.43263,
+      "lon": 15.216,
+      "popis": "Kronika uvádí první demolice poblíž Strachovského rybníka v roce 1988, do konce roku tam zanikly tři stavby. V roce 1993 byl dům čp. 349 ještě zmiňován jako objekt v demoličním pásmu; v roce 1996 bourání části ulice pokračovalo. Bod je orientační v úseku dnešní Strachovské, nikoli poloha čp. 349 nebo konkrétního zbořeného domu.",
+      "zdroj": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=26765&id_org=11891#page=10",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie ulice",
+          "datum": "datace neurčena",
+          "popis": "Archiv fotografii označuje názvem ulice. Nepodařilo se prokázat, která stavení právě tento snímek zachycuje ani přesně odkud.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/desky/deska9399.html",
+          "odkazText": "Otevřít archivní snímek Strachovské"
+        },
+        "dnes": {
+          "druh": "Dnešní ortofoto a kronikářský záznam",
+          "popis": "Pravý panel ukazuje dnešní zástavbu. Kronikářský záznam popisuje další demolice v roce 1996, neprokazuje totožnost jednotlivých domů na archivním záběru.",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-30-lety-rok-1996-1-dil/",
+          "odkazText": "Otevřít kroniku 1996"
+        }
+      },
+      "odkazy": [
+        {
+          "text": "Kronika 1993: čp. 349 v demoličním pásmu",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-30-lety-rok-1993-1-dil/"
+        }
+      ]
     }
   ]
 }
