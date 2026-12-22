@@ -2539,6 +2539,94 @@
           "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-30-lety-rok-1993-1-dil/"
         }
       ]
+    },
+    {
+      "id": "sady-restaurace-domov",
+      "nazev": "V Sadech · výletní restaurace → domov pro seniory",
+      "lat": 49.436956,
+      "lon": 15.224793,
+      "popis": "Výletní restauraci zbourali roku 1987. Hotel, který tu začali stavět, nebyl dokončen. Na místě hotelového torza otevřel v červenci 2009 Domov pro seniory. Bod označuje dnešní domov v Radětínské 2305; přesný půdorys původní restaurace není ověřen.",
+      "zdroj": "https://www.stavbaweb.cz/clanek/zdici-prvky-kmb-sendwix-svou-pevnosti-nahradily-i-drahy-betonovy-skelet-3733/",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie demolice",
+          "datum": "1987",
+          "popis": "Václav Martínek vyfotografoval bourání výletní restaurace; jde o levý snímek na straně 10.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=33800&id_org=11891#page=10",
+          "odkazText": "Otevřít archivní snímek demolice",
+          "autor": "Václav Martínek"
+        },
+        "dnes": {
+          "druh": "Fotografie domova při otevření",
+          "datum": "17. 7. 2009",
+          "popis": "Městská zpráva ukazuje nový domov na místě nedostavěného hotelu. Nejde o stejný pohled jako v roce 1987.",
+          "url": "https://www.pelhrimovsko.cz/DATA/noviny_archiv/2009-13%20pw.pdf#page=1",
+          "odkazText": "Otevřít městskou zprávu o otevření"
+        }
+      },
+      "odkazy": [
+        {
+          "text": "Domov pro seniory: dnešní adresa a kontakt",
+          "url": "https://www.dpsp.cz/kontakt/"
+        }
+      ]
+    },
+    {
+      "id": "sluzatecky-mlyn",
+      "nazev": "Služátky · po požáru mlýna se obnovila jen pila",
+      "lat": 49.45333,
+      "lon": 15.24758,
+      "popis": "Mlýn čp. 11 na potoce Olešná vyhořel podle dokumentace v roce 1905. Obnovena byla jen pila; seznam vodních děl pro rok 1930 uvádí u pily jedno vodní kolo. Vývoj místa lze sledovat v mapách. Nejde o tvrz čp. 4 v obci.",
+      "zdroj": "https://www.vodnimlyny.cz/ru/mlyny/estates/detail/6536-sluzatecky-mlyn",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická mapa a prameny",
+          "datum": "požár 1905; soupis se stavem roku 1930",
+          "popis": "Druhé vojenské mapování ukazuje starší stav; písemné záznamy rozlišují mlýn a pozdější pilu.",
+          "url": "https://www.vodnimlyny.cz/ru/mlyny/estates/detail/6536-sluzatecky-mlyn",
+          "odkazText": "Otevřít prameny k mlýnu a pile"
+        },
+        "dnes": {
+          "druh": "Současné ortofoto areálu",
+          "popis": "Pravý panel ukazuje dnešní areál. Ověřená pozemní dvojice fotek ani dnešní funkčnost pohonu nejsou doložené."
+        }
+      }
+    },
+    {
+      "id": "pipalka-kremesnik",
+      "nazev": "Křemešník · zalesněný vrchol a rozhledna Pípalka",
+      "lat": 49.40355,
+      "lon": 15.32701,
+      "popis": "Na Křemešníku přibyla v roce 1993 ocelová rozhledna Pípalka vysoká 52 metrů. Zastávka je u věže, nikoli u poutního kostela nebo hotelu. Starší letecký podklad předchází její stavbě.",
+      "zdroj": "https://www.pelhrimovsko.cz/cz/kam-na-vylet/kremesnik.htm",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Letecký podklad před stavbou věže",
+          "datum": "50. léta 20. století",
+          "popis": "Starší ortofoto ukazuje okolí bez rozhledny; nejde o archivní pozemní snímek."
+        },
+        "dnes": {
+          "druh": "Fotografie rozhledny",
+          "popis": "Krajská brožura obsahuje fotografii ocelové věže zespodu; neuvádí datum snímku.",
+          "url": "https://www.vysocinatourism.cz/images/stories/Marketing/Propagacni-materialy/SENIORI-brozura-CZ.pdf#page=24",
+          "odkazText": "Otevřít fotografii rozhledny"
+        }
+      }
     }
   ]
 }
