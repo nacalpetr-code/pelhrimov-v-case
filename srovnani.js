@@ -14,9 +14,13 @@ function comparison({crs, layers, makeLayer, swipe, center, zoom, onClose, onYea
   function classify(v,side) {
     const t=fold(v?.druh);
     if(!t)return ['unknown','Neověřeno'];
-    if(/^(historicka mapa|historicky katastr|historicke ortofoto|dnesni ortofoto|letecky|letecke|katastralni|adresni|mapovy|soucasne ortofoto)/.test(t))return ['map','Mapa / ortofoto'];
+    if(/^(historicka mapa|historicky katastr|historicke ortofoto|dnesni ortofoto|letecky|letecke|katastralni|adresni|mapovy|soucasne ortofoto|soucasna mapa|dnesni adresni|archivni letecky)/.test(t))return ['map','Mapa / ortofoto'];
     if(/^(archivni ilustrace|historicka ilustrace|veduta|malba|kresba|archivni schema)/.test(t))return ['document','Ilustrace / plán'];
-    if((hasPreview(v)||v.url) && /fotograf|pohlednic|pozemni snimek|dobovy snimek|archivni snimek|stavebni snimek/.test(t) && !/leteck|nikoli fotografie|ortofoto/.test(t))return side==='tehdy'?['oldPhoto','Dobová fotka']:['newPhoto','Novější fotka'];
+    if(/filmovy zaber/.test(t))return ['document','Filmový záběr'];
+    if(/historic.*plan|archivni vyobrazeni/.test(t))return ['document','Ilustrace / plán'];
+    if((hasPreview(v)||v.url) && !/bez (overene |ulicni )?fotograf|nikoli fotografie/.test(t) &&
+      (hasPreview(v)||/fotograf|fotodokument|fotoreportaz|pohlednic|pozemni snimek|dobovy snimek|archivni snimek|stavebni snimek|archivni pohled z ulice|archivni panorama|panoramaticky zaber/.test(t)))
+      return side==='tehdy'||/^archivni fotografie mista po zaniku/.test(t)?['oldPhoto','Dobová fotka']:['newPhoto','Novější fotka'];
     return ['document','Další pramen'];
   }
   function renderCatalog() {
@@ -25,10 +29,10 @@ function comparison({crs, layers, makeLayer, swipe, center, zoom, onClose, onYea
     const matchDate=v=>{
       if(!era)return true;
       const years=String(v?.datum||'').match(/(?:1[5-9]|20)\d\d/g)?.map(Number)||[];
-      if(era==='unknown')return !years.length;
-      const [min,max]=({before:[1500,1899],1900:[1900,1949],1950:[1950,1989],1990:[1990,2099]})[era];
       const decade=/leta/.test(fold(v?.datum))&&v?.datum?.match(/\b(\d{2})\./);
       if(!years.length && decade && /20\.\s*stoleti/.test(fold(v.datum)))years.push(1900+Number(decade[1]));
+      if(era==='unknown')return !years.length;
+      const [min,max]=({before:[1500,1899],1900:[1900,1949],1950:[1950,1989],1990:[1990,2099]})[era];
       return years.length && Math.max(...years)>=min && Math.min(...years)<=max;
     };
     const cards=[];
