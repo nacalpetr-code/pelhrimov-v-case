@@ -6,8 +6,43 @@
       "nazev": "Obchodní dům Vysočina",
       "lat": 49.432389,
       "lon": 15.222606,
-      "popis": "Archivní průhled Solní ulicí z roku 1936 zachycuje domy, které podle popisu archivu ustoupily obchodnímu domu.",
-      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm1957.html"
+      "popis": "Archivní průhled Solní ulicí z roku 1936 zachycuje domy, které podle popisu archivu ustoupily obchodnímu domu. Ke stavbě ustoupila i hospoda U Bučků zvaná Na Růžku, zbouraná v dubnu 1989. Bod označuje obchodní dům, ne polohu někdejšího vchodu do hospody. Podle městské kroniky bylo při přípravě stavby v letech 1988–1989 zbořeno celkem 20 domů v části Hrnčířské a ulice Josefa Vlasáka. Obchodní dům byl dokončen a začal sloužit až roku 1996.",
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm1957.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · hospoda U Bučků",
+          "datum": "před demolicí v dubnu 1989",
+          "popis": "Snímek z Muzea Vysočiny je na straně 10 pod přepisem kroniky. Starší průhled Solní ulicí z roku 1936 zůstává jako doplňující zdroj k vývoji stejného místa.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=29959&id_org=11891#page=10",
+          "odkazText": "Otevřít fotografii hospody a kroniku"
+        },
+        "dnes": {
+          "druh": "Fotografie z ulice · jiný úhel",
+          "datum": "20. 10. 2018",
+          "popis": "Boční vjezd z Hrnčířské ulice. Nejde o stejný pohled jako na dobovém snímku hospody.",
+          "url": "https://commons.wikimedia.org/wiki/File:Obchodni_dum_Vysocina_Pelhrimov.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Obchodni_dum_Vysocina_Pelhrimov.jpg/960px-Obchodni_dum_Vysocina_Pelhrimov.jpg",
+          "autor": "PeregrinuxXX",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      "odkazy": [
+        {
+          "text": "Kronika: demolice při přípravě stavby",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=26765&id_org=11891#page=10"
+        },
+        {
+          "text": "Kronika: dokončení roku 1996",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-30-lety-rok-1996-2-dil/"
+        }
+      ]
     },
     {
       "id": "kaufland",
@@ -15,7 +50,2583 @@
       "lat": 49.4392911,
       "lon": 15.2114831,
       "popis": "Na ortofotu z roku 2004 je u Pražské nezastavěná plocha. V roce 2007 už vidíme střechu prodejny a řady aut na parkovišti. Městská kronika datuje stavbu od června do listopadu 2006 a otevření do prosince.",
-      "zdroj": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-20-lety-rok-2006/"
+      "zdroj": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-20-lety-rok-2006/",
+      "vrstvy": {
+        "tehdy": "a2004",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Letecký snímek, nikoli fotografie z ulice",
+          "datum": "2004",
+          "popis": "Nezastavěnou plochu lze ověřit v levé mapě. Dobovou fotografii pořízenou ze země zatím nemáme."
+        },
+        "dnes": {
+          "druh": "Současná prodejna",
+          "popis": "Dnešní půdorys a parkoviště ukazuje pravá mapa. Odkaz vede na údaje o prodejně, ne na ověřený pohled ze stejného místa.",
+          "url": "https://prodejny.kaufland.cz/aktualne/servis/prodejna/pelhrimov-3010.html",
+          "odkazText": "Otevřít stránku prodejny"
+        }
+      }
+    },
+    {
+      "id": "masarykovo-namesti",
+      "nazev": "Masarykovo náměstí",
+      "lat": 49.430975,
+      "lon": 15.22285,
+      "popis": "Stejné náměstí ve dvou obdobích, ale z jiné pozice a v jiném záběru. Bod na mapě odpovídá stanovišti novějšího panoramatu.",
+      "zdroj": "https://commons.wikimedia.org/wiki/File:Vojt%C4%9Bch_Razima%2C_Sametov%C3%A1_revoluce_1989.jpg",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Dobová fotografie z náměstí",
+          "datum": "22. 11. 1989",
+          "popis": "Listopadové události na pelhřimovském náměstí.",
+          "url": "https://commons.wikimedia.org/wiki/File:Vojt%C4%9Bch_Razima%2C_Sametov%C3%A1_revoluce_1989.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Vojt%C4%9Bch_Razima%2C_Sametov%C3%A1_revoluce_1989.jpg/960px-Vojt%C4%9Bch_Razima%2C_Sametov%C3%A1_revoluce_1989.jpg",
+          "autor": "Vrrr",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "dnes": {
+          "druh": "Panorama náměstí · jiný úhel",
+          "datum": "25. 5. 2013",
+          "popis": "Celkový pohled na náměstí.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov%2C_panorama_n%C3%A1m%C4%9Bst%C3%AD.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Pelh%C5%99imov%2C_panorama_n%C3%A1m%C4%9Bst%C3%AD.jpg/960px-Pelh%C5%99imov%2C_panorama_n%C3%A1m%C4%9Bst%C3%AD.jpg",
+          "autor": "Aktron / Wikimedia Commons",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      }
+    },
+    {
+      "id": "perla-synagoga",
+      "nazev": "Perla · bývalá synagoga",
+      "lat": 49.43167,
+      "lon": 15.22528,
+      "popis": "V Růžové ulici stála novogotická synagoga z let 1890–1891. Roku 1967 byla zbourána a místo dnes zaujímá obchodní dům Perla. Bod označuje zaniklou stavbu, ne fotoaparát.",
+      "zdroj": "https://www.pelhrimovsko.cz/cz/kam-na-vylet/zidovske-pamatky/pelhrimov-%E2%80%93-zanikly-objekt.htm",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní snímek · jen odkaz",
+          "datum": "Datum fotografie neověřeno",
+          "popis": "Městský archivní článek uvádí dobové vyobrazení; bez doložené volné licence zobrazujeme jen odkaz.",
+          "url": "https://www.pelhrimovsko.cz/DATA/noviny_archiv/2008-16.pdf#page=5",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Fotografie z ulice",
+          "datum": "25. 4. 2015",
+          "autor": "Aktron / Wikimedia Commons",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "popis": "Perla z jiného stanoviště; nejde o stejný pohled jako na dobovém snímku.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov%2C_obchodn%C3%AD_d%C5%AFm.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Pelh%C5%99imov%2C_obchodn%C3%AD_d%C5%AFm.jpg/960px-Pelh%C5%99imov%2C_obchodn%C3%AD_d%C5%AFm.jpg"
+        }
+      },
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      }
+    },
+    {
+      "id": "jihlavska-brana",
+      "nazev": "Jihlavská brána · Palackého",
+      "lat": 49.43205,
+      "lon": 15.225281,
+      "popis": "Bránu zachycují oba snímky z Palackého ulice. Přesná poloha dobového fotoaparátu není doložená; bod označuje bránu.",
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0289.html",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní snímek · jen odkaz",
+          "datum": "kolem 1905",
+          "popis": "Zakončení dnešní Palackého ulice podle archivního popisu.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0289.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Fotografie z ulice",
+          "datum": "18. 3. 2010",
+          "autor": "Txllxt TxllxT",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "popis": "Pohled z Palackého směrem k Jihlavské bráně; nemusí odpovídat dobovému výřezu.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov_-_Palack%C3%A9ho_-_View_ENE_on_Doln%C3%AD_%28Jihlavsk%C3%A1%29_br%C3%A1na_-_Jihlava_Gate_%2836_m%29.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pelh%C5%99imov_-_Palack%C3%A9ho_-_View_ENE_on_Doln%C3%AD_%28Jihlavsk%C3%A1%29_br%C3%A1na_-_Jihlava_Gate_%2836_m%29.jpg/960px-Pelh%C5%99imov_-_Palack%C3%A9ho_-_View_ENE_on_Doln%C3%AD_%28Jihlavsk%C3%A1%29_br%C3%A1na_-_Jihlava_Gate_%2836_m%29.jpg"
+        }
+      },
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      }
+    },
+    {
+      "id": "rynarecka-brana",
+      "nazev": "Rynárecká brána · pohled od centra",
+      "lat": 49.429798,
+      "lon": 15.223615,
+      "popis": "Obě fotografie zachycují severní stranu brány od města. Přesná poloha obou fotoaparátů a shodný výřez nejsou doložené. Pohled z opačné strany před demolicemi z roku 1911 zůstává u Linhartova domu.",
+      "zdroj": "https://repozytorium.biblos.pk.edu.pl/redo/resources/37626/file/scans/DEFAULT/OCR_rezultaty/100000301131_A_v1_200dpi_q60.pdf#page=167",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · pohled od severu",
+          "datum": "publikováno v roce 1903",
+          "popis": "Obr. 187 v Soupisu Josefa Soukupa je výslovně označen jako pohled na Rynáreckou bránu od severu. Přesný rok pořízení a autor fotografie nejsou potvrzené.",
+          "url": "https://repozytorium.biblos.pk.edu.pl/redo/resources/37626/file/scans/DEFAULT/OCR_rezultaty/100000301131_A_v1_200dpi_q60.pdf#page=167",
+          "odkazText": "Otevřít obr. 187 v historickém soupisu"
+        },
+        "dnes": {
+          "druh": "Fotografie z ulice",
+          "datum": "21. 8. 2015",
+          "autor": "donald judge",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "popis": "Týž pohled od centra na severní stranu brány s kavárnou Na Kolíbce, s novějším výřezem. Máme stejnou stranu, ne ověřené totožné stanoviště.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov%2C_Ryn%C3%A1reck%C3%A1_br%C3%A1na_a_kav%C3%A1rna_Na_Kol%C3%ADbce.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Pelh%C5%99imov%2C_Ryn%C3%A1reck%C3%A1_br%C3%A1na_a_kav%C3%A1rna_Na_Kol%C3%ADbce.jpg/960px-Pelh%C5%99imov%2C_Ryn%C3%A1reck%C3%A1_br%C3%A1na_a_kav%C3%A1rna_Na_Kol%C3%ADbce.jpg"
+        }
+      },
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      }
+    },
+    {
+      "id": "stary-pivovar-za-radnici",
+      "nazev": "Starý pivovar → parkoviště za radnicí",
+      "lat": 49.43143,
+      "lon": 15.22322,
+      "zdroj": "https://www.pelhrimovsko.cz/cz/o-meste/50-let-mestske-pamatkove-rezervace.htm",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Městská série popisuje starý pivovar za radnicí: na pohlednici je ještě zachycený, později byl zbourán a nahradilo jej parkoviště. Střed mapy ukazuje orientační bod u radnice, ne zaměřený půdorys pivovaru.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní letecká pohlednice · ne pohled z ulice",
+          "datum": "polovina 60. let · série města",
+          "popis": "Starý pivovar je v levé dolní části pohlednice s okolím náměstí sv. Víta.",
+          "url": "https://www.pelhrimovsko.cz/cz/o-meste/50-let-mestske-pamatkove-rezervace/mestska-pamatkova-rezervace-2-dil.htm",
+          "odkazText": "Otevřít pohlednici v městské sérii"
+        },
+        "dnes": {
+          "druh": "Doložené parkoviště · bez uliční fotografie",
+          "datum": "potvrzeno nejpozději 2016",
+          "popis": "Pelhřimovské noviny uvádějí příjezd na parkoviště za radnicí; pravá mapa nabízí ortofoto. Snímek ze země zatím nemáme.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=19016&id_org=11891#page=1",
+          "odkazText": "Otevřít městský zdroj"
+        }
+      }
+    },
+    {
+      "id": "ke-spravedlnosti-panorama",
+      "nazev": "Ke Spravedlnosti · panorama Pelhřimova",
+      "lat": 49.4306,
+      "lon": 15.2236,
+      "zdroj": "https://www.fa.cvut.cz/fakulta/ustavy/15119-ustav-urbanismu/puvod-a-atributy/naki_ii_dg16p02r025_metodika.pdf#page=134",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "ČVUT srovnává panorama ze šibeničního vrchu s pohlednicí pořízenou o něco níž po svahu. Mapa je záměrně vystředěná na pozorované město, nikoli na přesné stanoviště fotografů. Oba snímky jsou dostupné v publikaci.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Historická pohlednice a archivní výřez",
+          "datum": "datum snímků neověřeno",
+          "popis": "Obr. D-44 a D-45. Metodika upozorňuje, že část pohlednice byla patrně retušovaná; jiné archivní foto ukazuje skutečnou podobu tohoto detailu.",
+          "url": "https://www.fa.cvut.cz/fakulta/ustavy/15119-ustav-urbanismu/puvod-a-atributy/naki_ii_dg16p02r025_metodika.pdf#page=134",
+          "odkazText": "Otevřít obr. D-44 a D-45"
+        },
+        "dnes": {
+          "druh": "Novější panoramatický záběr z vyhlídky",
+          "datum": "publikováno 2019 · datum pořízení neověřeno",
+          "popis": "Obr. D-43. V publikaci je vedle pohlednice z podobného směru. Odkazujeme, protože volná licence obrázků není doložená.",
+          "url": "https://www.fa.cvut.cz/fakulta/ustavy/15119-ustav-urbanismu/puvod-a-atributy/naki_ii_dg16p02r025_metodika.pdf#page=134",
+          "odkazText": "Otevřít obr. D-43"
+        }
+      }
+    },
+    {
+      "id": "vlakove-nadrazi",
+      "nazev": "Vlakové nádraží · původní a nová budova",
+      "lat": 49.4192,
+      "lon": 15.2225,
+      "zdroj": "https://www.idnes.cz/cestovani/po-cesku/na-co-zira-masinfira-224-tabor-pelhrimov-ceske-drahy.A240205_162645_po-cesku_vrja",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Původní výpravní budovu v roce 1985 nahradila nová. Dobová pohlednice a novější snímek zachycují stejnou železniční stanici, nikoli jednu dochovanou budovu.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Kolorovaná pohlednice · původní budova",
+          "datum": "datum pohlednice neověřeno",
+          "popis": "Snímek vpravo nahoře na straně 6 Pelhřimovských novin. Rok 1935 patří článku, neprokazuje vznik pohlednice.",
+          "url": "https://www.penoviny.cz/data/2025/02-unor/pe-noviny-02k.pdf#page=6",
+          "odkazText": "Otevřít dobovou pohlednici"
+        },
+        "dnes": {
+          "druh": "Fotografie novější výpravní budovy",
+          "datum": "27. 6. 2020",
+          "popis": "Novější snímek areálu; přesné stanoviště pohlednice není doložené.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelhrimovnadrazi.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Pelhrimovnadrazi.jpg/960px-Pelhrimovnadrazi.jpg",
+          "autor": "Anatol Svahilec",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "ruzova-ulice-od-namesti",
+      "nazev": "Růžová ulice · průhled od náměstí",
+      "lat": 49.43096,
+      "lon": 15.22402,
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0837.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Dobový průhled z náměstí zachycuje dlážděnou ulici a obchody. Novější fotografie je detail jednoho domu v téže ulici, ne náhrada celého průhledu. Bod je u nároží náměstí.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Dobová fotografie · jen odkaz",
+          "datum": "datum neověřeno",
+          "popis": "Archivní celek ulice; lze číst některé firemní nápisy a vidět tehdejší výlohy.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0837.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · jiný výřez",
+          "datum": "21. 8. 2014",
+          "autor": "Ben Skála, Benfoto",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "popis": "Dům čp. 36 z téže ulice, bez ověřené shody s konkrétním domem či výřezem dobové fotografie.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov-d%C5%AFm-R%C5%AF%C5%BEov%C3%A1-%C4%8D36-2014.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Pelh%C5%99imov-d%C5%AFm-R%C5%AF%C5%BEov%C3%A1-%C4%8D36-2014.jpg/960px-Pelh%C5%99imov-d%C5%AFm-R%C5%AF%C5%BEov%C3%A1-%C4%8D36-2014.jpg",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "byvale-realne-gymnazium",
+      "nazev": "Bývalé gymnázium · Růžová 34",
+      "lat": 49.430818,
+      "lon": 15.224694,
+      "zdroj": "https://storymaps.arcgis.com/stories/fb7d0f5e818e436690e82c65e4198d71",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Základní kámen budovy položili 23. června 1872. Novorenesanční budova v Růžové ulici sloužila gymnáziu a dnes ji využívá průmyslová škola. Nejde o současné gymnázium v Jirsíkově ulici. Původní pamětní desku Josefa Jiřího Švece odhalili v roce 1926. Podle kroniky ji roku 1940 sejmuli a byla zničena; náhradní desku odhalili 28. října 1946. Archivní a pozdější snímek tedy neukazují tutéž desku ani shodný uliční záběr.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Dobová fotografie · jen odkaz",
+          "datum": "datum neověřeno",
+          "popis": "Průčelí téhož školního objektu do ulice Na Příkopech.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0834.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · jiný výřez",
+          "datum": "17. 9. 2014",
+          "autor": "Petr1888",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "popis": "Fotografie budovy Růžová 34, ale druhé průčelí. Doložený pohled ze strany Na Příkopech z 3. 4. 2013 je v univerzitní práci uvedené v archivním přehledu projektu.",
+          "url": "https://commons.wikimedia.org/wiki/File:Z%C3%A1kladn%C3%AD_%C5%A1kola%2C_R%C5%AF%C5%BEov%C3%A1_34_Pelh%C5%99imov.JPG",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Z%C3%A1kladn%C3%AD_%C5%A1kola%2C_R%C5%AF%C5%BEov%C3%A1_34_Pelh%C5%99imov.JPG/960px-Z%C3%A1kladn%C3%AD_%C5%A1kola%2C_R%C5%AF%C5%BEov%C3%A1_34_Pelh%C5%99imov.JPG",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      },
+      "odkazy": [
+        {
+          "text": "Odhalení původní desky (1926, Josef Jindřich Šechtl)",
+          "url": "https://sechtl-vosecek.ucw.cz/en/cml/desky/deska9302.html"
+        },
+        {
+          "text": "Náhradní deska (foto František Jedlička, 11. 8. 2011)",
+          "url": "https://www.vets.cz/vpm/mista/obec/467-pelhrimov/R%C5%AF%C5%BEov%C3%A1/"
+        },
+        {
+          "text": "Městská kronika: sejmutí a náhrada desky",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-80-lety-rok-1946/"
+        },
+        {
+          "text": "Městský portál: umístění desky",
+          "url": "https://www.pelhrimovsko.cz/cz/co-v-pelhrimove/pametni-desky/svec-josef-jiri.htm"
+        }
+      ]
+    },
+    {
+      "id": "narozi-pod-jihlavskou-branou",
+      "nazev": "Nárožní dům pod Jihlavskou bránou → křižovatka",
+      "lat": 49.43205,
+      "lon": 15.225281,
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0852.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Nárožní dům u ulic Na Příkopech a Václava Petrů zanikl podle popisu archivní fotografie při rozšiřování křižovatky v 60. letech. Bod označuje blízkou bránu, nikoli doložené hranice domu.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní pohled z ulice · jen odkaz",
+          "datum": "kolem 1910",
+          "popis": "Nárožní dům ještě stojí. Tato karta nepřiřazuje domu jiné demolice v okolí brány.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0852.html",
+          "odkazText": "Otevřít archivní fotografii"
+        },
+        "dnes": {
+          "druh": "Dnešní ortofoto · ne fotografie z ulice",
+          "popis": "V pravé mapě lze prozkoumat dnešní dopravní prostor. Ověřenou dvojici uličních záběrů zatím nemáme. Samostatný archivní pohled z Příkopů před demolicemi v 70. letech ukazuje další domy, nikoli tentýž nárožní dům.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska8844.html",
+          "odkazText": "Doplňkový archivní pohled z Příkopů"
+        }
+      }
+    },
+    {
+      "id": "dekanska-zahrada-vankuv-domek",
+      "nazev": "Děkanská zahrada · Vaňkův domek",
+      "lat": 49.432,
+      "lon": 15.22,
+      "zdroj": "https://www.pelhrimovsko.cz/cz/zahradni-domek-v-dekanske-zahrade.htm",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Podle archivního popisu původní zahradní domek vyhořel v roce 1895. Děkan F. B. Vaněk nechal na jeho místě v roce 1933 vystavět nový ve stejném stylu. Nyní je v něm Vaňkův památník. Bod označuje zahradu orientačně.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotoreportáž · jen odkaz",
+          "datum": "1934",
+          "popis": "Fotoreportáž rok po stavbě nového domku. Nezachycuje dřevěný domek z 18. století.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/35mm/film35mm0015.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie zahrady · jiný výřez",
+          "datum": "1. 6. 2022",
+          "popis": "Děkanská zahrada se zahradním domkem; shoda stanoviště s dobovou fotoreportáží není ověřená.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov%2C_D%C4%9Bkansk%C3%A1_zahrada_s_domkem_F._B._Va%C5%88ka.jpg",
+          "odkazText": "Otevřít originál na Commons",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pelh%C5%99imov%2C_D%C4%9Bkansk%C3%A1_zahrada_s_domkem_F._B._Va%C5%88ka.jpg/960px-Pelh%C5%99imov%2C_D%C4%9Bkansk%C3%A1_zahrada_s_domkem_F._B._Va%C5%88ka.jpg",
+          "autor": "František Šťastný",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "solni-brana-a-hradby",
+      "nazev": "Solní brána · dochované cimbuří",
+      "lat": 49.430419,
+      "lon": 15.221503,
+      "zdroj": "https://www.archmap.cz/cs/ulice/7953",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "U průjezdu Solní brány zůstává zeď s cimbuřím a střílnami. Dobový snímek je složený ze dvou různých míst; k Solní bráně patří jen levá část. Bod označuje polohu novějšího fotoaparátu.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní snímek · jen odkaz",
+          "datum": "1929 · podle archivu",
+          "popis": "Vlevo zbytek hradeb u Solní brány; vpravo jiné místo, předbraní Rynárecké brány.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/desky/deska3952.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · jiný výřez",
+          "datum": "18. 3. 2010",
+          "autor": "Txllxt TxllxT",
+          "popis": "Pohled do průjezdu Solní brány z ulice Solní. Není ze stejného ověřeného stanoviště jako dobový detail.",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov_-_Soln%C3%AD_-_View_East_on_Soln%C3%AD_br%C3%A1na_1682.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Pelh%C5%99imov_-_Soln%C3%AD_-_View_East_on_Soln%C3%AD_br%C3%A1na_1682.jpg/960px-Pelh%C5%99imov_-_Soln%C3%AD_-_View_East_on_Soln%C3%AD_br%C3%A1na_1682.jpg",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "svatovitske-namesti",
+      "nazev": "Svatovítské náměstí · kostel a zvonice",
+      "lat": 49.432797,
+      "lon": 15.223569,
+      "zdroj": "https://www.pelhrimovsko.cz/cz/o-meste/50-let-mestske-pamatkove-rezervace/mestska-pamatkova-rezervace-8-dil.htm",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Městská série popisuje změny parku a průjezdu kolem kostela sv. Víta. Dobový archivní snímek sleduje zvonici s kostelem v pozadí, novější fotografie zachycuje samotný kostel.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní snímek · jen odkaz",
+          "datum": "kolem 1900",
+          "popis": "Zvonice pohledem ze Svatovítského náměstí, kostel za ní.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0251.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · jiný výřez",
+          "datum": "17. 9. 2014",
+          "autor": "Petr1888",
+          "popis": "Kostel sv. Víta ze Svatovítského náměstí, ne stejný výřez se zvonicí.",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Kostel_svat%C3%A9ho_V%C3%ADta_v_Pelh%C5%99imov%C4%9B_01.JPG",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kostel_svat%C3%A9ho_V%C3%ADta_v_Pelh%C5%99imov%C4%9B_01.JPG/960px-Kostel_svat%C3%A9ho_V%C3%ADta_v_Pelh%C5%99imov%C4%9B_01.JPG",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "strmechy-tolerancni-modlitebna",
+      "nazev": "Strměchy · toleranční modlitebna",
+      "lat": 49.444839,
+      "lon": 15.306178,
+      "zdroj": "https://pamatky.e-cirkev.cz/evangelicke-pamatky/pelhrimov-strmechy/",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Evangelická modlitebna nad obcí byla podle Českobratrské církve evangelické posvěcena v listopadu 1788. Dvě fotografie zachycují tutéž stavbu v odstupu více než 75 let. Nejde o geometricky zarovnaný pár.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie z archivu ČCE",
+          "datum": "7. 8. 1938",
+          "popis": "Historický pohled na modlitebnu ve Strměchách.",
+          "url": "https://commons.wikimedia.org/wiki/File:Strm%C4%9Bchy%2C_evangelick%C3%BD_kostel_%28Archiv_%C4%8CCE%29.jpg",
+          "obrazek": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Strm%C4%9Bchy%2C_evangelick%C3%BD_kostel_%28Archiv_%C4%8CCE%29.jpg",
+          "autor": "Ústřední archiv Českobratrské církve evangelické",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "odkazText": "Otevřít originál na Commons"
+        },
+        "dnes": {
+          "druh": "Novější fotografie z místa",
+          "datum": "2. 3. 2014",
+          "popis": "Dochovaná modlitebna. Přesná poloha obou fotoaparátů není porovnaná.",
+          "url": "https://commons.wikimedia.org/wiki/File:Strm%C4%9Bchy-kostel2014.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Strm%C4%9Bchy-kostel2014.jpg/960px-Strm%C4%9Bchy-kostel2014.jpg",
+          "autor": "Ben Skála, Benfoto",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "faruv-dum",
+      "nazev": "Fárův dům · kubistická přestavba",
+      "lat": 49.430787,
+      "lon": 15.22262,
+      "zdroj": "https://www.pelhrimovsko.cz/en/about-pelhrimov/sights-and-monuments/fara%C2%B4s-house.htm",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Dům čp. 13 dostal v letech 1913–1914 kubistickou podobu podle návrhu Pavla Janáka. Dobový snímek zachycuje už výsledek přestavby, ne předchozí barokní fasádu. Bod je na náměstí před domem.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní snímek · jen odkaz",
+          "datum": "1914 nebo později · podle archivu",
+          "popis": "Fárův dům v širším záběru náměstí po kubistické přestavbě.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0290.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · jiný výřez",
+          "datum": "18. 3. 2010",
+          "autor": "Txllxt TxllxT",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "popis": "Kubistické průčelí čp. 13 z náměstí.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov_-_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_-_View_SW_on_F%C3%A1r%C5%AFv_d%C5%AFm_-_Cubism_1913-14_by_Pavel_Jan%C3%A1k.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Pelh%C5%99imov_-_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_-_View_SW_on_F%C3%A1r%C5%AFv_d%C5%AFm_-_Cubism_1913-14_by_Pavel_Jan%C3%A1k.jpg/960px-Pelh%C5%99imov_-_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_-_View_SW_on_F%C3%A1r%C5%AFv_d%C5%AFm_-_Cubism_1913-14_by_Pavel_Jan%C3%A1k.jpg",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "srejnarovsky-dum",
+      "nazev": "Šrejnarovský dům · čp. 10",
+      "lat": 49.430976,
+      "lon": 15.222358,
+      "zdroj": "https://www.pelhrimovsko.cz/cz/o-meste/pamatky/srejnarovsky-dum-cp-10.htm",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Renesanční dům čp. 10 z roku 1614 nese jméno Kryštofa Šrejnara. Na archivním záběru tvoří skupinu se zámkem a kostelem; novější snímek ukazuje průčelí z náměstí.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní snímek · jen odkaz",
+          "datum": "datum neověřeno",
+          "popis": "Dům vlevo, za ním zámek pánů z Říčan, napravo kostel sv. Bartoloměje.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0406.html",
+          "odkazText": "Otevřít dobový snímek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · jiný výřez",
+          "datum": "18. 3. 2010",
+          "autor": "Txllxt TxllxT",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "popis": "Průčelí domu z Masarykova náměstí, ne stejný výřez jako archivní snímek.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov_-_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_-_View_West_on_%C5%A0rejnarovsk%C3%BD_d%C5%AFm_1614.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Pelh%C5%99imov_-_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_-_View_West_on_%C5%A0rejnarovsk%C3%BD_d%C5%AFm_1614.jpg/960px-Pelh%C5%99imov_-_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_-_View_West_on_%C5%A0rejnarovsk%C3%BD_d%C5%AFm_1614.jpg",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "kostelik-boziho-tela",
+      "nazev": "Zaniklý kostelík Božího Těla · směr Skrýšov",
+      "lat": 49.411776,
+      "lon": 15.230355,
+      "zdroj": "https://www.znicenekostely.cz/objekt/detail/12352",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "popis": "Gotický kostelík se hřbitovem na jih od Pelhřimova sloužil také obyvatelům Skrýšova. Kostel zbořili roku 1905. Bod označuje polohu uváděnou databází zaniklých kostelů, ne přesný archeologicky zaměřený půdorys.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · jen odkaz",
+          "datum": "před demolicí v roce 1905",
+          "popis": "Městské noviny reprodukují snímek kostelíka před zbořením. Přesné datum expozice neznáme.",
+          "url": "https://www.pelhrimovsko.cz/DATA/noviny_archiv/2008-07%20pro%20web.pdf#page=5",
+          "odkazText": "Otevřít historický pohled"
+        },
+        "dnes": {
+          "druh": "Novější fotografie pozemku · jen odkaz",
+          "datum": "červenec 2019",
+          "popis": "Milan Caha zdokumentoval místo zaniklého kostela a hřbitova. Fotografie neukazuje stojící stavbu ani prokazatelně stejné stanoviště.",
+          "url": "https://www.hrady.cz/kostel-boziho-tela-pelhrimov",
+          "odkazText": "Otevřít fotografii místa"
+        }
+      }
+    },
+    {
+      "id": "psince-autobusove-nadrazi",
+      "nazev": "Rybník Psince → autobusové nádraží",
+      "lat": 49.4257,
+      "lon": 15.22275,
+      "zdroj": "https://www.penoviny.cz/poutni-mista-pelhrimova-a-okoli-a-jejich-osudy/",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "popis": "Pelhřimovské noviny kladou zaniklý rybník Psince do prostoru dnešního autobusového nádraží. Bod ukazuje orientační polohu u autobusového areálu, nikoli hranici původní vodní plochy.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická zmínka · bez ověřené fotografie rybníka",
+          "datum": "rybník uváděn v souvislosti s rokem 1658",
+          "popis": "Městský článek spojuje původní břeh rybníka s místem božích muk u pozdější kaple. Datum zániku rybníka ani odpovídající snímek zde nedokládáme.",
+          "url": "https://www.penoviny.cz/poutni-mista-pelhrimova-a-okoli-a-jejich-osudy/",
+          "odkazText": "Otevřít městský článek"
+        },
+        "dnes": {
+          "druh": "Fotografie autobusového nádraží po přestavbě · jen odkaz",
+          "datum": "7. 5. 2009",
+          "popis": "Fotografie Romana Bezemka ukazuje nádraží už po zmenšení nástupišť a výstavbě supermarketu. Jde o datovaný novější doklad, ne o aktuální záběr z roku 2026.",
+          "url": "https://archiv.spvd.cz/index.php/pelhrimov",
+          "odkazText": "Otevřít dopravní fotodokumentaci"
+        }
+      }
+    },
+    {
+      "id": "stary-pelhrimov-kostel-sv-jana",
+      "nazev": "Starý Pelhřimov · kostel po požáru",
+      "lat": 49.4352,
+      "lon": 15.19655,
+      "zdroj": "https://pamatkovykatalog.cz/kostel-sv-jana-krtitele-692594",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Kostel sv. Jana Křtitele po požáru v roce 1930 obnovili. Dobový doklad ukazuje poškozený interiér; novější fotografie dokládá dochovanou stavbu zvenčí, nikoli stav interiéru.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie interiéru po požáru",
+          "datum": "1930",
+          "popis": "První snímek na straně 10 městských novin reprodukuje interiér po požáru. Nejasná práva: jen odkaz.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=31176&id_org=11891#page=10",
+          "odkazText": "Otevřít snímek interiéru"
+        },
+        "dnes": {
+          "druh": "Novější fotografie exteriéru",
+          "datum": "25. 4. 2015",
+          "popis": "Obnovený kostel zvenčí. Novější fotografie interiéru ze stejného pohledu nebyla ověřena.",
+          "url": "https://commons.wikimedia.org/wiki/File:Star%C3%BD_Pelh%C5%99imov%2C_kostel_01.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Star%C3%BD_Pelh%C5%99imov%2C_kostel_01.jpg/960px-Star%C3%BD_Pelh%C5%99imov%2C_kostel_01.jpg",
+          "autor": "Czeva",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "prostredni-mlyn-na-bele",
+      "nazev": "Prostřední mlýn · bývalé čp. 130 na Bělé",
+      "lat": 49.433222,
+      "lon": 15.224167,
+      "zdroj": "https://www.vodnimlyny.cz/mlyny/objekty/detail/7563-prostredni-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Prostřední mlýn je v Pelhřimově doložen roku 1453. Databáze vodních mlýnů jej eviduje jako zaniklý, přesto ještě nabízí východní uliční pohled z roku 2012. Přesný rok demolice neuvádíme.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Datované uliční zobrazení · jen odkaz",
+          "datum": "2012",
+          "popis": "Pohled od východu před zánikem, v galerii databáze; ortofoto a katastrální mapa dokládají polohu čp. 130.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/7563-prostredni-mlyn",
+          "odkazText": "Otevřít galerii a archivní mapy"
+        },
+        "dnes": {
+          "druh": "Místo zaniklého mlýna · bez ověřené fotografie z ulice",
+          "popis": "Pravá mapa ukazuje současné ortofoto na místě mlýna. Nedokládáme, že jakýkoli nový dům odpovídá původnímu půdorysu."
+        }
+      }
+    },
+    {
+      "id": "kaple-sv-anny",
+      "nazev": "Kaple sv. Anny · od poutní kaple k torzu",
+      "lat": 49.44336,
+      "lon": 15.23536,
+      "zdroj": "https://pamatkovykatalog.cz/kaple-sv-anny-704906",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Na archivní fotografii má kaple střechu s věžičkou. Zbytky střechy a věžičky byly v roce 1991 odstraněny. Novější fotografie ukazuje stav v roce 2012, nikoli výsledek později plánované obnovy.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie s věžičkou · jen odkaz",
+          "datum": "datum pořízení neověřeno",
+          "popis": "Městské noviny reprodukují historický pohled na kapli z archivu Muzea Vysočiny Pelhřimov.",
+          "url": "https://www.pelhrimovsko.cz/DATA/noviny_archiv/2008-07%20pro%20web.pdf#page=5",
+          "odkazText": "Otevřít dobový pohled"
+        },
+        "dnes": {
+          "druh": "Novější fotografie bez střechy",
+          "datum": "27. 7. 2012",
+          "popis": "Stav před novějšími plány obnovy. Prohlídka neposuzuje, jak kaple vypadá v roce 2026.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov_sv_Anna.JPG",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Pelh%C5%99imov_sv_Anna.JPG/960px-Pelh%C5%99imov_sv_Anna.JPG",
+          "autor": "Isolda11",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "odkazText": "Otevřít originál na Commons"
+        }
+      }
+    },
+    {
+      "id": "kulturni-dum-maj",
+      "nazev": "Závodní klub Agrostroje → kulturní dům Máj",
+      "lat": 49.429057,
+      "lon": 15.219591,
+      "zdroj": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=26674&id_org=11891#page=10",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Základní kámen položili roku 1966, Závodní klub ROH Máj otevřeli 25. října 1968. Z někdejšího závodního klubu se stal městský kulturní dům; novější dokumentace ukazuje malé a venkovní jeviště po obnově.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Městská kronika · stavba klubu",
+          "datum": "1966–1968",
+          "popis": "Textový doklad začátku stavby a data otevření. Přesně určený snímek ze stavby zatím nezobrazujeme.",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-60-lety-rok-1966/",
+          "odkazText": "Otevřít městskou kroniku"
+        },
+        "dnes": {
+          "druh": "Novější video · malá a venkovní scéna",
+          "datum": "květen 2022",
+          "popis": "Prohlídka po otevření zrekonstruované malé scény a nové venkovní scény. Není záběrem odpovídajícím historickému pohledu.",
+          "url": "https://www.youtube.com/watch?v=E1qJSUyqrDc",
+          "odkazText": "Pustit prohlídku scén"
+        }
+      }
+    },
+    {
+      "id": "linhartuv-dum",
+      "nazev": "Staré domy u brány → Linhartův dům",
+      "lat": 49.429406,
+      "lon": 15.223466,
+      "zdroj": "https://www.pamatkovykatalog.cz/linhartuv-dum-13831403",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "popis": "Domy u Rynárecké brány zbourali roku 1911. Na nároží Tylovy, Nádražní a Příkopů stojí secesní dům čp. 836, postavený v letech 1911–1912 podle projektu Ladislava Novotného.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · domy před zbořením",
+          "datum": "před rokem 1911",
+          "popis": "Pohled z Nádražní k Rynárecké bráně; měněné domy vlevo. Přesný rok pořízení není ověřený.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/skatule1/diacek0037.html",
+          "odkazText": "Otevřít archivní fotografii"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · sestavené panorama",
+          "datum": "18. 3. 2010",
+          "popis": "Secesní dům z jiného stanoviště; jde o složení více snímků, ne překryv historické fotografie.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov_-_Tylova_-_ICE_Photocompilation_Viewing_from_South_to_WSW_on_Linhart%C5%AFv_d%C5%AFm_1911_by_Ladislav_Novotn%C3%BD.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Pelh%C5%99imov_-_Tylova_-_ICE_Photocompilation_Viewing_from_South_to_WSW_on_Linhart%C5%AFv_d%C5%AFm_1911_by_Ladislav_Novotn%C3%BD.jpg/960px-Pelh%C5%99imov_-_Tylova_-_ICE_Photocompilation_Viewing_from_South_to_WSW_on_Linhart%C5%AFv_d%C5%AFm_1911_by_Ladislav_Novotn%C3%BD.jpg",
+          "autor": "Txllxt TxllxT",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "kalvarie",
+      "nazev": "Kalvárie → obnovená kaple sv. Kříže",
+      "lat": 49.429768,
+      "lon": 15.218959,
+      "zdroj": "https://www.pelhrimovsko.cz/data/noviny_archiv/2015-18pw.pdf#page=1",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "popis": "Na místě barokní kaple Božího hrobu z roku 1671 byla v letech 1883–1886 postavena novogotická Kalvárie. Po chátrání a převodu na město se po obnově roku 2015 otevřela jako společenská síň. Oba snímky ukazují novější novogotickou stavbu, nikoliv barokní předchůdkyni.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Fotografie · před městskou obnovou",
+          "datum": "18. 8. 2009",
+          "popis": "Stav před převzetím městem a revitalizací. Snímek původní barokní kaple zde nemáme.",
+          "url": "https://commons.wikimedia.org/wiki/File:Kaple_Kalv%C3%A1rie_-_kostel_sv._K%C5%99%C3%AD%C5%BEe%2C_Pelh%C5%99imov.JPG",
+          "obrazek": "https://upload.wikimedia.org/wikipedia/commons/4/42/Kaple_Kalv%C3%A1rie_-_kostel_sv._K%C5%99%C3%AD%C5%BEe%2C_Pelh%C5%99imov.JPG",
+          "autor": "Honajz",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "dnes": {
+          "druh": "Fotografie · během roku znovuotevření",
+          "datum": "27. 8. 2015",
+          "popis": "Stejná kaple v roce dokončení obnovy, před říjnovým znovuotevřením; jiný záběr.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov-kaple-svK%C5%99%C3%AD%C5%BEe--kalv%C3%A1rie2015.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Pelh%C5%99imov-kaple-svK%C5%99%C3%AD%C5%BEe--kalv%C3%A1rie2015.jpg/960px-Pelh%C5%99imov-kaple-svK%C5%99%C3%AD%C5%BEe--kalv%C3%A1rie2015.jpg",
+          "autor": "Ben Skála, Benfoto",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
+      "id": "juhnova-veduta",
+      "nazev": "Pelhřimov kolem roku 1812 · Juhnova veduta",
+      "lat": 49.431397,
+      "lon": 15.223389,
+      "zdroj": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/28146/Pelhrimov.pdf?sequence=1#page=12",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "popis": "Vojtěch Benedikt Juhn zachytil Pelhřimov od východu. Bod na mapě označuje zobrazené centrum, nikoliv stanoviště autora. Výchozí historická mapa je z let 1842–1852, ne z roku 1812.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Veduta · výtvarné dílo, nikoliv fotografie",
+          "datum": "kolem roku 1812",
+          "popis": "Pohled na městské věže a zástavbu. Vyobrazení není dokladem přesných proporcí ani místa, odkud se autor díval.",
+          "url": "https://commons.wikimedia.org/wiki/File:Juhnova_veduta_Pelh%C5%99imova.jpg",
+          "obrazek": "https://upload.wikimedia.org/wikipedia/commons/4/46/Juhnova_veduta_Pelh%C5%99imova.jpg",
+          "autor": "Vojtěch Benedikt Juhn",
+          "licence": "Public Domain",
+          "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        "dnes": {
+          "druh": "Současná mapa · historické centrum",
+          "popis": "Dnešní půdorys centra najdete vpravo. Ověřený snímek ze shodného stanoviště nemáme."
+        }
+      }
+    },
+    {
+      "id": "nemocnice-1903",
+      "nazev": "Nemocnice z roku 1903 → dnešní areál",
+      "lat": 49.433513,
+      "lon": 15.229845,
+      "zdroj": "https://www.hospital-pe.cz/historie",
+      "popis": "Nová okresní nemocnice byla otevřena roku 1903. Původní zařízení mělo 64 lůžek a dalších 16 v infekčním pavilonu; mapa dnes ukazuje rozlehlejší areál. Bod označuje dnešní oficiální adresu, ne ověřený půdorys prvního pavilonu.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · první areál",
+          "datum": "1904",
+          "popis": "Snímek v jubilejním almanachu nemocnice. Nezaměňovat s provizorním provozem v bývalé chlapecké škole.",
+          "url": "https://www.hospital-pe.cz/file.php?nid=19023&oid=8230828#page=6",
+          "odkazText": "Otevřít snímek v almanachu"
+        },
+        "dnes": {
+          "druh": "Novější dokumentace · současný areál",
+          "datum": "2026",
+          "popis": "Nemocnice představuje orientační systém a rozmístění pavilonů; nejde o srovnatelný pozemní záběr z roku 1904.",
+          "url": "https://www.hospital-pe.cz/aktuality/nova-interaktivni-mapa-arealu-orientace-v-nemocnici-snadno-a-rychle",
+          "odkazText": "Otevřít novou mapu areálu"
+        }
+      }
+    },
+    {
+      "id": "skolni-tyrse",
+      "nazev": "Zástavba u Školní a Tyrše → parkoviště",
+      "lat": 49.43204,
+      "lon": 15.22176,
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5704.html",
+      "popis": "Archivní popis spojuje pravou stranu snímku s domy zbouranými v sedmdesátých letech. Bod ukazuje novější parkovací plochu u OD Vysočina, nikoli přesný půdorys původních domů ani neověřené místo hospody U Bučků.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · původní zástavba",
+          "datum": "před demolicí v 70. letech",
+          "popis": "Vlevo dům na nároží Školní a Tyršovy; srovnávaná zástavba je podle archivu vpravo. Přesný rok neověřen.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5704.html",
+          "odkazText": "Otevřít archivní záběr nároží"
+        },
+        "dnes": {
+          "druh": "Současná mapa · parkovací plocha",
+          "popis": "V mapě lze dohledat parkování u OD. Ověřenou fotografii ze stejného stanoviště zatím nemáme.",
+          "url": "https://www.openstreetmap.org/way/98456671",
+          "odkazText": "Otevřít mapu parkoviště"
+        }
+      }
+    },
+    {
+      "id": "janakova-vila",
+      "nazev": "Strachovská · Drechselova (Janákova) vila",
+      "lat": 49.431428,
+      "lon": 15.218356,
+      "zdroj": "https://pamatkovykatalog.cz/janakova-vila-673169",
+      "popis": "Kubistickou vilu ve Strachovské ulici čp. 331 navrhl Pavel Janák pro Jana Drechsela. Historický negativ a novější snímek zachycují tutéž stavbu.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · Drechselova vila",
+          "datum": "po stavbě v letech 1912–1913, přesný rok neověřen",
+          "popis": "Skleněný negativ Josefa Jindřicha Šechtla; otevřený odkaz na archiv, bez převzetí náhledu.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/desky/deska9401.html",
+          "odkazText": "Otevřít archivní fotografii",
+          "autor": "Josef Jindřich Šechtl"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · kubistická fasáda",
+          "datum": "17. 9. 2014",
+          "popis": "Fasáda téže vily, shodné stanoviště s archivem není doložené.",
+          "url": "https://commons.wikimedia.org/wiki/File:Jan%C3%A1kova_vila_v_Pelh%C5%99imov%C4%9B_03.JPG",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Jan%C3%A1kova_vila_v_Pelh%C5%99imov%C4%9B_03.JPG/960px-Jan%C3%A1kova_vila_v_Pelh%C5%99imov%C4%9B_03.JPG",
+          "autor": "Petr1888",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "hotel-rekrea",
+      "nazev": "Hotel Rekrea → City Center Pelhřimov",
+      "lat": 49.432362,
+      "lon": 15.228002,
+      "zdroj": "https://www.fa.cvut.cz/galerie/diplomove-prace/2020-0-adela-pelhrimov-urbanisticka-studie-85359/f5-dp-2020-seflova-adela-priloha-portfolio_dvojstranky.pdf#page=35",
+      "popis": "Stavba hotelu v letech 1976–1983 znamenala podle urbanistické studie přestavbu dříve zastavěného místa. Bývalý hotel na dnešní adrese Slovanského bratrství 2445 nyní slouží mj. dlouhodobému bydlení.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · stavba hotelu",
+          "datum": "1976–1983 (období stavby)",
+          "popis": "Snímky rozestavěného hotelu v městských novinách. Nezaměňovat za fotografii dřívější zástavby.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=43307&id_org=11891#page=10",
+          "odkazText": "Otevřít stavební fotografie"
+        },
+        "dnes": {
+          "druh": "Novější prezentace · obytná budova",
+          "popis": "Aktuální prezentace stejného domu s průčelím a nabídkou dlouhodobého pronájmu. Rok pořízení záběrů a stejné stanoviště nejsou ověřené.",
+          "url": "https://www.citypelhrimov.cz/",
+          "odkazText": "Otevřít City Center a video"
+        }
+      }
+    },
+    {
+      "id": "posta-knihovna",
+      "nazev": "Bývalá pošta → městská knihovna",
+      "lat": 49.429458,
+      "lon": 15.222142,
+      "zdroj": "https://www.knih-pe.cz/knihovna/o-nas/historie-knihovny.html",
+      "popis": "Knihovna se přestěhovala do zrekonstruované bývalé pošty v Jirsíkově ulici čp. 841 koncem roku 2001 a pro čtenáře otevřela v únoru 2002. Sousední dívčí škola je odlišný objekt, zachycený na stejném negativu.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · dívčí škola a pošta",
+          "datum": "20. století, přesný rok neověřen",
+          "popis": "Skleněný negativ Josefa Jindřicha Šechtla zachycuje dvojici sousedních budov.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/desky/deska9395.html",
+          "odkazText": "Otevřít fotografii školy a pošty",
+          "autor": "Josef Jindřich Šechtl"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · městská knihovna",
+          "popis": "Knihovna zveřejňuje vlastní fotogalerii prostor; datum snímků a shodný vnější pohled nejsou doložené.",
+          "url": "https://www.knih-pe.cz/fotogalerie.html",
+          "odkazText": "Otevřít galerii knihovny"
+        }
+      }
+    },
+    {
+      "id": "mestske-sady-na-obci",
+      "nazev": "Městské sady a Na Obci · pohled přes Bělou",
+      "lat": 49.433617,
+      "lon": 15.2221,
+      "zdroj": "https://www.vysocinatourism.cz/images/stories/Marketing/Propagacni-materialy/Turisticke_brozury/108_KV_NAUCNE_STEZKY_2009.pdf#page=38",
+      "popis": "Sady vznikaly v okolí soukenického rybníka. Vývoj parku zahrnoval zavezení rybníka a úpravu Bělé; dnes parkem vede naučná stezka. Bod označuje začátek stezky, nikoliv někdejší hladinu či přesné stanoviště fotografa.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · městské sady v popředí",
+          "datum": "počátek 20. století",
+          "popis": "Pohled od silnice na Humpolec. Archiv uvádí 1905 a v popisu kolem roku 1910; přesný rok není jistý.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/skatule1/diacek0036.html",
+          "odkazText": "Otevřít historický pohled"
+        },
+        "dnes": {
+          "druh": "Současný park · naučná stezka",
+          "popis": "Městská stránka zachycuje trasu a dnešní využití. Novější fotografie ze stejného stanoviště není ověřená.",
+          "url": "https://www.pelhrimovsko.cz/cz/co-v-pelhrimove/mestske-sady.htm",
+          "odkazText": "Otevřít naučnou stezku"
+        }
+      }
+    },
+    {
+      "id": "skrysov",
+      "nazev": "Skrýšov · starší půdorys vsi a novější pohled",
+      "lat": 49.413235,
+      "lon": 15.241298,
+      "zdroj": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=18996&id_org=11891#page=4",
+      "popis": "Městský přehled připomíná první písemnou zmínku z roku 1379, samostatnost v letech 1909–1976 a obnovu kapličky přibližně v roce 2005. Bod označuje polohu fotografa novějšího snímku, nikoli místo kapličky.",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická mapa · II. vojenské mapování",
+          "datum": "1842–1852",
+          "popis": "Srovnávat lze polohu vsi a okolí. Doložený historický snímek ze shodného stanoviště zatím nemáme; odkaz vede pouze na městský historický přehled.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=18996&id_org=11891#page=4",
+          "odkazText": "Otevřít městský přehled"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · Skrýšov",
+          "datum": "3. 10. 2016",
+          "popis": "Pohled do Skrýšova směrem přibližně k jihovýchodu.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov%2C_Skr%C3%BD%C5%A1ov.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Pelh%C5%99imov%2C_Skr%C3%BD%C5%A1ov.jpg/960px-Pelh%C5%99imov%2C_Skr%C3%BD%C5%A1ov.jpg",
+          "autor": "Pavel Hrdlička, Wikipedie",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "solnice-divadlo",
+      "nazev": "Solnice → Národní dům a divadlo",
+      "lat": 49.430731,
+      "lon": 15.221562,
+      "zdroj": "https://www.pelhrimovsko.cz/cz/o-meste/pamatky/divadlo-lubomira-lipskeho.htm",
+      "popis": "Sklad soli vznikl v roce 1707. Po požáru 1766 přestal sloužit původnímu účelu; z objektu vznikl v letech 1895–1896 Národní dům s divadlem. To od roku 2016 nese jméno Lubomíra Lipského.",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historický doklad · solnice a přestavba",
+          "datum": "1707–1896",
+          "popis": "Historický popis stavební proměny, nikoli fotografie původní solnice.",
+          "url": "https://archmap.cz/cs/objekt/18047",
+          "odkazText": "Otevřít architektonický atlas"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · budova divadla",
+          "datum": "2. 8. 2011",
+          "popis": "Budova divadla v Solní ulici ještě před přejmenováním v roce 2016. Číslo 1896 v názvu souboru označuje stavbu, ne pořízení snímku.",
+          "url": "https://commons.wikimedia.org/wiki/File:Neoklacisistn%C3%AD_m%C4%9Bstsk%C3%A9_divadlo_z_roku_1896.JPG",
+          "obrazek": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Neoklacisistn%C3%AD_m%C4%9Bstsk%C3%A9_divadlo_z_roku_1896.JPG",
+          "autor": "MZVP165",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
+      "id": "zamek-muzeum",
+      "nazev": "Sídlo Říčanských → radnice, soud a muzeum",
+      "lat": 49.4307377,
+      "lon": 15.2218028,
+      "zdroj": "https://www.muzeumpe.cz/zamek/",
+      "popis": "Panský dům vznikal na místě dvou měšťanských domů. Od roku 1582 zde sídlila městská rada, později okresní soud; dnes budovu na Masarykově náměstí čp. 12 využívá Muzeum Vysočiny.",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní reprodukce · zámek a šatlava",
+          "datum": "kolem roku 1910",
+          "popis": "Vlevo někdejší zámek, vpravo městská šatlava. Autor snímku není určen.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/desky/deska7818.html",
+          "odkazText": "Otevřít archivní reprodukci"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · průčelí muzea",
+          "datum": "publikováno v roce 2017",
+          "popis": "Kraj zveřejnil barevný pohled na průčelí z náměstí. Rok pořízení ani shoda úhlu se starým snímkem nejsou potvrzené.",
+          "url": "https://www.vysocinatourism.cz/images/stories/Marketing/Propagacni-materialy/e-noviny/e-turisticke-noviny-leto-2017.pdf#page=31",
+          "odkazText": "Otevřít fotografii na straně 31"
+        }
+      }
+    },
+    {
+      "id": "okresni-soud-veznice",
+      "nazev": "Okresní soud a věznice · pozdější nástavba",
+      "lat": 49.4288873,
+      "lon": 15.2209113,
+      "zdroj": "https://www.vs.gov.cz/media/organizacni-jednotky/generalni-reditelstvi/informacni-servis/historicka-penologie/2024/hp-01-24-web-od.pdf#page=24",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Soud se roku 1907 přesunul ze staré budovy zámku do nové budovy s věznicí. Fotografie krátce po dokončení ještě nezachycuje nástavbu z dvacátých let. Soud dnes sídlí na adrese třída Legií 876.",
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · krátce po dokončení",
+          "datum": "1907",
+          "popis": "Podle archivního popisu je budova ještě bez nástavby a ulici před ní zatím neosvětlují pozdější lampy.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/desky/deska6155.html",
+          "odkazText": "Otevřít fotografii z roku 1907"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · pozdější podoba soudu",
+          "datum": "publikováno v roce 2024",
+          "popis": "Vyobrazení současného stavu v časopise Vězeňské služby. Samotné datum snímku ani stejné stanoviště zdroj neuvádí.",
+          "url": "https://www.vs.gov.cz/media/organizacni-jednotky/generalni-reditelstvi/informacni-servis/historicka-penologie/2024/hp-01-24-web-od.pdf#page=24",
+          "odkazText": "Otevřít fotografii v Historické penologii"
+        }
+      }
+    },
+    {
+      "id": "pivovar-na-hradisti",
+      "nazev": "Nový pivovar Na Hradišti → Poutník",
+      "lat": 49.430551,
+      "lon": 15.220544,
+      "zdroj": "https://pivovarpelhrimov.cz/historie/",
+      "popis": "Výstavba pivovaru Na Hradišti začala roku 1898 a vařit se tu začalo koncem roku 1899. Jde o jiný areál než zbouraný starý pivovar za radnicí.",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní vyobrazení · vznik pivovaru",
+          "datum": "výstavba 1898–1899, rok snímku neurčen",
+          "popis": "Oficiální historie uvádí vyobrazení stavby a starého dvora. Jednotlivé snímky nejsou datované; nelze je překrývat s dnešním záběrem.",
+          "url": "https://pivovarpelhrimov.cz/historie/",
+          "odkazText": "Otevřít historii a archivní vyobrazení"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · provoz pivovaru",
+          "datum": "prosinec 2024",
+          "popis": "Školní exkurze ve fungujícím pivovaru. Jde o dokumentaci areálu a provozu, ne o shodný pohled na starý dvůr.",
+          "url": "https://www.cza-hu.cz/exkurze-do-pivovaru-poutnik/",
+          "odkazText": "Otevřít fotodokumentaci exkurze"
+        }
+      }
+    },
+    {
+      "id": "herrmann-fleischl",
+      "nazev": "Perleťářský dům Herrmann a Fleischl",
+      "lat": 49.4278183,
+      "lon": 15.2253842,
+      "zdroj": "https://iispp.npu.cz/mis_local/downloadDocument.htm?hash=1d2a639abafb273f8df2ca8be2e7c142&userid=anonymous#page=1",
+      "popis": "Kanceláře a sklady perleťářské firmy stojí na rohu Nádražní a Křemešnické. Později zde vznikla mechanická tkalcovna a střechu pozměnila nástavba. Obchodní dům čp. 823 není Vodrážkův mlýn, v němž firma vyráběla knoflíky.",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · obchodní dům před úpravou střechy",
+          "datum": "1914",
+          "popis": "Archiv datuje skleněný negativ rokem 1914; záběr ukazuje horní část obchodního domu, nikoliv továrnu u Bělé.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska5777.html",
+          "odkazText": "Otevřít snímek z roku 1914"
+        },
+        "dnes": {
+          "druh": "Novější dokumentace · změny fasády a střechy",
+          "popis": "Památkový průzkum dokládá pásový vikýř na místě čtyř původních vikýřů a výměnu oken. Fotodokumentace není vydávána za aktuální snímek.",
+          "url": "https://iispp.npu.cz/mis_local/downloadDocument.htm?hash=1d2a639abafb273f8df2ca8be2e7c142&userid=anonymous#page=7",
+          "odkazText": "Otevřít fotografie památkového průzkumu"
+        }
+      }
+    },
+    {
+      "id": "divci-skola-obchodni-akademie",
+      "nazev": "Komenského dívčí školy → obchodní akademie",
+      "lat": 49.4294319,
+      "lon": 15.2212936,
+      "zdroj": "https://www.gyoa.cz/data/cf4/000534_000928.pdf#page=12",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Někdejší obecnou a měšťanskou dívčí školu v Jirsíkově ulici čp. 875 později využila obchodní akademie. Nejde o bývalé gymnázium v Růžové ani o vedlejší bývalou poštu čp. 841, dnes knihovnu.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · dívčí obecná a měšťanská škola",
+          "datum": "kolem roku 1910",
+          "popis": "Dobový záběr z archivní evidence Šechtl a Voseček, bez převzetí náhledu.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska0849.html",
+          "odkazText": "Otevřít archivní fotografii"
+        },
+        "dnes": {
+          "druh": "Novější doložení využití · školní budova",
+          "popis": "Kraj označuje čp. 875 jako výukovou budovu obchodní akademie; ověřený novější pozemní záběr zatím nezobrazujeme.",
+          "url": "https://smlouvy.gov.cz/smlouva/soubor/6821340/KUJIP018L1X6.pdf#page=53",
+          "odkazText": "Otevřít identifikaci školní budovy"
+        }
+      }
+    },
+    {
+      "id": "chvojnov-kostel",
+      "nazev": "Chvojnov · kostel Nanebevzetí Panny Marie",
+      "lat": 49.460681,
+      "lon": 15.27747,
+      "zdroj": "https://farnost-chvojnov.cz/",
+      "popis": "Starý soupis zachycuje chvojnovský kostel ještě s jehlancovou střechou věže; novější snímek dovoluje porovnat její pozdější sedlové zakončení. Přesné datum této změny zatím neuvádíme.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · kostel a věž",
+          "datum": "publikováno v roce 1903",
+          "popis": "Obr. 78 Soukupova soupisu (tištěná strana 62). Přesný okamžik snímku ani autor neurčeny.",
+          "url": "https://repozytorium.biblos.pk.edu.pl/redo/resources/37626/file/scans/DEFAULT/OCR_rezultaty/100000301131_A_v1_200dpi_q60.pdf#page=75",
+          "odkazText": "Otevřít obr. 78 v soupisu z roku 1903"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · týž kostel",
+          "datum": "publikováno v roce 2025",
+          "popis": "V průvodci KČT je přímo označený snímek téhož farního kostela; stanoviště snímků není ověřeno.",
+          "url": "https://vyvoj.kct-cerinek.cz/wp-content/uploads/2025/04/35_Pochod_ke_Dni_Zeme.pdf#page=7",
+          "odkazText": "Otevřít fotografii v průvodci KČT"
+        }
+      }
+    },
+    {
+      "id": "atelier-solni",
+      "nazev": "Fotoateliér Šechtl–Voseček → kavárna",
+      "lat": 49.431634,
+      "lon": 15.221895,
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm2784.html",
+      "popis": "V prostoru u hradební zdi vznikl roku 1925 fotografický ateliér. Archiv jej výslovně ztotožňuje s dnešní kavárnou v Solní ulici čp. 419.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · původní fotoateliér",
+          "datum": "rok pořízení neurčen",
+          "popis": "Snímek z archivního cyklu Procházka Pelhřimovem k atelieru. Rok 1925 označuje stavbu, nikoliv pořízení filmu.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm2784.html",
+          "odkazText": "Otevřít dobový snímek ateliéru"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · kavárna v ateliéru",
+          "popis": "Fotografie zveřejnil současný provozovatel. Nejde o přesné opakování archivního záběru; datum pořízení není uvedené.",
+          "url": "https://www.kavarna-atelier.cz/",
+          "odkazText": "Otevřít fotografie kavárny"
+        }
+      }
+    },
+    {
+      "id": "lesni-pole",
+      "nazev": "Žně na kraji města → zástavba v Lesní",
+      "lat": 49.43721,
+      "lon": 15.22206,
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/desky/deska5463.html",
+      "popis": "Archivní fotografie zachytila žně v prostoru pozdějšího státního statku a současné Lesní ulice. Bod je orientační v dnešní ulici, nikoli odhad pozice fotoaparátu nebo hranice pole.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · zemědělské práce",
+          "datum": "1926",
+          "popis": "Dnešní Pražskou silnici archiv v záběru identifikuje vpravo mezi stromy.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/desky/deska5463.html",
+          "odkazText": "Otevřít snímek žní"
+        },
+        "dnes": {
+          "druh": "Dnešní ortofoto · zástavba v Lesní",
+          "popis": "V pravé mapě je současná zástavba. Pozemní snímek ze shodného stanoviště nemáme."
+        }
+      }
+    },
+    {
+      "id": "sokol-prazska-policie",
+      "nazev": "Sokolské hřiště na Pražské → areál policie",
+      "lat": 49.434542,
+      "lon": 15.221437,
+      "zdroj": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=48273&id_org=11891#page=5",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Městská historická rubrika identifikuje někdejší sokolské hřiště na Pražské jako prostor dnešní policie. Bod označuje úředně doloženou adresu Pražská 1738, nikoli hranice bývalého hřiště nebo postavení fotografa.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie výstaviště na cvičišti",
+          "datum": "Krajinská výstava 1926; datum záběru v archivu nevyplněno",
+          "popis": "Digitální archiv popisuje výstaviště vybudované přímo na sokolském cvičišti u Pražské silnice. Popis je podepsaný R. Čechem; fotograf není bezpečně určený.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/fotografie/foto0803.html",
+          "odkazText": "Otevřít archivní záběr výstaviště"
+        },
+        "dnes": {
+          "druh": "Dnešní ortofoto a ověřená adresa",
+          "popis": "Pravá mapa ukazuje zastavěný prostor. Nejde o současný pozemní snímek ze shodného místa.",
+          "url": "https://policie.gov.cz/kontakty-pelhrimov",
+          "odkazText": "Ověřit dnešní adresu Policie ČR"
+        }
+      }
+    },
+    {
+      "id": "kaplicka-na-obci",
+      "nazev": "Kaplička a dřevěná lávka u Bělé → upravený tok",
+      "lat": 49.433607,
+      "lon": 15.225658,
+      "zdroj": "https://www.znicenekostely.cz/objekt/detail/19913?limit=100&offset=72&page=64",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "popis": "Kaplička sv. Jana Nepomuckého byla po vichřici obnovena roku 1848 a zbořena v roce 1925 při regulaci Bělé. Její původní stáří ani osud sochy nejsou doložené. Bod přibližně označuje místo u dnešního přechodu z ulice V. B. Juhna do lokality Na Obci, nikoli půdorys kapličky; nejde o Kamenný most.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · kaplička a neregulovaná Bělá",
+          "datum": "před zbořením roku 1925",
+          "popis": "Muzejní snímek zachycuje dřevěnou lávku přes neregulovanou řeku a kapličku. Datum pořízení není upřesněné.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=48273&id_org=11891#page=5",
+          "odkazText": "Otevřít fotografii na straně 5"
+        },
+        "dnes": {
+          "druh": "Dnešní ortofoto · upravený tok Bělé",
+          "popis": "Současný přechod a okolí lze prohlédnout v pravé mapě. Ověřený pozemní snímek ze shodného místa nemáme."
+        }
+      }
+    },
+    {
+      "id": "sporitelna-palackeho",
+      "nazev": "Městská spořitelna po přestavbě → Komerční banka",
+      "lat": 49.4312354,
+      "lon": 15.2236868,
+      "zdroj": "https://pamatkovykatalog.cz/mestska-sporitelna-dnes-komercni-banka-a-s-20674273",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Spořitelna v Palackého ulici prošla funkcionalistickou přestavbou roku 1928. Stavbu na adrese Palackého 77 dnes využívá Komerční banka. Bod ukazuje budovu, nikoli stanoviště fotografie u brány.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · Palackého po přestavbě",
+          "datum": "po roce 1928, přesný rok neurčen",
+          "popis": "Průhled z Jihlavské brány, podle archivního popisu je přestavěná spořitelna uprostřed.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm2778.html",
+          "odkazText": "Otevřít dobový pohled"
+        },
+        "dnes": {
+          "druh": "Současný stav · doložená bankovní pobočka",
+          "popis": "Památkový katalog a banka označují stejný objekt; párová uliční fotografie zde není.",
+          "url": "https://www.kb.cz/cs/pobocky-a-bankomaty/pobocky/pelhrimov-palackeho",
+          "odkazText": "Otevřít dnešní adresu pobočky"
+        }
+      }
+    },
+    {
+      "id": "na-vysluni-historicky-pohled",
+      "nazev": "Pelhřimov od dnešní ulice Na Výsluní",
+      "lat": 49.43035,
+      "lon": 15.22857,
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0249.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Archiv lokalizuje staré panorama do prostoru dnešní ulice Na Výsluní. Bod pouze vymezuje oblast v ulici, nikoli přesné stanoviště či pozdější půdorys.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní panorama · město při pohledu zvenčí",
+          "datum": "kolem roku 1910",
+          "popis": "Přibližné datování podle popisu v archivu; přesný rok, výška a místo kamery nejsou doložené.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0249.html",
+          "odkazText": "Otevřít archivní panorama"
+        },
+        "dnes": {
+          "druh": "Současná mapa · struktura zástavby",
+          "popis": "V pravé mapě lze prozkoumat dnešní zástavbu mezi ulicí Na Výsluní a historickým centrem. Ověřený pozemní protějšek nemáme."
+        }
+      }
+    },
+    {
+      "id": "masarykovy-skoly-gymnazium",
+      "nazev": "Masarykovy chlapecké školy → současné gymnázium",
+      "lat": 49.428905,
+      "lon": 15.221569,
+      "zdroj": "https://www.gyoa.cz/data/cf4/000534_000928.pdf#page=12",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "popis": "Budova Masarykových škol v Jirsíkově čp. 244 sloužila chlapeckým školám i živnostenské výuce, dnes tu sídlí gymnázium. Nejde o původní gymnázium v Růžové ani bývalou dívčí školu čp. 875.",
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní obrazový doklad · školní budova",
+          "datum": "nové školy otevřeny roku 1926",
+          "popis": "Školní publikace ukazuje historický letecký pohled na školu a její okolí; přesný rok snímku zde neuvádíme. Šikmý letecký záběr není fotka pořízená z ulice.",
+          "url": "https://www.gyoa.cz/data/cf4/000534_000928.pdf#page=12",
+          "odkazText": "Otevřít školní publikaci na straně 12"
+        },
+        "dnes": {
+          "druh": "Současná mapa · dnešní budova gymnázia",
+          "popis": "Kraj na stejné adrese eviduje dnešní sídlo gymnázia a obchodní akademie; protějšek z přesně stejné letecké polohy nemáme.",
+          "url": "https://extranet.kr-vysocina.cz/rejstrik-organizaci/detail/40",
+          "odkazText": "Otevřít krajský záznam školy"
+        }
+      }
+    },
+    {
+      "id": "hotel-prochazka-zalozna",
+      "nazev": "Hotel Procházka → záložna a Česká spořitelna",
+      "lat": 49.43056,
+      "lon": 15.22371,
+      "zdroj": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-30-lety-rok-1994-2-dil/",
+      "popis": "Hotel Procházka, dříve Jančík, ustoupil budově hospodářské záložny. Česká spořitelna v ní v roce 1994 zahájila provoz po rekonstrukci. Jde o Masarykovo náměstí čp. 30, nikoli o bývalou městskou spořitelnu v Palackého.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie · hotel před zbouráním",
+          "datum": "před stavbou záložny, přesný rok neurčen",
+          "popis": "Časopis Čtenář na straně 25 přináší fotografii hotelu pod historickým názvem Procháska (dříve Jančík).",
+          "url": "https://www.knihovnakladno.cz/en/ctenar/stahnout-pdf/191#page=25",
+          "odkazText": "Otevřít archivní fotografii hotelu"
+        },
+        "dnes": {
+          "druh": "Novější doložení využití · pobočka na náměstí",
+          "popis": "Městská kronika doložila otevření po rekonstrukci. Ověřený současný pozemní záběr z místa dobové fotografie zde nemáme.",
+          "url": "https://www.kurzy.cz/banky/ceska-sporitelna/pobocky/pelhrimov/masarykovo-namesti/30",
+          "odkazText": "Otevřít záznam pobočky"
+        }
+      }
+    },
+    {
+      "id": "altenhoferovsky-dum",
+      "nazev": "Altenhoferovský dům · bývalá škola",
+      "lat": 49.4317306,
+      "lon": 15.2228872,
+      "zdroj": "https://www.pelhrimovsko.cz/data/Propaga%C4%8Dn%C3%AD%20dokumenty/stezka_po_stavebnich_slozich.pdf#page=2",
+      "popis": "Čp. 56 ve Školní vzniklo oddělením zadního traktu dnešní radnice po roce 1662. Matěj Altenhofer dům v roce 1763 odkázal městu pro školu. Objekt dosud stojí, aktuální využití karta netvrdí.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · Altenhoferovský dům",
+          "datum": "rok pořízení neurčen",
+          "popis": "Archivní snímek identifikuje dům ve Školní ulici. Není vydáván za snímek z doby, kdy v domě fungovala škola.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5723.html",
+          "odkazText": "Otevřít archivní fotografii"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · stejný dům čp. 56",
+          "popis": "Fotografie dochovaného domu; shodné stanoviště s archivním záběrem ani rok pořízení nejsou ověřené.",
+          "url": "https://www.hrady.cz/palac-dum-altenhoferovsky-dum",
+          "odkazText": "Otevřít fotografii a historii domu"
+        }
+      }
+    },
+    {
+      "id": "kaple-panny-marie-bolestne",
+      "nazev": "Kaple Panny Marie Bolestné · někdejší poutní areál",
+      "lat": 49.4265084,
+      "lon": 15.2247119,
+      "zdroj": "https://www.penoviny.cz/poutni-mista-pelhrimova-a-okoli-a-jejich-osudy/",
+      "popis": "Poutní kapli z let 1710–1714 původně doplňovaly ambity a nárožní kaplička sv. Floriána. Historický komplex a dnešní dochované části lze porovnat; kartu nezaměňovat se zaniklým kostelíkem Božího Těla.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · poutní kaple",
+          "datum": "kolem roku 1905",
+          "popis": "Přesné datum a orientace reprodukce nejsou potvrzené; archiv uvádí dataci v rozmezí 1900–1910.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/diacky/diacek0247.html",
+          "odkazText": "Otevřít dobový pohled"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · kaple a dochované části",
+          "popis": "Odkaz na snímky areálu s více stanovišti. Karta netvrdí přesnou shodu záběrů a nepřebírá náhledy bez výběru a ověření konkrétní licence.",
+          "url": "https://commons.wikimedia.org/wiki/Category:Chapel_of_Our_Lady_of_Sorrows_(Pelh%C5%99imov)",
+          "odkazText": "Otevřít novější fotografie areálu"
+        }
+      }
+    },
+    {
+      "id": "myslotin-kaplicka",
+      "nazev": "Myslotín · kaplička s obnoveným šindelem",
+      "lat": 49.403155,
+      "lon": 15.199237,
+      "zdroj": "https://www.myslotin.cz/kaplicka/",
+      "popis": "Při opravě roku 2012 se plech nahradil štípaným dřevěným šindelem. Pod oplechováním věžičky se našla zpráva klempířů z roku 1926. Bod orientuje na obec, nikoli na přesný obrys kapličky.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Starší dokumentace · kaplička a opravy střechy",
+          "datum": "opravy doloženy pro 1926 a 2012",
+          "popis": "Obecní historie zachycuje postup oprav i fotografii bez jisté datace; nepovažujeme ji za jistý snímek před opravou.",
+          "url": "https://www.myslotin.cz/kaplicka/",
+          "odkazText": "Otevřít historii a fotografii kapličky"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · kaplička v Myslotíně",
+          "popis": "Galerie obce na Commons obsahuje samostatné fotografie kapličky. Přesná dvojice snímků ze stejného postavení není ověřená.",
+          "url": "https://commons.wikimedia.org/wiki/Category:Myslot%C3%ADn",
+          "odkazText": "Otevřít fotografii kapličky v galerii"
+        }
+      }
+    },
+    {
+      "id": "putimov-navsi-film",
+      "nazev": "Putimov · náves ve filmu z roku 1969",
+      "lat": 49.41342,
+      "lon": 15.26814,
+      "zdroj": "https://vysocina.rozhlas.cz/v-putimove-promitnou-dokument-o-nataceni-trezoroveho-filmu-smutecni-slavnost-7134980",
+      "popis": "Putimovská náves je skutečnou lokací filmu Smuteční slavnost. Bod označuje dohledanou oblast u čp. 85. Snímek z hraného filmu ukazuje skutečnou zástavbu, není však dokumentem o chování obyvatel ani o událostech námětu.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Filmový záběr · situace Opuštěná náves",
+          "datum": "1969",
+          "popis": "Záběr ze Smuteční slavnosti, československého hraného filmu, z putimovské návsi.",
+          "url": "https://filmovamista.cz/2038-Smutecni-slavnost",
+          "odkazText": "Otevřít filmové záběry z Putimova"
+        },
+        "dnes": {
+          "druh": "Novější srovnávací fotografie · filmová lokace",
+          "popis": "Srovnávací snímky v katalogu filmových míst, záběr Opuštěná náves u čp. 85. Přesný rok novějších snímků ani totožná poloha fotoaparátu zde nejsou ověřené.",
+          "url": "https://filmovamista.cz/uzivatel/226?page=775&tab=photos&view=timeline",
+          "odkazText": "Otevřít snímky filmové lokace"
+        }
+      }
+    },
+    {
+      "id": "nemojov-blazkuv-zamek",
+      "nazev": "Nemojov · valy a příkopy Blažkova zámku",
+      "lat": 49.39447,
+      "lon": 15.26181,
+      "zdroj": "https://www.pelhrimovsko.cz/cz/kam-na-vylet/kam-na-prochazku/okolo-tvrziste.htm",
+      "popis": "V lesním terénu se dochovaly valy a příkopy; označení Blažkův zámek neznamená dochovanou zámeckou budovu. Bod ukazuje polohu tvrziště, nikoliv rekonstruovaný tvar stavby.",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historický archeologický plán · není fotografie",
+          "datum": "publikováno roku 1903",
+          "popis": "Soukupův soupis, obr. 147 (tištěná s. 117): situace a dva příčné profily. Plán dokumentuje terén, ne podobu zaniklé stavby.",
+          "url": "https://repozytorium.biblos.pk.edu.pl/redo/resources/37626/file/scans/DEFAULT/OCR_rezultaty/100000301131_A_v1_200dpi_q60.pdf#page=130",
+          "odkazText": "Otevřít historický plán tvrziště"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · dochovaný terén",
+          "popis": "Fotografie valů a příkopů, nikoliv stejné měřítko jako historický plán. Přehled přímo identifikuje lokalitu u Nemojova.",
+          "url": "https://www.hrady-zriceniny.cz/hrad_nemojov.htm",
+          "odkazText": "Otevřít fotografie a popis tvrziště"
+        }
+      }
+    },
+    {
+      "id": "modeta-alfatex-alfa",
+      "nazev": "Přádelna a Modeta → obchodní centrum Alfa",
+      "lat": 49.426315,
+      "lon": 15.228001,
+      "zdroj": "https://www.alfapelhrimov.cz/kontakty_centrum",
+      "popis": "Přádelnu J. F. Kouřimského z dobového snímku, pozdější areál Modety a Alfatexu, přeměnili na obchodní centrum Alfa v roce 2009. Jde o areál Křemešnická 650, nikoliv o sousední škrobárnu.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · přádelna J. F. Kouřimský",
+          "datum": "1938",
+          "popis": "Urbanistická studie ČVUT na tištěných stranách 34–35 uvádí historický snímek přádelny.",
+          "url": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+          "odkazText": "Otevřít původní snímek v portfoliu"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · bývalý Alfatex, dnes obchodní centrum",
+          "datum": "publikováno v roce 2018",
+          "popis": "Ve stejném portfoliu je novější pozemní fotografie areálu po změně využití. Stanoviště ani přesný rok snímku nejsou potvrzené.",
+          "url": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+          "odkazText": "Otevřít oba pohledy na stejném dvojlistu"
+        }
+      }
+    },
+    {
+      "id": "skrobarna-kremesnicka",
+      "nazev": "Škrobárna v Křemešnické · výroba tehdy i dnes",
+      "lat": 49.4268,
+      "lon": 15.229129,
+      "zdroj": "https://www.skrobarny.com/historie",
+      "popis": "Pelhřimovská škrobárna má podle vlastního historického přehledu počátek v roce 1871. Stále funguje v Křemešnické 818. Bod ukazuje adresní areál, ne bezpečně doložený půdorys původní výrobní budovy; nelze ji zaměňovat s obchodním centrem Alfa.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní letecký pohled · průmyslová část města",
+          "datum": "60. léta 20. století",
+          "popis": "Městská památková série výslovně označuje na dobovém pohledu škrobárnu vlevo a Modetu vpravo. Nejde o uliční snímek.",
+          "url": "https://www.pelhrimovsko.cz/cz/o-meste/50-let-mestske-pamatkove-rezervace/mestska-pamatkova-rezervace-2-dil.htm",
+          "odkazText": "Otevřít historický pohled a jeho popis"
+        },
+        "dnes": {
+          "druh": "Novější reportáž · fungující škrobárna",
+          "datum": "2026",
+          "popis": "Reportáž o provozu v dnešním areálu není opakováním historického leteckého snímku.",
+          "url": "https://www.irozhlas.cz/ekonomika/brambory-odvezt-na-skladku-a-z-ni-do-skrobarny-ta-pelhrimovska-zahajila-kampan-i_2609040600_brz",
+          "odkazText": "Otevřít reportáž z novějšího provozu"
+        }
+      }
+    },
+    {
+      "id": "pohled-z-kremesnicke-1941",
+      "nazev": "Pohled do města z Křemešnické silnice",
+      "lat": 49.42682,
+      "lon": 15.2292,
+      "zdroj": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+      "popis": "Portfolio ČVUT srovnává pohled od silnice na Křemešník roku 1941 s pohledem od stejné silnice v době studie. Tato zastávka se týká pohledu na město, ne jednotlivého průmyslového závodu. Mapový bod je orientační v koridoru Křemešnické ulice, nikoli odhad polohy fotoaparátu.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · pohled k městu",
+          "datum": "1941",
+          "popis": "Snímek v portfoliu popsaný jako pohled na město z Křemešnické silnice.",
+          "url": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+          "odkazText": "Otevřít dobový pohled na dvojstraně 34–35"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · pohled od stejné silnice",
+          "datum": "publikováno v roce 2018",
+          "popis": "Portfolio uvádí druhý záběr z téže silnice. Přesná poloha ani rok pořízení nového snímku nejsou potvrzené.",
+          "url": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+          "odkazText": "Otevřít srovnávací záběr v portfoliu"
+        }
+      }
+    },
+    {
+      "id": "kino-vesmir",
+      "nazev": "Kino Vesmír · od otevření k modernizaci",
+      "lat": 49.4297003,
+      "lon": 15.2204242,
+      "zdroj": "https://www.penoviny.cz/lepsi-obraz-i-zvuk-misto-casti-sedadel-jsou-lehatka-kino-vesmir-proslo-promenou/",
+      "popis": "Nové kino Vesmír otevřelo 4. listopadu 1962. Snímky před kinem dokládají ranou a novější podobu budovy na třídě Legií čp. 988; filmový sál dále prošel modernizací roku 2023.",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie · prostranství před kinem",
+          "datum": "období otevření v roce 1962, datum snímku neurčeno",
+          "popis": "Muzejní archiv ukazuje sochu před nově vybudovaným kinem. Fotografie není záběrem ze sálu.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=39463&id_org=11891#page=10",
+          "odkazText": "Otevřít muzejní snímek v kronice"
+        },
+        "dnes": {
+          "druh": "Novější fotografie · venkovní pohled na kino",
+          "datum": "27. 8. 2015",
+          "popis": "Stejná budova před modernizací z roku 2023; poloha fotoaparátu není doložena jako shodná s dobovým snímkem.",
+          "url": "https://commons.wikimedia.org/wiki/File:Pelh%C5%99imov-kino-Vesm%C3%ADr2015.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Pelh%C5%99imov-kino-Vesm%C3%ADr2015.jpg/960px-Pelh%C5%99imov-kino-Vesm%C3%ADr2015.jpg",
+          "autor": "Ben Skála, Benfoto",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
+      "id": "u-splavu-bela",
+      "nazev": "U Splavu · od staré Bělé k městskému břehu",
+      "lat": 49.42855,
+      "lon": 15.22762,
+      "popis": "Dvě pohlednice zachycují partii U Splavu v letech 1925 a 1926. Dnes ukazuje proměnu okolí městský břeh s novým parkovištěm v Průběžné ulici a pěším brodem z roku 2026. Bod označuje dnešní ulici U Splavu, nikoli ověřené stanoviště pohlednic ani polohu původního jezu.",
+      "zdroj": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní pohlednice",
+          "datum": "1925 a 1926",
+          "popis": "Obě pohlednice jsou otištěné ve studii FA ČVUT. Výchozí mapový podklad z 50. let je mladší než fotografie.",
+          "url": "https://www.fa.cvut.cz/galerie/diplomove-prace/2018-0-mirska-pelhrimov-74652/f5-dp-2018-mirska-tereza-priloha-diplom-portfolio-na-web-dvojstranky-small.pdf#page=17",
+          "odkazText": "Otevřít pohlednice ve studii FA ČVUT"
+        },
+        "dnes": {
+          "druh": "Fotografie proměny okolí",
+          "datum": "červen 2026",
+          "popis": "Městská fotoreportáž ukazuje nedávné úpravy u Bělé, nikoli stejný pohled nebo prokazatelně stejný půdorys.",
+          "url": "https://www.penoviny.cz/nove-parkoviste-u-bele-rozsirilo-kapacitu-centra-mesta/",
+          "odkazText": "Otevřít městskou fotoreportáž"
+        }
+      }
+    },
+    {
+      "id": "kartacovna-prikopy",
+      "nazev": "Stará Kartáčovna → budova spojů v Příkopech",
+      "lat": 49.43023,
+      "lon": 15.22502,
+      "popis": "Podle městské kroniky zbourali starou Kartáčovnu roku 1983 kvůli budově okresní správy spojů. V roce 1984 převzal staveniště nové pošty a telekomunikační budovy dodavatel. Pozdější areál spojů je doložen na adrese Příkopy 1889; značka je na novější budově, přesný půdorys továrny není ověřen.",
+      "zdroj": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-40-lety-rok-1983-2-dil/",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Městská kronika a letecký podklad",
+          "datum": "1983–1984",
+          "popis": "Kronika popisuje demolici a přípravu nového areálu. Samostatný archivní snímek kartáčovny nemáme ověřený.",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-40-lety-rok-1983-2-dil/",
+          "odkazText": "Otevřít kronikářský záznam o demolici"
+        },
+        "dnes": {
+          "druh": "Adresní mapa",
+          "popis": "Areál na Příkopech 1889. Nejde o někdejší poštu pod gymnáziem ani o historický hostinec Stará pošta.",
+          "url": "https://mapy.com/en/?id=11232831&source=addr",
+          "odkazText": "Otevřít adresu v mapě"
+        }
+      }
+    },
+    {
+      "id": "libkova-voda-zvony",
+      "nazev": "Libkova Voda · věšení zvonů u sv. Petra a Pavla",
+      "lat": 49.37607,
+      "lon": 15.18823,
+      "popis": "Archiv Josefa Jindřicha Šechtla zachycuje věšení zvonů v Libkově Vodě v roce 1925. Novější snímek ukazuje kostel sv. Petra a Pavla v roce 2017, nikoli stejný výjev.",
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska9010.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie události",
+          "datum": "1925",
+          "popis": "Snímek ze série o věšení zvonů. Neprokazuje, které zvony jsou dnes ve věži.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/desky/deska9010.html",
+          "odkazText": "Otevřít snímek v archivu Šechtl a Voseček",
+          "autor": "Josef Jindřich Šechtl"
+        },
+        "dnes": {
+          "druh": "Novější fotografie kostela z ulice",
+          "datum": "6. 5. 2017",
+          "popis": "Pohled na kostel v jiném záběru; datum je datum snímku, nikoli aktuální ověření stavu.",
+          "url": "https://commons.wikimedia.org/wiki/File:Libkova_Voda,_kostel_svat%C3%BDch_Petra_a_Pavla.jpg",
+          "obrazek": "https://upload.wikimedia.org/wikipedia/commons/1/19/Libkova_Voda,_kostel_svat%C3%BDch_Petra_a_Pavla.jpg",
+          "autor": "Sovicka169",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "rohuv-mlyn",
+      "nazev": "Rybníček · roubená mlýnice Rohova mlýna",
+      "lat": 49.47339,
+      "lon": 15.30503,
+      "popis": "Rohův mlýn čp. 11 u Chvojnova býval na Kopaninském potoce. Původní roubenou mlýnici zachycují snímky z roku 2012. Podle dokumentace vodních mlýnů ji později nahradila nová stavba; přesný rok demolice není doložen. Část vybavení se dostala do mlynářského muzea ve Světcích.",
+      "zdroj": "https://www.vodnimlyny.cz/mlyny/objekty/detail/152-rohuv-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Fotografie původní mlýnice",
+          "datum": "2012",
+          "popis": "Snímky D. Veverky ukazují roubenou mlýnici před demolicí, včetně stavebních a technologických detailů. Letecký podklad z 50. let je starší než fotografie.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/152-rohuv-mlyn",
+          "odkazText": "Otevřít fotodokumentaci původní mlýnice",
+          "autor": "D. Veverka"
+        },
+        "dnes": {
+          "druh": "Letecký snímek a dokumentace proměny",
+          "popis": "Nový objekt stojí podle databáze na místě mlýnice. Stejný novější pozemní záběr se nepodařilo ověřit.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/152-rohuv-mlyn",
+          "odkazText": "Otevřít záznam o přestavbě areálu"
+        }
+      }
+    },
+    {
+      "id": "brychcuv-mlyn",
+      "nazev": "Střítež pod Křemešníkem · Brychcův mlýn a zaniklá nádržka",
+      "lat": 49.44022,
+      "lon": 15.32894,
+      "popis": "Pod hrází na Kladinském potoce fungoval Brychcův mlýn čp. 21. Databáze uvádí v roce 1932 jedno vodní kolo; z areálu se dochovaly části mlýnice a zařízení. Záběr z roku 2017 ukazuje prostor bývalé nádržky a vrbu u někdejší hráze.",
+      "zdroj": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6553-brychcuv-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Katastrální mapa a letecký snímek",
+          "datum": "1829 a 1953",
+          "popis": "Databáze odkazuje na císařský otisk z roku 1829 a výřez z leteckého snímkování 1953; nejde o fotografie ze země. K vývoji vodního díla uvádí prameny SOkA Pelhřimov.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6553-brychcuv-mlyn",
+          "odkazText": "Otevřít historické mapy a prameny"
+        },
+        "dnes": {
+          "druh": "Novější fotografie z místa",
+          "datum": "28. 9. 2017",
+          "popis": "Pohled od jihu zachycuje zastřešené zdi mlýnice a místo bývalé nádržky; galerie ukazuje také zbytek žentouru. Fotografie není z téhož stanoviště jako letecký podklad.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6553-brychcuv-mlyn",
+          "odkazText": "Otevřít fotografie dochovaných částí",
+          "autor": "pepino"
+        }
+      }
+    },
+    {
+      "id": "vodrazkuv-mlyn-horni-hamr",
+      "nazev": "Podolce · Vodrážkův mlýn → továrna na perleťové knoflíky",
+      "lat": 49.44519,
+      "lon": 15.22758,
+      "popis": "Vodrážkův mlýn neboli Horní hamr v Podolcích čp. 236 získala podle dokumentace v roce 1887 firma Hermann & Fleischl a upravila jej pro výrobu perleťových knoflíků. V roce 1930 je továrna stále doložená. V roce 2012 areál dokumentovali už jako zpustlý. Jde o výrobní místo na Bělé, ne o dům firmy čp. 823.",
+      "zdroj": "https://www.vodnimlyny.cz/hr/mlyny/estates/detail/2335-vodrazkuv-mlyn-horni-hamr",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie továrny",
+          "datum": "1900 podle popisu v databázi",
+          "popis": "Pohled na továrnu z archivu Zdeňka Pechara; autor fotografie není v popisku určen.",
+          "url": "https://www.vodnimlyny.cz/hr/mlyny/estates/detail/2335-vodrazkuv-mlyn-horni-hamr",
+          "odkazText": "Otevřít historický pohled v části Ikonografie"
+        },
+        "dnes": {
+          "druh": "Novější fotografie stejného areálu",
+          "datum": "2012",
+          "popis": "Šulcův snímek je označený Hamr. Shodné stanoviště ani dnešní stav z něj nelze doložit.",
+          "url": "https://www.vodnimlyny.cz/hr/mlyny/estates/detail/2335-vodrazkuv-mlyn-horni-hamr",
+          "odkazText": "Otevřít novější fotodokumentaci",
+          "autor": "Šulc"
+        }
+      }
+    },
+    {
+      "id": "kremesnik-hostinec",
+      "nazev": "Křemešník · starý hostinec → poutní hotel",
+      "lat": 49.40331,
+      "lon": 15.325,
+      "popis": "Křemešnický hostinec prošel v roce 1940 přestavbou. Dvě fotografie v práci Jihočeské univerzity vedle sebe zachycují původní hostinec ze 30. let a pozdější podobu Hotelu Křemešník. Stejné stanoviště není potvrzené.",
+      "zdroj": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/40067/DP_Chalupova.pdf?sequence=1#page=200",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie hostince",
+          "datum": "30. léta 20. století",
+          "popis": "Obr. 8 v příloze: zimní záběr před přestavbou. Muzeum Vysočiny Pelhřimov, fotoarchiv F1427-x1138.",
+          "url": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/40067/DP_Chalupova.pdf?sequence=1#page=200",
+          "odkazText": "Otevřít oba záběry v práci JU"
+        },
+        "dnes": {
+          "druh": "Novější fotografie hotelu",
+          "datum": "v práci publikované roku 2019",
+          "popis": "Obr. 9 v příloze: pozdější podoba hotelu. Přesné datum záběru není v popisku uvedené.",
+          "url": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/40067/DP_Chalupova.pdf?sequence=1#page=200",
+          "odkazText": "Otevřít novější záběr v práci JU"
+        }
+      }
+    },
+    {
+      "id": "kremesnik-vodni-kaple",
+      "nazev": "Křemešník · Vodní kaple po pádu stromu a obnově",
+      "lat": 49.40669,
+      "lon": 15.32219,
+      "popis": "Kapli sv. Jana Křtitele u pramene vážně poškodil strom v prosinci 2023. Roku 2024 dostala nový krov a modřínový šindel; obnoveny byly také štít a omítky. Na zásah a obnovu odkazují město i Matice Křemešnická.",
+      "zdroj": "https://www.penoviny.cz/opravena-kaplicka-na-kremesniku-se-docka-zehnani/",
+      "vrstvy": {
+        "tehdy": "a2022",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Dokumentace poškození",
+          "datum": "2023–2024",
+          "popis": "Sbírková stránka Matice dokumentuje stav po pádu stromu. Snímek z mapové vrstvy 2022 předchází samotné škodě.",
+          "url": "https://donio.cz/sbirkanakremesnik",
+          "odkazText": "Otevřít dokumentaci Matice Křemešnické"
+        },
+        "dnes": {
+          "druh": "Dokumentace dokončené opravy",
+          "datum": "listopad 2024",
+          "popis": "Městská zpráva popisuje dokončené opravy, aktuality Matice ukazují novou podobu. Shodné stanoviště pozemních fotek není potvrzené.",
+          "url": "https://donio.cz/sbirkanakremesnik",
+          "odkazText": "Otevřít aktualitu o dokončení kaple"
+        }
+      }
+    },
+    {
+      "id": "rybnik-straz",
+      "nazev": "Rybník Stráž · od půjčovny loděk k obnovenému koupališti",
+      "lat": 49.42596,
+      "lon": 15.20663,
+      "popis": "Archivní záběr u rybníka připomíná půjčování loděk v 60. letech. Revitalizace přírodního koupaliště byla dokončena v červenci 2023; nový stav dokumentuje galerie projektu. Bod označuje břeh rybníka, ne místo pořízení starého záběru.",
+      "zdroj": "https://www.penoviny.cz/data/2024-cervenec/noviny-06-male.pdf#page=6",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie od rybníka",
+          "datum": "60. léta 20. století, přesný rok snímku neurčen",
+          "popis": "Snímek u kronikářského článku je z archivu Muzea Vysočiny Pelhřimov. Letecký podklad z 50. let je starší než popsaný snímek.",
+          "url": "https://www.penoviny.cz/data/2024-cervenec/noviny-06-male.pdf#page=6",
+          "odkazText": "Otevřít městskou kroniku a archivní fotografii"
+        },
+        "dnes": {
+          "druh": "Fotodokumentace revitalizace",
+          "datum": "projekt dokončen v červenci 2023",
+          "popis": "Galerie projektu ukazuje upravený rybník a jeho břeh. Úhel není totožný s archivním záběrem.",
+          "url": "https://cik.ckait.cz/2025/revitalizace-rybnika-straz-v-pelhrimove/",
+          "odkazText": "Otevřít projekt a fotografie"
+        }
+      }
+    },
+    {
+      "id": "sluzatky-tvrz",
+      "nazev": "Služátky · renesanční tvrz v dnešní usedlosti",
+      "lat": 49.45663,
+      "lon": 15.25335,
+      "popis": "Někdejší renesanční tvrz tvoří jihovýchodní část později přestavěné usedlosti čp. 4. Zachovaly se druhotně osazené kamenické články a zbytek východního příkopu. Jde o soukromý objekt, fotografie ukazují jen dostupné vnější pohledy.",
+      "zdroj": "https://www.hrady-zriceniny.cz/tisk_sluzatky.htm",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická mapa a stavební historie",
+          "popis": "Starší mapový podklad ukazuje historický kontext vsi, nikoli samostatnou renesanční tvrz. Přestavby popisuje přehled se zdroji.",
+          "url": "https://www.hrady-zriceniny.cz/tisk_sluzatky.htm",
+          "odkazText": "Otevřít stavební historii tvrze"
+        },
+        "dnes": {
+          "druh": "Novější fotografie dochované usedlosti",
+          "datum": "2026",
+          "popis": "Realizované vnější záběry ukazují dnešní usedlost, nikoli zachovanou tvrz v původní podobě.",
+          "url": "https://www.hrady-zriceniny.cz/f_sluzatky.htm",
+          "odkazText": "Otevřít fotografickou galerii tvrze"
+        }
+      }
+    },
+    {
+      "id": "kremesnik-poutni-kostel",
+      "nazev": "Křemešník · poutní kostel Nejsvětější Trojice",
+      "lat": 49.40379,
+      "lon": 15.32458,
+      "popis": "Archivní vyobrazení poutního kostela z roku 1900 lze porovnat s pozemní fotografií z roku 2020. Jde o kostel na vrcholu, nikoli o kapli u studánky nebo sousední hostinec.",
+      "zdroj": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/35861/Dvorakova.pdf?sequence=1#page=66",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie exteriéru",
+          "datum": "1900 podle popisku",
+          "popis": "Historický exteriér ve vysokoškolské práci; přesná poloha fotoaparátu není doložena.",
+          "url": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/35861/Dvorakova.pdf?sequence=1#page=66",
+          "odkazText": "Otevřít archivní záběr v práci JU"
+        },
+        "dnes": {
+          "druh": "Fotografie exteriéru",
+          "datum": "9. 5. 2020",
+          "popis": "Geotagovaný pozdější snímek téhož kostela, nikoli z ověřeného shodného stanoviště.",
+          "url": "https://commons.wikimedia.org/wiki/File:K%C5%99eme%C5%A1n%C3%ADk_kostel_nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice_2.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/K%C5%99eme%C5%A1n%C3%ADk_kostel_nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice_2.jpg/960px-K%C5%99eme%C5%A1n%C3%ADk_kostel_nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice_2.jpg",
+          "autor": "Hakjosef",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      }
+    },
+    {
+      "id": "sidiliste-pod-naspem",
+      "nazev": "Pod Náspem · první léta panelového sídliště",
+      "lat": 49.4274064,
+      "lon": 15.2211719,
+      "popis": "Archivní pohled od jihu zachycuje nové domy v prostoru mezi Friedovou, třídou Legií, 5. května a Pod Náspem. Dataci archiv odhaduje do 60. let. Souřadnice jsou poloha fotografovaných domů, ne stanoviště fotografky.",
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cz/cml/nikon/nfilm4221.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie nového sídliště",
+          "datum": "60. léta 20. století, odhad",
+          "popis": "Pohled od jihu od Marie Šechtlové. Mapový podklad z 50. let je starší než fotografie.",
+          "url": "https://sechtl-vosecek.ucw.cz/cz/cml/nikon/nfilm4221.html",
+          "odkazText": "Otevřít archivní snímek",
+          "autor": "Marie Šechtlová"
+        },
+        "dnes": {
+          "druh": "Dnešní ortofoto",
+          "popis": "Porovnání půdorysů domů a jejich okolí. Pozdější odpovídající pozemní snímek není ověřen."
+        }
+      }
+    },
+    {
+      "id": "sv-mikulas-u-vlasenicke-cesty",
+      "nazev": "Cesta do Vlásenice · opravená kaplička sv. Mikuláše",
+      "lat": 49.42329,
+      "lon": 15.18998,
+      "popis": "Drobná kaplička při cestě z Pelhřimova do Vlásenice prošla obnovou v roce 2025. Není to kaple na návsi ve Vlásenici. Krajská dokumentace umožňuje porovnat stav před obnovou a výsledek.",
+      "zdroj": "https://www.penoviny.cz/data/2026/02-unor/pe-noviny-02.pdf#page=5",
+      "vrstvy": {
+        "tehdy": "a2024",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Fotodokumentace před obnovou",
+          "datum": "před obnovou 2025, datum záběru neurčeno",
+          "popis": "Fotografie stavu před obnovou v krajských podkladech. Samotné ortofoto 2024 nenahrazuje detail fasády.",
+          "url": "https://www.kr-vysocina.cz/assets/File.ashx?id_dokumenty=4136524&id_org=450008#page=1",
+          "odkazText": "Otevřít krajskou dokumentaci před a po"
+        },
+        "dnes": {
+          "druh": "Fotodokumentace po obnově",
+          "datum": "obnova 2025",
+          "popis": "Novější stav v regionální dokumentaci. Čas a přesné postavení fotografa nejsou potvrzené.",
+          "url": "https://www.kr-vysocina.cz/assets/File.ashx?id_dokumenty=4136524&id_org=450008#page=1",
+          "odkazText": "Otevřít krajskou dokumentaci po obnově"
+        }
+      }
+    },
+    {
+      "id": "zamek-vlasenicky-dvur",
+      "nazev": "Vlásenický dvůr · zámek od vrchnosti k letním táborům",
+      "lat": 49.42453,
+      "lon": 15.16094,
+      "popis": "V areálu Vlásenického dvora stojí zámeček z počátku 19. století. Po změnách využití sloužil mimo jiné od 70. let k dětským letním pobytům. Pozdější přístavba změnila exteriér. Bod označuje zámeček severozápadně od návsi, nikoli novější školu.",
+      "zdroj": "https://www.hrady.cz/zamek-vlasenice",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická mapa a stavební historie",
+          "popis": "Vlevo je historický mapový kontext dvora. Samostatnou dobovou fotografii zámečku zatím nemáme bezpečně určenou.",
+          "url": "https://www.hrady.cz/zamek-vlasenice",
+          "odkazText": "Otevřít stavební historii zámečku"
+        },
+        "dnes": {
+          "druh": "Novější fotografie exteriéru",
+          "popis": "Galerie ukazuje fasádu a dvouramenné schodiště; svým vzhledem sama nedokládá současný provoz. Areál není volně přístupný.",
+          "url": "https://www.hrady.cz/zamek-vlasenice",
+          "odkazText": "Otevřít fotografii a popis zámečku"
+        }
+      }
+    },
+    {
+      "id": "tichy-radetsky-mlyn",
+      "nazev": "U Radětína · Tichý mlýn od vodních kol k penzionu",
+      "lat": 49.45,
+      "lon": 15.23111,
+      "popis": "Obecní mlýn čp. 234 je doložen opisem smlouvy z roku 1760. Soupis vodních děl z roku 1932 uvádí tři vodní kola na svrchní vodu. Dnes provozovatel na stejné adrese nabízí ubytování. Nejde o bývalý Horní hamr v Podolcích.",
+      "zdroj": "https://www.vodnimlyny.cz/en/mlyny/estates/detail/6422-tichy-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Katastrální mapa a archivní prameny",
+          "datum": "1829, 1886 a 1953",
+          "popis": "V dokumentaci je císařský otisk, písemnost SOkA a letecký snímek. Starý záběr z úrovně terénu nebyl ověřen.",
+          "url": "https://www.vodnimlyny.cz/en/mlyny/estates/detail/6422-tichy-mlyn",
+          "odkazText": "Otevřít mapy a dokumenty v části Ikonografie"
+        },
+        "dnes": {
+          "druh": "Novější fotografie exteriéru",
+          "datum": "30. 6. 2023",
+          "popis": "Dokumentační záběry ukazují dnešní objekt v podobě zachycené v roce 2023. Stav náhonu dokumentuje samostatná starší fotografie z roku 2017.",
+          "url": "https://www.vodnimlyny.cz/en/mlyny/estates/detail/6422-tichy-mlyn",
+          "odkazText": "Otevřít galerii exteriéru a náhonu",
+          "autor": "No.666 (2023), pepino (2017)"
+        }
+      }
+    },
+    {
+      "id": "hejlovsky-mlyn-castkovice",
+      "nazev": "Částkovice · Hejlovský mlýn pod hrází",
+      "lat": 49.40322,
+      "lon": 15.16178,
+      "popis": "Hejlovský mlýn čp. 17 stojí pod hrází Hejlovského rybníka. V databázi vodních mlýnů jsou otisk a skica z roku 1829 i fotografie dochovaných částí vybavení. Současný záběr z roku 2026 ukazuje areál, který byl po skončení mletí upraven pro rekreaci.",
+      "zdroj": "https://databaze.vodnimlyny.cz/mlyny/objekty/detail/3660-hejlovsky-mlyn",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická katastrální mapa",
+          "datum": "1829",
+          "popis": "Císařský otisk a indikační skica jsou v části Historické mapy. Barevná mapa v levém panelu je vojenské mapování, ne císařský otisk.",
+          "url": "https://databaze.vodnimlyny.cz/mlyny/objekty/detail/3660-hejlovsky-mlyn",
+          "odkazText": "Otevřít otisk a skicu mlýna"
+        },
+        "dnes": {
+          "druh": "Novější fotografie exteriéru",
+          "datum": "31. 10. 2026",
+          "popis": "Záběr areálu pod hrází u Částkovic. Srovnává polohu a prostředí s historickou mapou, nikoli stejný fotografický úhel.",
+          "url": "https://commons.wikimedia.org/wiki/File:Hejlovsk%C3%BD_ml%C3%BDn_-_Hejlovka_(%C5%BDelivka)_01.jpg",
+          "obrazek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Hejlovsk%C3%BD_ml%C3%BDn_-_Hejlovka_(%C5%BDelivka)_01.jpg/960px-Hejlovsk%C3%BD_ml%C3%BDn_-_Hejlovka_(%C5%BDelivka)_01.jpg",
+          "autor": "Jiří Zelenka (Pohled 111)",
+          "licence": "CC0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      }
+    },
+    {
+      "id": "hodejovicky-mlyn",
+      "nazev": "Hodějovice · od mlýnice k ubytovacímu areálu",
+      "lat": 49.46792,
+      "lon": 15.20061,
+      "popis": "Hodějovický mlýn pod vsí na Hejlovce fungoval nejpozději v první polovině 18. století. Dochované snímky v databázi ukazují původní stodolu a hlavní budovu při zahájení rekonstrukce, pozdější snímek pak rekreační areál. Mlýnská technologie už podle popisu na místě není.",
+      "zdroj": "https://m.vodnimlyny.cz/en/mlyny/estates/detail/6292-hodejovicky-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Fotografie původních staveb před úpravami",
+          "datum": "přesný rok neurčen",
+          "popis": "Záběr mlýna při zahájení přestavby a záběr stodoly před rekonstrukcí jsou v části Ikonografie. Letecký snímek z roku 1953 je samostatný starší zdroj.",
+          "url": "https://m.vodnimlyny.cz/en/mlyny/estates/detail/6292-hodejovicky-mlyn",
+          "odkazText": "Otevřít snímky a historické mapy"
+        },
+        "dnes": {
+          "druh": "Fotografie po rekonstrukci",
+          "datum": "přesný rok neurčen",
+          "popis": "Pohled na již zrekonstruovaný areál, původně publikovaný provozovatelem. Shodné stanoviště s dřívějším snímkem nepotvrzeno.",
+          "url": "https://m.vodnimlyny.cz/en/mlyny/estates/detail/6292-hodejovicky-mlyn",
+          "odkazText": "Otevřít fotografii areálu po úpravách"
+        }
+      }
+    },
+    {
+      "id": "svatojanske-namesti",
+      "nazev": "Svatojánské náměstí → průtah u bývalé Rekrey",
+      "lat": 49.43236,
+      "lon": 15.228,
+      "popis": "ČVUT zachycuje proměnu někdejšího Svatojánského náměstí při výstavbě městského průtahu. Domky a dlážděný prostor nahradila široká dopravní křižovatka. Bod orientačně označuje lokalitu u bývalé Rekrey, nikoli stanoviště fotografie. Na rozdíl od zastávky hotelu jde o zaniklé náměstí a proměnu ulic.",
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5698.html",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie zaniklého náměstí",
+          "datum": "1973",
+          "popis": "Václav Martínek vyfotografoval prostor před přestavbou, obr. E–15. Záběr z let 1935–1937 v archivu Šechtl a Voseček doplňuje pohled z Kamenného mostu.",
+          "url": "https://www.fa.cvut.cz/fakulta/ustavy/15119-ustav-urbanismu/puvod-a-atributy/naki_ii_dg16p02r025_metodika.pdf#page=183",
+          "odkazText": "Otevřít fotografie 1973 a 2018 vedle sebe",
+          "autor": "Václav Martínek"
+        },
+        "dnes": {
+          "druh": "Novější fotografie křižovatky",
+          "datum": "2018",
+          "popis": "Ester Havlová zachytila obdobný průhled po přestavbě, obr. E–15. Přesná shoda stanoviště není potvrzena.",
+          "url": "https://www.fa.cvut.cz/fakulta/ustavy/15119-ustav-urbanismu/puvod-a-atributy/naki_ii_dg16p02r025_metodika.pdf#page=183",
+          "odkazText": "Otevřít srovnávací záběr z roku 2018",
+          "autor": "Ester Havlová"
+        }
+      }
+    },
+    {
+      "id": "polni-dvur",
+      "nazev": "Polní dvůr · demolice na cestě ke Skrýšovu",
+      "lat": 49.41652,
+      "lon": 15.23282,
+      "popis": "Podle městské kroniky byl Polní dvůr č. 241 směrem ke Skrýšovu zbořen v roce 1986. Číslo 241 najdeme v adresním registru i dnes. Značka míří na dnešní adresní místo, nikoli na nezávisle ověřené hranice zbořeného objektu.",
+      "zdroj": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-40-lety-rok-1986/",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historické ortofoto a kronika",
+          "datum": "demolice 1986",
+          "popis": "Záznam o demolici je v městské kronice. Ověřená pozemní fotografie dvora zatím chybí.",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-40-lety-rok-1986/",
+          "odkazText": "Otevřít zápis o demolici"
+        },
+        "dnes": {
+          "druh": "Dnešní adresní místo a ortofoto",
+          "popis": "Číslo je evidované i dnes; registr sám nepotvrzuje stavební totožnost objektů před a po roce 1986.",
+          "url": "https://www.mesec.cz/rejstrik-firem/adresni-misto-pelhrimov-241-39301-20128665",
+          "odkazText": "Ověřit dnešní adresu a souřadnice"
+        }
+      }
+    },
+    {
+      "id": "tenisova-hala-v-sadech",
+      "nazev": "V Sadech · rozestavěná tenisová hala a dnešní areál",
+      "lat": 49.43683,
+      "lon": 15.22699,
+      "popis": "Kronikářský přehled k roku 1993 dokládá prodej nedostavěné tenisové haly v Sadech. Dnes ČUS eviduje na adrese K Tenisu 1741 halu a antukové kurty TK Pelhřimov. Sousední nedostavěný hotel z archivní fotografie není tato hala.",
+      "zdroj": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=44158&id_org=11891#page=10",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní stavební snímek",
+          "datum": "k období kolem roku 1993, přesný rok snímku neurčen",
+          "popis": "Vpravo je nedostavěná hala, vlevo nedokončený hotel. Archiv Muzea Vysočiny Pelhřimov.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=44158&id_org=11891#page=10",
+          "odkazText": "Otevřít městské noviny se snímkem"
+        },
+        "dnes": {
+          "druh": "Současný sportovní areál",
+          "popis": "Evidovaný areál TK Pelhřimov na shodné adrese. Poloha historického fotoaparátu ani shodný novější pozemní záběr nejsou ověřené.",
+          "url": "https://iscus.cz/kraje/vysocina/pasport/12247",
+          "odkazText": "Otevřít pasport tenisové haly"
+        }
+      }
+    },
+    {
+      "id": "cakovicky-mlyn-hejlovka",
+      "nazev": "Čakovice · zbytky mlýnice na Hejlovce",
+      "lat": 49.45967,
+      "lon": 15.17333,
+      "popis": "Pod Čakovicemi na Hejlovce se zachoval dům po bývalém mlýně. Obytná část prošla úpravami, z mlýnice zůstala podle dokumentace část obvodového zdiva. Jde o Čakovický mlýn u Pelhřimova, nikoli o stejnojmenný mlýn jinde v Čechách.",
+      "zdroj": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6192-cakovicky-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická mapa a prameny k mlýnu",
+          "popis": "O původním provozu vypovídají prameny v databázi vodních mlýnů. Letecký podklad ukazuje areál v dobové krajině; inventář nestanoví datum zániku mlýnice.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6192-cakovicky-mlyn",
+          "odkazText": "Otevřít historii a archivní prameny"
+        },
+        "dnes": {
+          "druh": "Dokumentace dochovaných staveb",
+          "popis": "Databáze popisuje přestavěný obytný dům a zbytky obvodových zdí. Odpovídající dvojice pozemních fotek z téhož místa není ověřená.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6192-cakovicky-mlyn",
+          "odkazText": "Otevřít dokumentaci současných pozůstatků"
+        }
+      }
+    },
+    {
+      "id": "letensky-mlyn-dlouha-ves",
+      "nazev": "Dlouhá Ves · Letenský mlýn a jeho vodní pohon",
+      "lat": 49.36928,
+      "lon": 15.27522,
+      "popis": "Čp. 4 v Dlouhé Vsi je v pramenech z konce 18. století doloženo jako mlýn. Pohon se měnil od vodních kol k turbíně. Archivní dokumentace zachycuje také využití převodu ve stodole.",
+      "zdroj": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6409-letensky-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní schéma mlýnského pohonu",
+          "datum": "1970",
+          "popis": "Dokument SOkA Pelhřimov znázorňuje přenos síly mlýnského kola ke stodole. Nejde o dobovou fotografii.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6409-letensky-mlyn",
+          "odkazText": "Otevřít archivní schéma v ikonografii"
+        },
+        "dnes": {
+          "druh": "Pozdější fotografie vodního díla",
+          "datum": "28. 7. 2017",
+          "popis": "Fotografie dokumentuje hladinu mlýnské nádržky. Nedokládá současnou funkčnost zařízení.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/6409-letensky-mlyn",
+          "odkazText": "Otevřít fotografii nádržky",
+          "autor": "pepino"
+        }
+      }
+    },
+    {
+      "id": "rozkovsky-mlyn-krasikovice",
+      "nazev": "Krasíkovice · Rožkovský mlýn a malá vodní elektrárna",
+      "lat": 49.47028,
+      "lon": 15.22092,
+      "popis": "Rožkovský mlýn čp. 11 u Krasíkovic je zakreslen v prvním vojenském mapování. Novější dokumentace zde eviduje malou vodní elektrárnu a ukazuje odtokový kanál i vnější pohledy na mlýn. Nejde o stejnojmenný mlýn na Hané.",
+      "zdroj": "https://m.vodnimlyny.cz/de/mlyny/estates/detail/4533-rozkovsky-mlyn",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická mapa",
+          "datum": "1764–1768 a 1829",
+          "popis": "V ikonografii je první vojenské mapování i císařský otisk. Levý panel používá jiný podklad, druhé vojenské mapování.",
+          "url": "https://m.vodnimlyny.cz/de/mlyny/estates/detail/4533-rozkovsky-mlyn",
+          "odkazText": "Otevřít mapové prameny mlýna"
+        },
+        "dnes": {
+          "druh": "Pozdější fotografie exteriéru a vodního díla",
+          "datum": "2015",
+          "popis": "Dokumentace ukazuje vnější pohledy, bránu do dvora a výtok pod mlýnicí. Nejde o shodný pozemní pár ani doklad aktuálního výkonu elektrárny.",
+          "url": "https://m.vodnimlyny.cz/de/mlyny/estates/detail/4533-rozkovsky-mlyn",
+          "odkazText": "Otevřít fotografickou dokumentaci"
+        }
+      }
+    },
+    {
+      "id": "pankova-branka",
+      "nazev": "Karlovo náměstí · zaniklá Pánkova branka",
+      "lat": 49.43228,
+      "lon": 15.22433,
+      "popis": "Archiv klade Pánkovu branku na dnešní křižovatku ulic Kralerta a Dr. Tyrše a uvádí demolici roku 1892. Prameny se rozcházejí v dataci jejího vzniku. Bod je orientační při křižovatce, nejde o zaměřený půdorys stavby.",
+      "zdroj": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5702.html",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická ilustrace, nikoli fotografie",
+          "datum": "publikováno v Soupisu roku 1903",
+          "popis": "Branku zachytil Josef Soukup. Publikace vyšla později, než byla branka podle novějších zdrojů zbourána.",
+          "url": "https://www.gyoa.cz/data/cf4/000534_000931.pdf#page=16",
+          "odkazText": "Otevřít Soukupovo vyobrazení"
+        },
+        "dnes": {
+          "druh": "Archivní fotografie místa po zániku a dnešní mapa",
+          "datum": "1935–1937",
+          "popis": "Archivní záběr ukazuje křižovatku po zániku branky; v pozadí stojí jiná stavba, Jihlavská brána. Pravá mapa ukazuje současné uspořádání.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/35mm/film35mm5702.html",
+          "odkazText": "Otevřít snímek místa po zániku branky"
+        }
+      }
+    },
+    {
+      "id": "cejkov-lesni-mlyn",
+      "nazev": "Čejkov · Lesní mlýn před požárem a po něm",
+      "lat": 49.36369,
+      "lon": 15.32842,
+      "popis": "Pozemek Lesního mlýna čp. 25 je doložen katastrálními podklady z roku 1829. Novější dokumentace zahrnuje fotografie požárem poškozeného objektu v roce 2017 a projektovou vizualizaci z roku 2019. Vizualizace nedokládá, že byla novostavba dokončena.",
+      "zdroj": "https://www.vodnimlyny.cz/mlyny/objekty/detail/1287-lesni-mlyn",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická mapa a letecké snímky",
+          "datum": "1829, 1953 a 1962",
+          "popis": "Ikonografie obsahuje císařský otisk, indikační skicu i letecké záběry mlýna před požárem.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/1287-lesni-mlyn",
+          "odkazText": "Otevřít historický katastr a letecké pohledy"
+        },
+        "dnes": {
+          "druh": "Dokumentární fotografie po požáru",
+          "datum": "2017",
+          "popis": "Fotografie HZS zachycují stav po požáru, ne dnešní ověřený stav. Vizualizace projektu z roku 2019 je od nich oddělená.",
+          "url": "https://www.vodnimlyny.cz/mlyny/objekty/detail/1287-lesni-mlyn",
+          "odkazText": "Otevřít fotografie po požáru",
+          "autor": "HZS Kraje Vysočina"
+        }
+      }
+    },
+    {
+      "id": "strachovska-demolice",
+      "nazev": "Strachovská · postupné bourání staré zástavby",
+      "lat": 49.43263,
+      "lon": 15.216,
+      "popis": "Kronika uvádí první demolice poblíž Strachovského rybníka v roce 1988, do konce roku tam zanikly tři stavby. V roce 1993 byl dům čp. 349 ještě zmiňován jako objekt v demoličním pásmu; v roce 1996 bourání části ulice pokračovalo. Bod je orientační v úseku dnešní Strachovské, nikoli poloha čp. 349 nebo konkrétního zbořeného domu.",
+      "zdroj": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=26765&id_org=11891#page=10",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Archivní fotografie ulice",
+          "datum": "datace neurčena",
+          "popis": "Archiv fotografii označuje názvem ulice. Nepodařilo se prokázat, která stavení právě tento snímek zachycuje ani přesně odkud.",
+          "url": "https://sechtl-vosecek.ucw.cz/cml/desky/deska9399.html",
+          "odkazText": "Otevřít archivní snímek Strachovské"
+        },
+        "dnes": {
+          "druh": "Dnešní ortofoto a kronikářský záznam",
+          "popis": "Pravý panel ukazuje dnešní zástavbu. Kronikářský záznam popisuje další demolice v roce 1996, neprokazuje totožnost jednotlivých domů na archivním záběru.",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-30-lety-rok-1996-1-dil/",
+          "odkazText": "Otevřít kroniku 1996"
+        }
+      },
+      "odkazy": [
+        {
+          "text": "Kronika 1993: čp. 349 v demoličním pásmu",
+          "url": "https://www.penoviny.cz/co-prozradily-mestske-kroniky-stalo-se-pred-30-lety-rok-1993-1-dil/"
+        }
+      ]
+    },
+    {
+      "id": "sady-restaurace-domov",
+      "nazev": "V Sadech · výletní restaurace → domov pro seniory",
+      "lat": 49.436956,
+      "lon": 15.224793,
+      "popis": "Výletní restauraci zbourali roku 1987. Hotel, který tu začali stavět, nebyl dokončen. Na místě hotelového torza otevřel v červenci 2009 Domov pro seniory. Bod označuje dnešní domov v Radětínské 2305; přesný půdorys původní restaurace není ověřen.",
+      "zdroj": "https://www.stavbaweb.cz/clanek/zdici-prvky-kmb-sendwix-svou-pevnosti-nahradily-i-drahy-betonovy-skelet-3733/",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "priblizne",
+        "tehdy": {
+          "druh": "Archivní fotografie demolice",
+          "datum": "1987",
+          "popis": "Václav Martínek vyfotografoval bourání výletní restaurace; jde o levý snímek na straně 10.",
+          "url": "https://www.mestopelhrimov.cz/assets/File.ashx?id_dokumenty=33800&id_org=11891#page=10",
+          "odkazText": "Otevřít archivní snímek demolice",
+          "autor": "Václav Martínek"
+        },
+        "dnes": {
+          "druh": "Fotografie domova při otevření",
+          "datum": "17. 7. 2009",
+          "popis": "Městská zpráva ukazuje nový domov na místě nedostavěného hotelu. Nejde o stejný pohled jako v roce 1987.",
+          "url": "https://www.pelhrimovsko.cz/DATA/noviny_archiv/2009-13%20pw.pdf#page=1",
+          "odkazText": "Otevřít městskou zprávu o otevření"
+        }
+      },
+      "odkazy": [
+        {
+          "text": "Domov pro seniory: dnešní adresa a kontakt",
+          "url": "https://www.dpsp.cz/kontakt/"
+        }
+      ]
+    },
+    {
+      "id": "sluzatecky-mlyn",
+      "nazev": "Služátky · po požáru mlýna se obnovila jen pila",
+      "lat": 49.45333,
+      "lon": 15.24758,
+      "popis": "Mlýn čp. 11 na potoce Olešná vyhořel podle dokumentace v roce 1905. Obnovena byla jen pila; seznam vodních děl pro rok 1930 uvádí u pily jedno vodní kolo. Vývoj místa lze sledovat v mapách. Nejde o tvrz čp. 4 v obci.",
+      "zdroj": "https://www.vodnimlyny.cz/ru/mlyny/estates/detail/6536-sluzatecky-mlyn",
+      "vrstvy": {
+        "tehdy": "vm2",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Historická mapa a prameny",
+          "datum": "požár 1905; soupis se stavem roku 1930",
+          "popis": "Druhé vojenské mapování ukazuje starší stav; písemné záznamy rozlišují mlýn a pozdější pilu.",
+          "url": "https://www.vodnimlyny.cz/ru/mlyny/estates/detail/6536-sluzatecky-mlyn",
+          "odkazText": "Otevřít prameny k mlýnu a pile"
+        },
+        "dnes": {
+          "druh": "Současné ortofoto areálu",
+          "popis": "Pravý panel ukazuje dnešní areál. Ověřená pozemní dvojice fotek ani dnešní funkčnost pohonu nejsou doložené."
+        }
+      }
+    },
+    {
+      "id": "pipalka-kremesnik",
+      "nazev": "Křemešník · zalesněný vrchol a rozhledna Pípalka",
+      "lat": 49.40355,
+      "lon": 15.32701,
+      "popis": "Na Křemešníku přibyla v roce 1993 ocelová rozhledna Pípalka vysoká 52 metrů. Zastávka je u věže, nikoli u poutního kostela nebo hotelu. Starší letecký podklad předchází její stavbě.",
+      "zdroj": "https://www.pelhrimovsko.cz/cz/kam-na-vylet/kremesnik.htm",
+      "vrstvy": {
+        "tehdy": "o50",
+        "dnes": "now"
+      },
+      "pohled": {
+        "shoda": "bez-paru",
+        "tehdy": {
+          "druh": "Letecký podklad před stavbou věže",
+          "datum": "50. léta 20. století",
+          "popis": "Starší ortofoto ukazuje okolí bez rozhledny; nejde o archivní pozemní snímek."
+        },
+        "dnes": {
+          "druh": "Fotografie rozhledny",
+          "popis": "Krajská brožura obsahuje fotografii ocelové věže zespodu; neuvádí datum snímku.",
+          "url": "https://www.vysocinatourism.cz/images/stories/Marketing/Propagacni-materialy/SENIORI-brozura-CZ.pdf#page=24",
+          "odkazText": "Otevřít fotografii rozhledny"
+        }
+      }
     }
   ]
 }

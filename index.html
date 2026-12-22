@@ -62,7 +62,7 @@ input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line
   </div>
 
 <style>
-.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--soft);border-radius:12px;padding:4px;gap:4px}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:var(--soft);border-radius:12px;padding:4px;gap:4px}
 .seg button{min-height:40px;border:0;border-radius:9px;background:none;cursor:pointer;font-weight:600;font-size:15px}
 .seg button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 3px rgba(0,0,0,.18)}
 #opw{display:none;margin-top:10px;font-size:15px}
@@ -75,11 +75,12 @@ input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line
     <h2>Zobrazení</h2>
     <div class="seg" role="group" aria-label="Režim zobrazení">
       <button data-m="one" aria-pressed="true">Jedna vrstva</button>
+      <button id="pairOpen" type="button">Dvě mapy A/B</button>
       <button data-m="swipe" aria-pressed="false">Posuvník</button>
       <button data-m="fade" aria-pressed="false">Prolnutí</button>
     </div>
     <label id="opw">Viditelnost vrstvy A: <b id="opv">60 %</b><input id="op" type="range" min="0" max="100" value="60"></label>
-    <p class="hint"><span class="key"><span class="dot" style="background:var(--a)"></span>A – kliknutím na řádek</span> · <span class="key"><span class="dot" style="background:var(--b)"></span>B – tlačítkem „B“ (srovnání)</span></p>
+    <p class="hint"><span class="key"><span class="dot" style="background:var(--a)"></span>A – kliknutím na řádek</span> · <span class="key"><span class="dot" style="background:var(--b)"></span>B – tlačítkem „B“ otevře dvě mapy</span></p>
   </div>
 
 <style>
@@ -130,6 +131,7 @@ input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line
       <a href="https://ags.cuzk.gov.cz/archiv/" target="_blank" rel="noopener"><b>ČÚZK Archiv</b><small>Císařské otisky stabilního katastru (1. pol. 19. stol.), toposekce III. vojenského mapování, jednotlivé letecké snímky z let 1946–1949, 1963 a dalších</small></a>
       <a id="lnkMapy" href="https://mapy.com/" target="_blank" rel="noopener"><b>Mapy.com – mapa 19. století</b><small>Stejné II. vojenské mapování v jiném prohlížeči, otevře se na tomto místě</small></a>
       <a href="https://maps.arcanum.com/cs/" target="_blank" rel="noopener"><b>Arcanum Maps (dříve Mapire)</b><small>I. vojenské (josefské) mapování 1764–1768, nejstarší podrobná mapa; plný přístup je placený</small></a>
+      <a href="https://www.starelesnimapy.cz/digitalizovane-mapy/stare-lesni-mapy/prehledna-mapa-velkostatku-kral-mesta-pelhrimova-pro-vychazku-clj-v-srpnu-1901-59_V_L_49/" target="_blank" rel="noopener"><b>Pelhřimovský velkostatek · 1901</b><small>Mapa Ed. Mareše v katalogu Národního zemědělského muzea; otevře se v externím prohlížeči, není vrstvou této mapy</small></a>
       <a href="https://www.oldmapsonline.org/" target="_blank" rel="noopener"><b>Old Maps Online</b><small>Vyhledávač naskenovaných starých map podle místa</small></a>
       <a href="https://www.fotopamet.cz/" target="_blank" rel="noopener"><b>Fotopaměť</b><small>Staré fotografie míst umístěné na mapě</small></a>
       <a href="https://www.zanikleobce.cz/" target="_blank" rel="noopener"><b>Zaniklé obce a objekty</b><small>Místa a stavby, které už nestojí</small></a>
@@ -187,21 +189,49 @@ input[type=search],select{width:100%;min-height:44px;border:1px solid var(--line
 </div>
 
 <dialog id="compareDialog" aria-label="Tehdy a teď">
-<header><strong>Tehdy a teď</strong> <button id="compareClose">Zavřít</button></header>
+<header><div><strong>Dvě synchronní mapy</strong><small class="syncHelp">Posun a zoom se přenáší z obou map.</small></div><button id="compareClose">Ukončit porovnání</button></header>
 <nav><button id="previousPlace">Předchozí</button><select id="placeChoice" aria-label="Vybrat místo"><option value="">Vlastní místo</option></select><button id="nextPlace">Další místo</button></nav>
-<p id="placeNote"></p>
-<div class="pair"><section><label>Tehdy <select id="pastSelect"></select></label><div id="pastMap"></div><small id="pastState"></small></section>
-<section><label>Dnes <select id="presentSelect"></select></label><div id="presentMap"></div><small id="presentState"></small></section></div>
-<button id="compareSwipe">Posuvník · 50. léta a dnes</button></dialog>
+<details id="placeCatalog"><summary>Katalog míst a fotek <span id="catalogTotal"></span></summary>
+<div class="catalogTools"><label>Hledat <input id="catalogSearch" type="search" placeholder="Název místa"></label>
+<label>Důkaz <select id="catalogType"><option value="">Všechny</option><option value="oldPhoto">Dobová fotka</option><option value="newPhoto">Novější fotka</option><option value="map">Mapa nebo ortofoto</option><option value="document">Text nebo ilustrace</option></select></label>
+<label>Rok důkazu <select id="catalogEra"><option value="">Všechny roky</option><option value="before">Do 1899</option><option value="1900">1900–1949</option><option value="1950">1950–1989</option><option value="1990">1990–dnes</option><option value="unknown">Datum neověřeno</option></select></label></div>
+<p id="catalogStatus" role="status"></p><ul id="catalogList"></ul></details>
+<p id="placeNote" aria-live="polite"></p>
+<details id="placeEvidence" open hidden><summary>Fotky, mapy a zdroje <span id="pairMatch"></span></summary><div id="viewCards"></div></details>
+<div class="pair"><section><label>A <select id="pastSelect" aria-label="Rok a podklad mapy A"></select></label><div id="pastMap"></div><small id="pastState"></small></section>
+<section><label>B <select id="presentSelect" aria-label="Rok a podklad mapy B"></select></label><div id="presentMap"></div><small id="presentState"></small></section></div>
+<button id="compareSwipe">Místo dvou map použít posuvník</button></dialog>
 <style>
 #compareOpen,#compareDialog button,#compareDialog select{min-height:36px;cursor:pointer}
-#compareDialog{padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:min(1200px,95vw);height:min(820px,94dvh);box-sizing:border-box}
-#compareDialog[open]{display:flex;flex-direction:column;gap:6px}
+#compareDialog{padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:min(1800px,98vw);height:97dvh;box-sizing:border-box}
+#compareDialog .syncHelp{display:block;color:var(--mut);font-size:.8rem}#compareDialog[open]{display:flex;flex-direction:column;gap:6px}
 #compareDialog header,#compareDialog nav{display:flex;align-items:center;justify-content:space-between;gap:4px}
 #compareDialog .pair{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .pair section{min-width:0;min-height:0;display:flex;flex-direction:column;position:relative}
 .pair label{display:flex;align-items:center;gap:6px;font-weight:bold}.pair select,#placeChoice{min-width:0;flex:1}
 .pair .leaflet-container{flex:1;min-height:0}.pair small{position:absolute;bottom:16px;left:4px;z-index:500;background:white;color:#333}
+#compareDialog{overflow:auto}
+#compareDialog .pair{flex:1 0 340px} #compareDialog .pair section{min-height:125px}
+#placeEvidence[hidden]{display:none}
+#placeCatalog{border:1px solid var(--line);border-radius:8px;padding:7px;background:var(--soft)}
+#placeCatalog summary{cursor:pointer;font-weight:bold}
+.catalogTools{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.catalogTools label{display:grid;font-size:.8rem;flex:1;min-width:98px}
+.catalogTools input{min-height:36px;width:100%;box-sizing:border-box}
+#catalogStatus{margin:4px 0;font-size:.8rem}
+#catalogList{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:5px;max-height:34dvh;overflow:auto;align-content:start}
+#catalogList button{width:100%;height:100%;text-align:left;padding:7px;border:1px solid var(--line);border-radius:6px;color:var(--ink);background:var(--bg);display:grid;gap:4px}
+#catalogList button[aria-current=true]{outline:2px solid currentColor;outline-offset:-2px}
+.catalogChips{display:flex;flex-wrap:wrap;gap:4px}.catalogChips small{background:var(--soft);border:1px solid var(--line);padding:1px 5px;border-radius:4px}
+#catalogList img{width:72px;height:47px;object-fit:cover;float:right;margin-left:5px}
+@media(max-width:700px){#catalogList{max-height:30dvh}#compareDialog nav button{font-size:.77rem}}
+#placeEvidence{border:1px solid var(--line);border-radius:8px;background:var(--soft);padding:7px}
+#placeEvidence summary{cursor:pointer;font-weight:bold}
+#pairMatch{font-size:.77em;font-weight:normal}
+#viewCards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:6px}
+#viewCards article{min-width:0;background:var(--bg);border-radius:6px;padding:8px;font-size:.85em;overflow-wrap:anywhere}
+#viewCards h3,#viewCards p{margin:0 0 5px}
+#viewCards img{display:block;width:100%;max-height:210px;object-fit:contain}
+#viewCards a{display:inline-flex;align-items:center;min-height:30px}
 #placeNote{margin:0;font-size:14px}#placeNote:empty{display:none}
 @media(max-width:700px){#compareDialog .pair{grid-template-columns:1fr;grid-template-rows:1fr 1fr}#compareDialog{width:100vw;height:96dvh;padding:6px}}
 </style>
@@ -279,7 +309,7 @@ function mk(d,pane,scope="main"){
 const OV={
   bud:()=>L.tileLayer.wms(CZ+'/arcgis/services/RUIAN/MapServer/WMSServer',{pane:'ov',layers:'StavebniObjekt',styles:'',format:'image/png',transparent:true,version:'1.3.0',tileSize:512,maxZoom:16,attribution:ATT_C}),
   par:()=>L.tileLayer.wms(CZ+'/arcgis/services/RUIAN/MapServer/WMSServer',{pane:'ov',layers:'Parcela',styles:'',format:'image/png',transparent:true,version:'1.3.0',tileSize:512,maxZoom:16,attribution:ATT_C}),
-  r50:()=>L.tileLayer.wms('https://gis.cenia.cz/geoserver/ortofotomapa_historicka_roky/wms',{pane:'ov',layers:'ortofotomapa_historicka_roky',styles:'',format:'image/png',transparent:true,version:'1.1.1',tileSize:512,maxZoom:16,attribution:d.id==='o50'?'<a href="https://geoportal.gov.cz/php/micka/record/basic/60b09c14-9538-4a0f-a66c-6118c0a80164">CENIA, GEODIS 2010 · VGHMÚř / MO ČR 2009 · CC BY 4.0</a>':ATT_E})
+  r50:()=>L.tileLayer.wms('https://gis.cenia.cz/geoserver/ortofotomapa_historicka_roky/wms',{pane:'ov',layers:'ortofotomapa_historicka_roky',styles:'',format:'image/png',transparent:true,version:'1.1.1',tileSize:512,maxZoom:16,attribution:ATT_E})
 };
 const ovL={};
 
@@ -311,7 +341,7 @@ function render(){
   $('prev').disabled=i<=0;$('next').disabled=i>=ORDER.length-1;
   $('tagA').textContent='A · '+dA.yl;$('tagB').textContent='B · '+dB.yl;
   $('tagA').style.display=$('tagB').style.display=st.m==='swipe'?'block':'none';
-  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===st.m)));
+  document.querySelectorAll('.seg button[data-m]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===st.m)));
   $('opw').style.display=st.m==='fade'?'block':'none';
   $('op').value=st.op;$('opv').textContent=st.op+' %';
   document.querySelectorAll('.it').forEach(el=>{el.classList.toggle('isA',el.dataset.id===st.A);el.classList.toggle('isB',st.m!=='one'&&el.dataset.id===st.B);});
@@ -330,13 +360,14 @@ function buildTL(){
 $('tl').addEventListener('click',e=>{
   const a=e.target.closest('[data-a]'),b=e.target.closest('[data-b]');
   if(a){st.A=a.dataset.a;render();}
-  else if(b){st.B=b.dataset.b;if(st.m==='one')st.m='swipe';render();}
+  else if(b){st.B=b.dataset.b;st.m='one';render();openCompare.years(st.A,st.B);}
 });
-document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{st.m=b.dataset.m;render();}));
+$('pairOpen').onclick=()=>{st.m='one';render();openCompare.years(st.A,st.B);};
+document.querySelectorAll('.seg button[data-m]').forEach(b=>b.addEventListener('click',()=>{st.m=b.dataset.m;render();}));
 $('op').addEventListener('input',e=>{st.op=+e.target.value;render();});
 const step=k=>{const i=ORDER.indexOf(BYID[st.A])+k;if(i>=0&&i<ORDER.length){st.A=ORDER[i].id;render();}};
 $('prev').addEventListener('click',()=>step(-1));$('next').addEventListener('click',()=>step(1));
-document.addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName||''))return;if(e.target.closest&&e.target.closest('#map'))return;if(e.key==='ArrowLeft'&&!e.altKey){e.preventDefault();step(-1);}if(e.key==='ArrowRight'&&!e.altKey){e.preventDefault();step(1);}});
+document.addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName||''))return;if(e.target.closest&&e.target.closest('#map,#compareDialog'))return;if(e.key==='ArrowLeft'&&!e.altKey){e.preventDefault();step(-1);}if(e.key==='ArrowRight'&&!e.altKey){e.preventDefault();step(1);}});
 
 const hdl=$('hdl');
 hdl.addEventListener('pointerdown',e=>{hdl.setPointerCapture(e.pointerId);e.preventDefault();});
@@ -400,13 +431,13 @@ function updLinks(){
   $('lnkMapy').href=`https://mapy.com/cs/19stoleti?x=${c.lng.toFixed(5)}&y=${c.lat.toFixed(5)}&z=${z}`;
 }
 
-function compareSwipe(p,z) {
+function compareSwipe(p,z,a,b) {
   map.closePopup();
   map.setView([p.lat,p.lon],z ?? (p.presnost==='obec'?11:13));
-  Object.assign(st,{A:'o50',B:'now',m:'swipe',f:0.5});
+  Object.assign(st,{A:a || 'o50',B:b || 'now',m:'swipe',f:0.5});
   render();
 }
-const openCompare=comparison({crs,layers:()=>ORDER,makeLayer:mk,swipe:compareSwipe,center:()=>map.getCenter(),zoom:()=>map.getZoom()});
+const openCompare=comparison({crs,layers:()=>ORDER,makeLayer:mk,swipe:compareSwipe,center:()=>map.getCenter(),zoom:()=>map.getZoom(),onClose:(c,z)=>map.setView(c,z,{animate:false}),onYears:(a,b)=>{st.A=a;st.B=b;render();}});
 photoLayer(map,openCompare);
 buildTL();render();updLinks();loadYears();
 }
